@@ -1,0 +1,85 @@
+{
+  "_id": "fault_Nova_Test_42",
+  "case_id": "Nova_Test_42",
+  "subsystem": "Nova",
+  "test_case": "Test_42",
+  "primary_fault_type": "connection_error",
+  "total_fault_entries": 61,
+  "fault_types_count": 3,
+  "fault_details": {
+    "connection_error": {
+      "count": 49,
+      "modules": {
+        "nova.api.openstack.extensions": 1,
+        "nova.compute.manager": 48
+      },
+      "sample_messages": [
+        {
+          "message": "Unexpected exception in API method: TypeError: _ensure_requested_network_ordering() takes exactly 3 arguments (2 given)",
+          "timestamp": "2018-06-28T23:41:31.088000",
+          "log_line": 2766
+        },
+        {
+          "message": "[instance: f14c2b46-9095-4307-a38c-260473ea3ec3] An error occurred while refreshing the network cache.: TypeError: _ensure_requested_network_ordering() takes exactly 3 arguments (2 given)",
+          "timestamp": "2018-06-28T23:38:39.577000",
+          "log_line": 2848
+        },
+        {
+          "message": "self.network_api.get_instance_nw_info(context, instance)",
+          "timestamp": "2018-06-28T23:38:39.577000",
+          "log_line": 2851
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 4,
+      "modules": {
+        "nova.compute.manager": 4
+      },
+      "sample_messages": [
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-06-28T23:38:39.577000",
+          "log_line": 2849
+        },
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-06-28T23:39:13.575000",
+          "log_line": 2905
+        },
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-06-28T23:40:16.677000",
+          "log_line": 2960
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 8,
+      "modules": {
+        "nova.compute.manager": 8
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 6125, in _heal_instance_info_cache",
+          "timestamp": "2018-06-28T23:38:39.577000",
+          "log_line": 2850
+        },
+        {
+          "message": "result = self._get_instance_nw_info(context, instance, **kwargs)",
+          "timestamp": "2018-06-28T23:38:39.577000",
+          "log_line": 2853
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 6125, in _heal_instance_info_cache",
+          "timestamp": "2018-06-28T23:39:13.575000",
+          "log_line": 2906
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:58.729095"
+}

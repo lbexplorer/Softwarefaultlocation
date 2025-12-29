@@ -1,0 +1,112 @@
+{
+  "_id": "fault_Nova_Test_221",
+  "case_id": "Nova_Test_221",
+  "subsystem": "Nova",
+  "test_case": "Test_221",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 107,
+  "fault_types_count": 4,
+  "fault_details": {
+    "code_exception": {
+      "count": 6,
+      "modules": {
+        "nova.compute.manager": 2,
+        "nova.notifications.base": 4
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: 4db41e07-e0db-4e40-a6c7-909890e9ed3d] Unexpected build failure, not rescheduling build.: ValueError: Field `ip_addresses' cannot be None",
+          "timestamp": "2018-06-28T09:34:30.432000",
+          "log_line": 5153
+        },
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-06-28T09:34:30.432000",
+          "log_line": 5154
+        },
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-06-28T09:34:29.665000",
+          "log_line": 5270
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 82,
+      "modules": {
+        "nova.compute.manager": 18,
+        "nova.notifications.base": 64
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 1855, in _do_build_and_run_instance",
+          "timestamp": "2018-06-28T09:34:30.432000",
+          "log_line": 5155
+        },
+        {
+          "message": "filter_properties)",
+          "timestamp": "2018-06-28T09:34:30.432000",
+          "log_line": 5156
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 1979, in _build_and_run_instance",
+          "timestamp": "2018-06-28T09:34:30.432000",
+          "log_line": 5157
+        }
+      ],
+      "time_distribution": []
+    },
+    "connection_error": {
+      "count": 5,
+      "modules": {
+        "nova.compute.manager": 1,
+        "nova.notifications.base": 4
+      },
+      "sample_messages": [
+        {
+          "message": "self.ip_addresses = IpPayload.from_network_info(network_info)",
+          "timestamp": "2018-06-28T09:34:30.432000",
+          "log_line": 5168
+        },
+        {
+          "message": "self.ip_addresses = IpPayload.from_network_info(network_info)",
+          "timestamp": "2018-06-28T09:34:29.665000",
+          "log_line": 5282
+        },
+        {
+          "message": "self.ip_addresses = IpPayload.from_network_info(network_info)",
+          "timestamp": "2018-06-28T09:34:30.349000",
+          "log_line": 5310
+        }
+      ],
+      "time_distribution": []
+    },
+    "other_error": {
+      "count": 14,
+      "modules": {
+        "nova.compute.manager": 2,
+        "nova.notifications.base": 12
+      },
+      "sample_messages": [
+        {
+          "message": "raise ValueError(_(\"Field `%s' cannot be None\") % attr)",
+          "timestamp": "2018-06-28T09:34:30.432000",
+          "log_line": 5174
+        },
+        {
+          "message": "ValueError: Field `ip_addresses' cannot be None",
+          "timestamp": "2018-06-28T09:34:30.432000",
+          "log_line": 5175
+        },
+        {
+          "message": "[instance: 4db41e07-e0db-4e40-a6c7-909890e9ed3d] Failed to send state update notification: ValueError: Field `ip_addresses' cannot be None",
+          "timestamp": "2018-06-28T09:34:29.665000",
+          "log_line": 5269
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:51.942600"
+}

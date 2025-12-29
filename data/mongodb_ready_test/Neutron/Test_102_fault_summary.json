@@ -1,0 +1,135 @@
+{
+  "_id": "fault_Neutron_Test_102",
+  "case_id": "Neutron_Test_102",
+  "subsystem": "Neutron",
+  "test_case": "Test_102",
+  "primary_fault_type": "connection_error",
+  "total_fault_entries": 146,
+  "fault_types_count": 5,
+  "fault_details": {
+    "other_error": {
+      "count": 4,
+      "modules": {
+        "oslo_middleware.catch_errors": 2,
+        "nova.compute.manager": 2
+      },
+      "sample_messages": [
+        {
+          "message": "An error occurred during processing the request: POST /v2.0/ports HTTP/1.0",
+          "timestamp": "2018-09-13T20:33:13.111000",
+          "log_line": 3859
+        },
+        {
+          "message": "An error occurred during processing the request: DELETE /v2.0/ports/9c39f91d-433f-40aa-9b82-03a1537ccc04 HTTP/1.0",
+          "timestamp": "2018-09-13T20:33:16.873000",
+          "log_line": 3959
+        },
+        {
+          "message": "[instance: 0b0a687a-f0f8-4f7e-8b62-d2ed75bd9c6a] Instance failed to spawn: InternalServerError: The server has either erred or is incapable of performing the requested operation.<br /><br />",
+          "timestamp": "2018-09-13T20:33:14.794000",
+          "log_line": 4616
+        }
+      ],
+      "time_distribution": []
+    },
+    "connection_error": {
+      "count": 70,
+      "modules": {
+        "neutron.api.v2.resource": 1,
+        "nova.network.neutronv2.api": 51,
+        "nova.compute.manager": 18
+      },
+      "sample_messages": [
+        {
+          "message": "create failed: No details.: CallbackFailure: Callback neutron.notifiers.nova.Notifier._send_nova_notification--9223372036854772109 failed with \"send_network_change() takes exactly 4 arguments (3 given)\"",
+          "timestamp": "2018-09-13T20:34:38.300000",
+          "log_line": 4106
+        },
+        {
+          "message": "[instance: 0b0a687a-f0f8-4f7e-8b62-d2ed75bd9c6a] Neutron error creating port on network 9332d376-de8c-4e67-9fae-a01dcb900f37: InternalServerError: The server has either erred or is incapable of performing the requested operation.<br /><br />",
+          "timestamp": "2018-09-13T20:33:13.122000",
+          "log_line": 4514
+        },
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-09-13T20:33:13.122000",
+          "log_line": 4519
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 7,
+      "modules": {
+        "nova.compute.manager": 7
+      },
+      "sample_messages": [
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-09-13T20:33:14.794000",
+          "log_line": 4621
+        },
+        {
+          "message": "exception_handler_v20(status_code, error_body)",
+          "timestamp": "2018-09-13T20:33:14.794000",
+          "log_line": 4687
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/neutronclient/v2_0/client.py\", line 92, in exception_handler_v20",
+          "timestamp": "2018-09-13T20:33:14.794000",
+          "log_line": 4688
+        }
+      ],
+      "time_distribution": []
+    },
+    "resource_error": {
+      "count": 3,
+      "modules": {
+        "nova.compute.manager": 3
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 2200, in _build_resources",
+          "timestamp": "2018-09-13T20:33:14.794000",
+          "log_line": 4622
+        },
+        {
+          "message": "yield resources",
+          "timestamp": "2018-09-13T20:33:14.794000",
+          "log_line": 4623
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 2227, in _build_resources",
+          "timestamp": "2018-09-13T20:33:17.794000",
+          "log_line": 4811
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 62,
+      "modules": {
+        "nova.compute.manager": 62
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 2015, in _build_and_run_instance",
+          "timestamp": "2018-09-13T20:33:14.794000",
+          "log_line": 4624
+        },
+        {
+          "message": "block_device_info=block_device_info)",
+          "timestamp": "2018-09-13T20:33:14.794000",
+          "log_line": 4625
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/libvirt/driver.py\", line 2891, in spawn",
+          "timestamp": "2018-09-13T20:33:14.794000",
+          "log_line": 4626
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:08:12.255687"
+}

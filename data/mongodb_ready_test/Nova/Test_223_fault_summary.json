@@ -1,0 +1,40 @@
+{
+  "_id": "fault_Nova_Test_223",
+  "case_id": "Nova_Test_223",
+  "subsystem": "Nova",
+  "test_case": "Test_223",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 2,
+  "fault_types_count": 2,
+  "fault_details": {
+    "unknown_error": {
+      "count": 1,
+      "modules": {
+        "nova.compute.manager": 1
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: 5c0b86a1-f568-4474-9f7e-3b1310586d5e] Cannot reboot instance: _create_images_and_backing() takes at least 5 arguments (4 given)",
+          "timestamp": "2018-06-28T05:00:51.446000",
+          "log_line": 10477
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 1,
+      "modules": {
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Exception during message handling: TypeError: _create_images_and_backing() takes at least 5 arguments (4 given)",
+          "timestamp": "2018-06-28T05:00:52.511000",
+          "log_line": 10482
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:52.478941"
+}

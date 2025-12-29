@@ -1,0 +1,62 @@
+{
+  "_id": "fault_Cinder_Test_116",
+  "case_id": "Cinder_Test_116",
+  "subsystem": "Cinder",
+  "test_case": "Test_116",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 34,
+  "fault_types_count": 2,
+  "fault_details": {
+    "code_exception": {
+      "count": 7,
+      "modules": {
+        "cinder.api.middleware.fault": 1,
+        "oslo_messaging.rpc.server": 2,
+        "nova.compute.manager": 4
+      },
+      "sample_messages": [
+        {
+          "message": "Caught error: <type 'exceptions.AttributeError'> 'NoneType' object has no attribute 'get'",
+          "timestamp": "2018-09-29T02:06:36.808000",
+          "log_line": 215
+        },
+        {
+          "message": "Exception during message handling: AttributeError: 'NoneType' object has no attribute 'get'",
+          "timestamp": "2018-09-29T02:06:36.771000",
+          "log_line": 791
+        },
+        {
+          "message": "[instance: 796c3f35-c204-4495-9914-e0f161bb80ce] Failed to attach 38933baa-9e37-4295-a90f-96a46b11db15 at /dev/vdb: ClientException: The server has either erred or is incapable of performing the requested operation. (HTTP 500) (Request-ID: req-7325dcf8-15ab-4eb5-ada9-979c90d70a51)",
+          "timestamp": "2018-09-29T02:06:49.481000",
+          "log_line": 10314
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 27,
+      "modules": {
+        "nova.compute.manager": 27
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 4939, in _attach_volume",
+          "timestamp": "2018-09-29T02:06:49.481000",
+          "log_line": 10316
+        },
+        {
+          "message": "do_driver_attach=True)",
+          "timestamp": "2018-09-29T02:06:49.481000",
+          "log_line": 10317
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/block_device.py\", line 45, in wrapped",
+          "timestamp": "2018-09-29T02:06:49.481000",
+          "log_line": 10318
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:28.144543"
+}

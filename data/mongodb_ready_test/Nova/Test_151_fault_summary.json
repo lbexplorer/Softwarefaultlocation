@@ -1,0 +1,40 @@
+{
+  "_id": "fault_Nova_Test_151",
+  "case_id": "Nova_Test_151",
+  "subsystem": "Nova",
+  "test_case": "Test_151",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 2,
+  "fault_types_count": 2,
+  "fault_details": {
+    "unknown_error": {
+      "count": 1,
+      "modules": {
+        "nova.compute.manager": 1
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: 0a9deb62-4fb2-432d-82da-9bdfab90e7bc] Cannot reboot instance: Impossibile trovare un gestore per il volume None.: VolumeDriverNotFound: Impossibile trovare un gestore per il volume None.",
+          "timestamp": "2018-06-30T00:25:17.406000",
+          "log_line": 10327
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 1,
+      "modules": {
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Exception during message handling: VolumeDriverNotFound: Impossibile trovare un gestore per il volume None.",
+          "timestamp": "2018-06-30T00:25:18.444000",
+          "log_line": 10332
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:38.910266"
+}

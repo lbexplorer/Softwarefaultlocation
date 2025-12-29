@@ -1,0 +1,60 @@
+{
+  "_id": "fault_Cinder_Test_121",
+  "case_id": "Cinder_Test_121",
+  "subsystem": "Cinder",
+  "test_case": "Test_121",
+  "primary_fault_type": "other_error",
+  "total_fault_entries": 4,
+  "fault_types_count": 3,
+  "fault_details": {
+    "unknown_error": {
+      "count": 1,
+      "modules": {
+        "cinder.volume.api": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Volume status must be available to reserve, but the status is creating.",
+          "timestamp": "2018-09-29T09:36:32.205000",
+          "log_line": 203
+        }
+      ],
+      "time_distribution": []
+    },
+    "other_error": {
+      "count": 2,
+      "modules": {
+        "cinder.scheduler.flows.create_volume": 1,
+        "cinder.volume.flows.common": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Failed to run task cinder.scheduler.flows.create_volume.ScheduleCreateVolumeTask;volume:create: 'NoneType' object has no attribute 'filter_by'",
+          "timestamp": "2018-09-29T09:34:35.317000",
+          "log_line": 237
+        },
+        {
+          "message": "Failed setting Volume 98dfeb5f-6dc9-4708-8de8-5e850c07ae8b to  error status.: AttributeError: 'NoneType' object has no attribute 'filter_by'",
+          "timestamp": "2018-09-29T09:34:35.322000",
+          "log_line": 239
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 1,
+      "modules": {
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Exception during message handling: AttributeError: 'NoneType' object has no attribute 'filter_by'",
+          "timestamp": "2018-09-29T09:34:35.406000",
+          "log_line": 291
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:29.329565"
+}

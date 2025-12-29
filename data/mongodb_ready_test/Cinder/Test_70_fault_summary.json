@@ -1,0 +1,52 @@
+{
+  "_id": "fault_Cinder_Test_70",
+  "case_id": "Cinder_Test_70",
+  "subsystem": "Cinder",
+  "test_case": "Test_70",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 4,
+  "fault_types_count": 2,
+  "fault_details": {
+    "unknown_error": {
+      "count": 1,
+      "modules": {
+        "cinder.volume.api": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Volume status must be available to reserve, but the status is creating.",
+          "timestamp": "2018-09-29T11:47:07.880000",
+          "log_line": 206
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 3,
+      "modules": {
+        "cinder.scheduler.flows.create_volume": 1,
+        "cinder.volume.flows.common": 1,
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Failed to run task cinder.scheduler.flows.create_volume.ScheduleCreateVolumeTask;volume:create: Use of empty request context is deprecated: CinderException: Use of empty request context is deprecated",
+          "timestamp": "2018-09-29T11:45:32.300000",
+          "log_line": 237
+        },
+        {
+          "message": "Failed setting Volume 1826e9f6-b787-4b25-846a-3a06c190ba16 to  error status.: CinderException: Use of empty request context is deprecated",
+          "timestamp": "2018-09-29T11:45:32.303000",
+          "log_line": 239
+        },
+        {
+          "message": "Exception during message handling: CinderException: Use of empty request context is deprecated",
+          "timestamp": "2018-09-29T11:45:32.396000",
+          "log_line": 291
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:42.710834"
+}

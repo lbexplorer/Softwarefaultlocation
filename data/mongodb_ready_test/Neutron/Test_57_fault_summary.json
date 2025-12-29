@@ -1,0 +1,36 @@
+{
+  "_id": "fault_Neutron_Test_57",
+  "case_id": "Neutron_Test_57",
+  "subsystem": "Neutron",
+  "test_case": "Test_57",
+  "primary_fault_type": "other_error",
+  "total_fault_entries": 4,
+  "fault_types_count": 1,
+  "fault_details": {
+    "other_error": {
+      "count": 4,
+      "modules": {
+        "neutron_lib.callbacks.manager": 4
+      },
+      "sample_messages": [
+        {
+          "message": "Error during notification for neutron.api.rpc.agentnotifiers.dhcp_rpc_agent_api.DhcpAgentNotifyAPI._native_event_send_dhcp_notification-1973836 subnet, after_create: KeyError: 'n_agents'",
+          "timestamp": "2018-09-12T14:47:52.238000",
+          "log_line": 7321
+        },
+        {
+          "message": "Error during notification for neutron.api.rpc.agentnotifiers.dhcp_rpc_agent_api.DhcpAgentNotifyAPI._native_event_send_dhcp_notification-1973836 port, after_create: KeyError: 'n_agents'",
+          "timestamp": "2018-09-12T14:48:40.114000",
+          "log_line": 7483
+        },
+        {
+          "message": "Error during notification for neutron.api.rpc.agentnotifiers.dhcp_rpc_agent_api.DhcpAgentNotifyAPI._after_router_interface_created-1973855 router_interface, after_create: KeyError: 'n_agents'",
+          "timestamp": "2018-09-12T14:48:41.400000",
+          "log_line": 7512
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:08:22.423066"
+}

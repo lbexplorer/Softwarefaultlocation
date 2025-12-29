@@ -1,0 +1,46 @@
+{
+  "_id": "fault_Cinder_Test_25",
+  "case_id": "Cinder_Test_25",
+  "subsystem": "Cinder",
+  "test_case": "Test_25",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 3,
+  "fault_types_count": 2,
+  "fault_details": {
+    "other_error": {
+      "count": 1,
+      "modules": {
+        "cinder.volume.api": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Volume status must be available to reserve, but the status is error.",
+          "timestamp": "2018-09-29T03:26:48.897000",
+          "log_line": 206
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 2,
+      "modules": {
+        "cinder.scheduler.flows.create_volume": 1,
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Failed to run task cinder.scheduler.flows.create_volume.ScheduleCreateVolumeTask;volume:create: : Exception",
+          "timestamp": "2018-09-29T03:25:00.265000",
+          "log_line": 227
+        },
+        {
+          "message": "Exception during message handling: Exception",
+          "timestamp": "2018-09-29T03:25:00.377000",
+          "log_line": 259
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:32.911225"
+}

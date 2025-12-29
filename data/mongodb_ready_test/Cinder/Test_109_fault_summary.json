@@ -1,0 +1,32 @@
+{
+  "_id": "fault_Cinder_Test_109",
+  "case_id": "Cinder_Test_109",
+  "subsystem": "Cinder",
+  "test_case": "Test_109",
+  "primary_fault_type": "other_error",
+  "total_fault_entries": 2,
+  "fault_types_count": 1,
+  "fault_details": {
+    "other_error": {
+      "count": 2,
+      "modules": {
+        "cinder.volume.api": 1,
+        "cinder.scheduler.flows.create_volume": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Volume status must be available to reserve, but the status is error.",
+          "timestamp": "2018-09-30T10:52:44.436000",
+          "log_line": 215
+        },
+        {
+          "message": "Failed to run task cinder.scheduler.flows.create_volume.ScheduleCreateVolumeTask;volume:create: No valid backend was found. No weighed backends available: NoValidBackend: No valid backend was found. No weighed backends available",
+          "timestamp": "2018-09-30T10:50:55.751000",
+          "log_line": 248
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:26.118732"
+}

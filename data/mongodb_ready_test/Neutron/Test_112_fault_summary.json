@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Neutron_Test_112",
+  "case_id": "Neutron_Test_112",
+  "subsystem": "Neutron",
+  "test_case": "Test_112",
+  "primary_fault_type": "connection_error",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "connection_error": {
+      "count": 1,
+      "modules": {
+        "neutron.pecan_wsgi.hooks.translation": 1
+      },
+      "sample_messages": [
+        {
+          "message": "POST failed.: TypeError: create_network_precommit() takes exactly 2 arguments (1 given)",
+          "timestamp": "2018-09-14T01:30:05.821000",
+          "log_line": 1156
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:08:13.117406"
+}

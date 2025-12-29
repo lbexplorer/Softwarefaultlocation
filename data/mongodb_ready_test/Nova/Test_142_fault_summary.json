@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Nova_Test_142",
+  "case_id": "Nova_Test_142",
+  "subsystem": "Nova",
+  "test_case": "Test_142",
+  "primary_fault_type": "other_error",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "other_error": {
+      "count": 1,
+      "modules": {
+        "oslo.service.loopingcall": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Fixed interval looping call 'nova.virt.libvirt.driver._wait_for_boot' failed: InstanceNotFound: Impossibile trovare l'istanza bc35d58b-8b92-4d28-adf4-03a35882f23e.",
+          "timestamp": "2018-06-30T02:45:35.584000",
+          "log_line": 5574
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:37.322349"
+}

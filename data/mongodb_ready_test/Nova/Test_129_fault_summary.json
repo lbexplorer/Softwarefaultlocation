@@ -1,0 +1,79 @@
+{
+  "_id": "fault_Nova_Test_129",
+  "case_id": "Nova_Test_129",
+  "subsystem": "Nova",
+  "test_case": "Test_129",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 42,
+  "fault_types_count": 3,
+  "fault_details": {
+    "code_exception": {
+      "count": 7,
+      "modules": {
+        "nova.compute.manager": 7
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: a1fb4358-b82c-4edf-9300-eb1f1a3c618a] Instance failed to spawn: ImageUnacceptable: L'immagine 6329a697-754f-48f3-abac-86c9e1886196 non \\xe8 accettabile: Impossibile convertire l'immagine in immagine non elaborata: L'immagine None non \\xe8 accettabile: Impossibile convertire l'immagine in raw: Unexpected error while running command.",
+          "timestamp": "2018-06-30T03:18:52.564000",
+          "log_line": 5439
+        },
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-06-30T03:18:52.564000",
+          "log_line": 5444
+        },
+        {
+          "message": "raise exception.ImageUnacceptable(image_id=image_href, reason=(_('Unable to convert image to raw: %(exp)s') % {'exp': exp}))",
+          "timestamp": "2018-06-30T03:18:52.564000",
+          "log_line": 5468
+        }
+      ],
+      "time_distribution": []
+    },
+    "resource_error": {
+      "count": 2,
+      "modules": {
+        "nova.compute.manager": 2
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 2200, in _build_resources",
+          "timestamp": "2018-06-30T03:18:52.564000",
+          "log_line": 5445
+        },
+        {
+          "message": "yield resources",
+          "timestamp": "2018-06-30T03:18:52.564000",
+          "log_line": 5446
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 33,
+      "modules": {
+        "nova.compute.manager": 33
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 2015, in _build_and_run_instance",
+          "timestamp": "2018-06-30T03:18:52.564000",
+          "log_line": 5447
+        },
+        {
+          "message": "block_device_info=block_device_info)",
+          "timestamp": "2018-06-30T03:18:52.564000",
+          "log_line": 5448
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/libvirt/driver.py\", line 2891, in spawn",
+          "timestamp": "2018-06-30T03:18:52.564000",
+          "log_line": 5449
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:34.464325"
+}

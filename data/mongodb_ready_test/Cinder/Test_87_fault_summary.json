@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Cinder_Test_87",
+  "case_id": "Cinder_Test_87",
+  "subsystem": "Cinder",
+  "test_case": "Test_87",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "code_exception": {
+      "count": 1,
+      "modules": {
+        "cinder.api.middleware.fault": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Caught error: <type 'exceptions.AttributeError'> 'NoneType' object has no attribute 'items': AttributeError: 'NoneType' object has no attribute 'items'",
+          "timestamp": "2018-09-29T02:22:00.678000",
+          "log_line": 261
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:46.540632"
+}

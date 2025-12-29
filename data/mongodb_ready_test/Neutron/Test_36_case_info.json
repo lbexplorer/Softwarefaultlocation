@@ -1,0 +1,40 @@
+{
+  "_id": "Neutron_Test_36",
+  "subsystem": "Neutron",
+  "test_case": "Test_36",
+  "log_file": "round_1.combined.formatted.log",
+  "log_file_path": "d:\\Python\\Softwarefaultlocation\\dataProcess\\data\\formatted_test\\fault\\Neutron\\Test_36\\round_1.combined.formatted.log",
+  "total_logs": 2014,
+  "error_logs": 2,
+  "primary_fault_type": "other_error",
+  "fault_type_distribution": {
+    "other_error": 1,
+    "resource_error": 1
+  },
+  "log_level_distribution": {
+    "DEBUG": 1750,
+    "WARNING": 18,
+    "INFO": 244,
+    "ERROR": 2
+  },
+  "top_error_modules": [
+    {
+      "module": "neutron_lib.callbacks.manager",
+      "error_count": 1
+    },
+    {
+      "module": "neutron.api.v2.resource",
+      "error_count": 1
+    }
+  ],
+  "time_range": {
+    "start_time": "2018-09-17T04:15:38.699000",
+    "end_time": "2018-09-17T04:19:32.050000"
+  },
+  "processed_time": "2025-12-26T17:08:18.299242",
+  "metadata": {
+    "source": "OpenStack Log",
+    "format_version": "1.0",
+    "processing_script": "process_logs_for_mongodb.py"
+  }
+}

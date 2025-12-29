@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Nova_Test_12",
+  "case_id": "Nova_Test_12",
+  "subsystem": "Nova",
+  "test_case": "Test_12",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "code_exception": {
+      "count": 1,
+      "modules": {
+        "nova.api.openstack.extensions": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Unexpected exception in API method: TypeError: _from_instance_pci_requests() takes exactly 2 arguments (1 given)",
+          "timestamp": "2018-07-02T19:55:57.253000",
+          "log_line": 2984
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:32.889093"
+}

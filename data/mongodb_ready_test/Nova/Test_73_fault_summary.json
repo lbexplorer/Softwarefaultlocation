@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Nova_Test_73",
+  "case_id": "Nova_Test_73",
+  "subsystem": "Nova",
+  "test_case": "Test_73",
+  "primary_fault_type": "connection_error",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "connection_error": {
+      "count": 1,
+      "modules": {
+        "nova.api.openstack.extensions": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Unexpected exception in API method: AttributeError: 'NoneType' object has no attribute 'mq_connection'",
+          "timestamp": "2018-06-26T15:57:40.160000",
+          "log_line": 6331
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:47:05.295852"
+}

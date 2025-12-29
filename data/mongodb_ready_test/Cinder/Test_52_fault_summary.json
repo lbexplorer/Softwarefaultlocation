@@ -1,0 +1,32 @@
+{
+  "_id": "fault_Cinder_Test_52",
+  "case_id": "Cinder_Test_52",
+  "subsystem": "Cinder",
+  "test_case": "Test_52",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 2,
+  "fault_types_count": 1,
+  "fault_details": {
+    "code_exception": {
+      "count": 2,
+      "modules": {
+        "cinder.api.middleware.fault": 1,
+        "nova.api.openstack.extensions": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Caught error: <type 'exceptions.Exception'> : Exception",
+          "timestamp": "2018-09-29T02:56:57.994000",
+          "log_line": 182
+        },
+        {
+          "message": "Unexpected exception in API method: ClientException: The server has either erred or is incapable of performing the requested operation. (HTTP 500) (Request-ID: req-d67abccb-5ef1-40e5-9fbb-3360935c7bc2)",
+          "timestamp": "2018-09-29T02:56:58.049000",
+          "log_line": 5548
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:39.002816"
+}

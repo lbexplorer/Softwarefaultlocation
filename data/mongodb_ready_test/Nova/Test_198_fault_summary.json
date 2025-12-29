@@ -1,0 +1,117 @@
+{
+  "_id": "fault_Nova_Test_198",
+  "case_id": "Nova_Test_198",
+  "subsystem": "Nova",
+  "test_case": "Test_198",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 30,
+  "fault_types_count": 5,
+  "fault_details": {
+    "other_error": {
+      "count": 2,
+      "modules": {
+        "nova.compute.manager": 2
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: c2ac7402-e747-48f5-8d00-f3e5a66adf61] Failure prepping block device: AttributeError: 'NoneType' object has no attribute 'root_device_name'",
+          "timestamp": "2018-06-28T01:31:53.219000",
+          "log_line": 5306
+        },
+        {
+          "message": "AttributeError: 'NoneType' object has no attribute 'root_device_name'",
+          "timestamp": "2018-06-28T01:31:53.219000",
+          "log_line": 5318
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 6,
+      "modules": {
+        "nova.compute.manager": 6
+      },
+      "sample_messages": [
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-06-28T01:31:53.219000",
+          "log_line": 5307
+        },
+        {
+          "message": "[instance: c2ac7402-e747-48f5-8d00-f3e5a66adf61] La build dell'istanza c2ac7402-e747-48f5-8d00-f3e5a66adf61 è stata interrotta: Errore durante l'esecuzione preparatoria del dispositivo di blocco.: BuildAbortException: La build dell'istanza c2ac7402-e747-48f5-8d00-f3e5a66adf61 \\xe8 stata interrotta: Errore durante l'esecuzione preparatoria del dispositivo di blocco.",
+          "timestamp": "2018-06-28T01:32:00.333000",
+          "log_line": 5336
+        },
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-06-28T01:32:00.333000",
+          "log_line": 5337
+        }
+      ],
+      "time_distribution": []
+    },
+    "resource_error": {
+      "count": 2,
+      "modules": {
+        "nova.compute.manager": 2
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 1331, in _build_resources",
+          "timestamp": "2018-06-28T01:31:53.219000",
+          "log_line": 5308
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 1351, in _build_resources",
+          "timestamp": "2018-06-28T01:32:00.333000",
+          "log_line": 5350
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 18,
+      "modules": {
+        "nova.compute.manager": 18
+      },
+      "sample_messages": [
+        {
+          "message": "self._default_block_device_names(instance, image_meta, block_device_mapping)",
+          "timestamp": "2018-06-28T01:31:53.219000",
+          "log_line": 5309
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 1007, in _default_block_device_names",
+          "timestamp": "2018-06-28T01:31:53.219000",
+          "log_line": 5310
+        },
+        {
+          "message": "self._default_device_names_for_instance(instance, root_device_name, ephemerals, swap, block_device_mapping)",
+          "timestamp": "2018-06-28T01:31:53.219000",
+          "log_line": 5311
+        }
+      ],
+      "time_distribution": []
+    },
+    "connection_error": {
+      "count": 2,
+      "modules": {
+        "nova.compute.manager": 2
+      },
+      "sample_messages": [
+        {
+          "message": "self._build_and_run_instance(context, instance, image, decoded_files, admin_password, requested_networks, security_groups, block_device_mapping, node, limits, filter_properties)",
+          "timestamp": "2018-06-28T01:32:00.333000",
+          "log_line": 5339
+        },
+        {
+          "message": "with self._build_resources(context, instance, requested_networks, security_groups, image_meta, block_device_mapping) as resources:",
+          "timestamp": "2018-06-28T01:32:00.333000",
+          "log_line": 5347
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:46.804596"
+}

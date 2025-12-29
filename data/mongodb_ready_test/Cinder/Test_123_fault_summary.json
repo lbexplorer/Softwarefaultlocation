@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Cinder_Test_123",
+  "case_id": "Cinder_Test_123",
+  "subsystem": "Cinder",
+  "test_case": "Test_123",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "code_exception": {
+      "count": 1,
+      "modules": {
+        "cinder.api.middleware.fault": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Caught error: <type 'exceptions.KeyError'> 'created_at': KeyError: 'created_at'",
+          "timestamp": "2018-09-29T11:02:38.120000",
+          "log_line": 150
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:29.832055"
+}

@@ -1,0 +1,60 @@
+{
+  "_id": "fault_Cinder_Test_40",
+  "case_id": "Cinder_Test_40",
+  "subsystem": "Cinder",
+  "test_case": "Test_40",
+  "primary_fault_type": "other_error",
+  "total_fault_entries": 4,
+  "fault_types_count": 3,
+  "fault_details": {
+    "unknown_error": {
+      "count": 1,
+      "modules": {
+        "cinder.volume.api": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Volume status must be available to reserve, but the status is creating.",
+          "timestamp": "2018-09-29T07:08:41.323000",
+          "log_line": 207
+        }
+      ],
+      "time_distribution": []
+    },
+    "other_error": {
+      "count": 2,
+      "modules": {
+        "cinder.scheduler.flows.create_volume": 1,
+        "cinder.volume.flows.common": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Failed to run task cinder.scheduler.flows.create_volume.ScheduleCreateVolumeTask;volume:create: volume_update() takes exactly 3 arguments (2 given)",
+          "timestamp": "2018-09-29T07:07:07.183000",
+          "log_line": 237
+        },
+        {
+          "message": "Failed setting Volume 547ee6e3-a956-49d6-bdce-198486aaf005 to  error status.: TypeError: volume_update() takes exactly 3 arguments (2 given)",
+          "timestamp": "2018-09-29T07:07:07.188000",
+          "log_line": 239
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 1,
+      "modules": {
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Exception during message handling: TypeError: volume_update() takes exactly 3 arguments (2 given)",
+          "timestamp": "2018-09-29T07:07:07.258000",
+          "log_line": 275
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:36.604533"
+}

@@ -1,0 +1,11 @@
+{
+  "_id": "fault_Nova_Test_15",
+  "case_id": "Nova_Test_15",
+  "subsystem": "Nova",
+  "test_case": "Test_15",
+  "primary_fault_type": "no_error",
+  "total_fault_entries": 0,
+  "fault_types_count": 0,
+  "fault_details": {},
+  "processed_time": "2025-12-26T16:46:38.550008"
+}

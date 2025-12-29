@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>软件故障定位数据管理系统</title>
+    <!-- 使用国内CDN的Bootstrap -->
+    <link rel="stylesheet" href="https://cdn.bootcdn.net/ajax/libs/bootstrap/5.3.0/css/bootstrap.min.css">
+    <!-- 引入Chart.js用于数据可视化 -->
+    <script src="https://cdn.bootcdn.net/ajax/libs/Chart.js/4.4.0/chart.umd.min.js"></script>
+    <style>
+        body {
+            font-family: 'Microsoft YaHei', sans-serif;
+            background-color: #f8f9fa;
+        }
+        .dashboard-card {
+            margin-bottom: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        .dashboard-card .card-body {
+            padding: 20px;
+        }
+        .dashboard-card .card-title {
+            font-size: 1.2rem;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+        .stats-number {
+            font-size: 2rem;
+            font-weight: 700;
+            color: #0d6efd;
+        }
+        .chart-container {
+            height: 300px;
+            margin-bottom: 20px;
+        }
+        .nav-tabs .nav-link.active {
+            background-color: #0d6efd;
+            color: white;
+        }
+        .modal-body {
+            max-height: 60vh;
+            overflow-y: auto;
+        }
+        .data-table-container {
+            overflow-x: auto;
+            margin-bottom: 20px;
+        }
+        .search-bar {
+            margin-bottom: 20px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container-fluid">
+        <!-- 页面标题 -->
+        <header class="py-4 bg-white border-bottom">
+            <div class="container">
+                <h1 class="display-5 fw-bold">软件故障定位数据管理系统</h1>
+                <p class="lead">MongoDB数据可视化与管理平台</p>
+            </div>
+        </header>
+
+        <!-- 主内容区域 -->
+        <main class="container py-4">
+            <!-- 数据概览 -->
+            <section class="mb-5">
+                <h2 class="h4 mb-4">数据概览</h2>
+                <div class="row">
+                    <div class="col-md-4">
+                        <div class="card dashboard-card">
+                            <div class="card-body">
+                                <h3 class="card-title">日志总数</h3>
+                                <div class="stats-number" id="total-logs">--</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card dashboard-card">
+                            <div class="card-body">
+                                <h3 class="card-title">故障总数</h3>
+                                <div class="stats-number" id="total-faults">--</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4">
+                        <div class="card dashboard-card">
+                            <div class="card-body">
+                                <h3 class="card-title">测试用例总数</h3>
+                                <div class="stats-number" id="total-test-cases">--</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 数据统计图表 -->
+            <section class="mb-5">
+                <h2 class="h4 mb-4">数据统计</h2>
+                <div class="row">
+                    <div class="col-md-6">
+                        <div class="card dashboard-card">
+                            <div class="card-body">
+                                <h3 class="card-title">日志按级别统计</h3>
+                                <div class="chart-container">
+                                    <canvas id="log-level-chart"></canvas>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card dashboard-card">
+                            <div class="card-body">
+                                <h3 class="card-title">日志按子系统统计</h3>
+                                <div class="chart-container">
+                                    <canvas id="log-subsystem-chart"></canvas>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card dashboard-card">
+                            <div class="card-body">
+                                <h3 class="card-title">故障按类型统计</h3>
+                                <div class="chart-container">
+                                    <canvas id="fault-type-chart"></canvas>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-6">
+                        <div class="card dashboard-card">
+                            <div class="card-body">
+                                <h3 class="card-title">故障按子系统统计</h3>
+                                <div class="chart-container">
+                                    <canvas id="fault-subsystem-chart"></canvas>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 数据操作 -->
+            <section class="mb-5">
+                <h2 class="h4 mb-4">数据操作</h2>
+                <div class="card dashboard-card">
+                    <div class="card-body">
+                        <!-- 导航标签 -->
+                        <ul class="nav nav-tabs" id="data-tabs" role="tablist">
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link active" id="logs-tab" data-bs-toggle="tab" data-bs-target="#logs-content" type="button" role="tab">日志数据</button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="faults-tab" data-bs-toggle="tab" data-bs-target="#faults-content" type="button" role="tab">故障摘要</button>
+                            </li>
+                            <li class="nav-item" role="presentation">
+                                <button class="nav-link" id="test-cases-tab" data-bs-toggle="tab" data-bs-target="#test-cases-content" type="button" role="tab">测试用例</button>
+                            </li>
+                        </ul>
+
+                        <!-- 标签内容 -->
+                        <div class="tab-content" id="data-tabs-content">
+                            <!-- 日志数据标签内容 -->
+                            <div class="tab-pane fade show active" id="logs-content" role="tabpanel">
+                                <!-- 搜索和筛选 -->
+                                <div class="search-bar">
+                                    <div class="row g-3 align-items-end">
+                                        <div class="col-md-3">
+                                            <label for="log-subsystem-filter" class="form-label">子系统</label>
+                                            <select class="form-select" id="log-subsystem-filter">
+                                                <option value="">全部</option>
+                                            </select>
+                                        </div>
+                                        <div class="col-md-3">
+                                            <label for="log-level-filter" class="form-label">日志级别</label>
+                                            <select class="form-select" id="log-level-filter">
+                                                <option value="">全部</option>
+                                            </select>
+                                        </div>
+                                        <div class="col-md-3">
+                                            <label for="log-search" class="form-label">搜索</label>
+                                            <input type="text" class="form-control" id="log-search" placeholder="日志内容搜索">
+                                        </div>
+                                        <div class="col-md-3">
+                                            <button class="btn btn-success me-2" onclick="openAddDataModal('log')">添加日志</button>
+                                            <button class="btn btn-primary" onclick="searchLogs()">搜索</button>
+                                            <button class="btn btn-secondary ms-2" onclick="resetLogFilters()">重置</button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- 数据表格 -->
+                                <div class="data-table-container">
+                                    <table class="table table-striped table-hover">
+                                        <thead>
+                                            <tr>
+                                                <th>ID</th>
+                                                <th>时间戳</th>
+                                                <th>子系统</th>
+                                                <th>测试用例</th>
+                                                <th>级别</th>
+                                                <th>消息</th>
+                                                <th>操作</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody id="logs-table-body">
+                                            <!-- 表格内容将通过JavaScript动态生成 -->
+                                        </tbody>
+                                    </table>
+                                </div>
+
+                                <!-- 分页 -->
+                                <nav aria-label="Page navigation">
+                                    <ul class="pagination justify-content-center" id="logs-pagination">
+                                        <!-- 分页按钮将通过JavaScript动态生成 -->
+                                    </ul>
+                                </nav>
+                            </div>
+
+                            <!-- 故障摘要标签内容 -->
+                            <div class="tab-pane fade" id="faults-content" role="tabpanel">
+                                <!-- 搜索和筛选 -->
+                                <div class="search-bar">
+                                    <div class="row g-3 align-items-end">
+                                        <div class="col-md-4">
+                                            <label for="fault-subsystem-filter" class="form-label">子系统</label>
+                                            <select class="form-select" id="fault-subsystem-filter">
+                                                <option value="">全部</option>
+                                            </select>
+                                        </div>
+                                        <div class="col-md-4">
+                                            <label for="fault-search" class="form-label">搜索</label>
+                                            <input type="text" class="form-control" id="fault-search" placeholder="故障描述搜索">
+                                        </div>
+                                        <div class="col-md-4">
+                                            <button class="btn btn-success me-2" onclick="openAddDataModal('fault')">添加故障</button>
+                                            <button class="btn btn-primary" onclick="searchFaults()">搜索</button>
+                                            <button class="btn btn-secondary ms-2" onclick="resetFaultFilters()">重置</button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- 数据表格 -->
+                                <div class="data-table-container">
+                                    <table class="table table-striped table-hover">
+                                        <thead>
+                                            <tr>
+                                                <th>ID</th>
+                                                <th>子系统</th>
+                                                <th>测试用例</th>
+                                                <th>故障类型</th>
+                                                <th>故障描述</th>
+                                                <th>操作</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody id="faults-table-body">
+                                            <!-- 表格内容将通过JavaScript动态生成 -->
+                                        </tbody>
+                                    </table>
+                                </div>
+
+                                <!-- 分页 -->
+                                <nav aria-label="Page navigation">
+                                    <ul class="pagination justify-content-center" id="faults-pagination">
+                                        <!-- 分页按钮将通过JavaScript动态生成 -->
+                                    </ul>
+                                </nav>
+                            </div>
+
+                            <!-- 测试用例标签内容 -->
+                            <div class="tab-pane fade" id="test-cases-content" role="tabpanel">
+                                <!-- 搜索和筛选 -->
+                                <div class="search-bar">
+                                    <div class="row g-3 align-items-end">
+                                        <div class="col-md-6">
+                                            <label for="test-case-search" class="form-label">搜索</label>
+                                            <input type="text" class="form-control" id="test-case-search" placeholder="测试用例搜索">
+                                        </div>
+                                        <div class="col-md-6">
+                                            <button class="btn btn-success me-2" onclick="openAddDataModal('testCase')">添加测试用例</button>
+                                            <button class="btn btn-primary" onclick="searchTestCases()">搜索</button>
+                                            <button class="btn btn-secondary ms-2" onclick="resetTestCaseFilters()">重置</button>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- 数据表格 -->
+                                <div class="data-table-container">
+                                    <table class="table table-striped table-hover">
+                                        <thead>
+                                            <tr>
+                                                <th>ID</th>
+                                                <th>子系统</th>
+                                                <th>测试用例名称</th>
+                                                <th>测试结果</th>
+                                                <th>操作</th>
+                                            </tr>
+                                        </thead>
+                                        <tbody id="test-cases-table-body">
+                                            <!-- 表格内容将通过JavaScript动态生成 -->
+                                        </tbody>
+                                    </table>
+                                </div>
+
+                                <!-- 分页 -->
+                                <nav aria-label="Page navigation">
+                                    <ul class="pagination justify-content-center" id="test-cases-pagination">
+                                        <!-- 分页按钮将通过JavaScript动态生成 -->
+                                    </ul>
+                                </nav>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <!-- 添加数据模态框 -->
+    <div class="modal fade" id="add-data-modal" tabindex="-1" aria-labelledby="add-data-modal-label" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="add-data-modal-label">添加数据</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <!-- 添加数据表单将通过JavaScript动态生成 -->
+                    <div id="add-data-form-container"></div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">关闭</button>
+                    <button type="button" class="btn btn-primary" onclick="saveNewData()">保存</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 编辑数据模态框 -->
+    <div class="modal fade" id="edit-data-modal" tabindex="-1" aria-labelledby="edit-data-modal-label" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="edit-data-modal-label">编辑数据</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <!-- 编辑数据表单将通过JavaScript动态生成 -->
+                    <div id="edit-data-form-container"></div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">关闭</button>
+                    <button type="button" class="btn btn-primary" onclick="updateData()">更新</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 数据详情模态框 -->
+    <div class="modal fade" id="view-data-modal" tabindex="-1" aria-labelledby="view-data-modal-label" aria-hidden="true">
+        <div class="modal-dialog modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title" id="view-data-modal-label">数据详情</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <!-- 数据详情将通过JavaScript动态生成 -->
+                    <div id="view-data-content"></div>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">关闭</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 引入Bootstrap JS -->
+    <script src="https://cdn.bootcdn.net/ajax/libs/bootstrap/5.3.0/js/bootstrap.bundle.min.js"></script>
+    <!-- 引入JavaScript文件 -->
+    <script src="js/api.js"></script>
+    <script src="js/tables.js"></script>
+    <script src="js/modals.js"></script>
+    <script src="js/app.js"></script>
+    <script src="js/charts.js"></script>
+</body>
+</html>

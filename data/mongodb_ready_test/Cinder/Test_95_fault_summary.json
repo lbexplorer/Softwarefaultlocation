@@ -1,0 +1,57 @@
+{
+  "_id": "fault_Cinder_Test_95",
+  "case_id": "Cinder_Test_95",
+  "subsystem": "Cinder",
+  "test_case": "Test_95",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 8,
+  "fault_types_count": 2,
+  "fault_details": {
+    "other_error": {
+      "count": 2,
+      "modules": {
+        "cinder.volume.api": 1,
+        "cinder.scheduler.flows.create_volume": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Volume status must be available to reserve, but the status is error.",
+          "timestamp": "2018-09-28T14:25:19.799000",
+          "log_line": 210
+        },
+        {
+          "message": "Failed to run task cinder.scheduler.flows.create_volume.ScheduleCreateVolumeTask;volume:create: No valid backend was found. Exceeded max scheduling attempts 3 for volume None: NoValidBackend: No valid backend was found. Exceeded max scheduling attempts 3 for volume None",
+          "timestamp": "2018-09-28T14:24:14.908000",
+          "log_line": 288
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 6,
+      "modules": {
+        "cinder.scheduler.filter_scheduler": 3,
+        "oslo_messaging.rpc.server": 3
+      },
+      "sample_messages": [
+        {
+          "message": "Error scheduling None from last vol-service: localhost.localdomain@lvm#lvm : [u'Traceback (most recent call last):\\n', u'  File \"/usr/lib/python2.7/site-packages/taskflow/engines/action_engine/executor.py\", line 53, in _execute_task\\n    result = task.execute(**arguments)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 526, in execute\\n    model_update = self._create_from_image(context, volume, **volume_spec)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 493, in _create_from_image\\n    self._handle_bootable_volume_glance_meta(context, volume, image_id=image_id, image_meta=image_meta)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 245, in _handle_bootable_volume_glance_meta\\n    self._capture_volume_image_metadata(context, volume.id, image_id, image_meta)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 343, in _capture_volume_image_metadata\\n    self.db.volume_glance_metadata_bulk_create(volume_id, volume_metadata)\\n', u'TypeError: volume_glance_metadata_bulk_create() takes exactly 3 arguments (2 given)\\n']",
+          "timestamp": "2018-09-28T14:23:52.887000",
+          "log_line": 247
+        },
+        {
+          "message": "Error scheduling None from last vol-service: localhost.localdomain@lvm#lvm : [u'Traceback (most recent call last):\\n', u'  File \"/usr/lib/python2.7/site-packages/taskflow/engines/action_engine/executor.py\", line 53, in _execute_task\\n    result = task.execute(**arguments)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 526, in execute\\n    model_update = self._create_from_image(context, volume, **volume_spec)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 493, in _create_from_image\\n    self._handle_bootable_volume_glance_meta(context, volume, image_id=image_id, image_meta=image_meta)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 245, in _handle_bootable_volume_glance_meta\\n    self._capture_volume_image_metadata(context, volume.id, image_id, image_meta)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 343, in _capture_volume_image_metadata\\n    self.db.volume_glance_metadata_bulk_create(volume_id, volume_metadata)\\n', u'TypeError: volume_glance_metadata_bulk_create() takes exactly 3 arguments (2 given)\\n']",
+          "timestamp": "2018-09-28T14:24:05.226000",
+          "log_line": 266
+        },
+        {
+          "message": "Error scheduling None from last vol-service: localhost.localdomain@lvm#lvm : [u'Traceback (most recent call last):\\n', u'  File \"/usr/lib/python2.7/site-packages/taskflow/engines/action_engine/executor.py\", line 53, in _execute_task\\n    result = task.execute(**arguments)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 526, in execute\\n    model_update = self._create_from_image(context, volume, **volume_spec)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 493, in _create_from_image\\n    self._handle_bootable_volume_glance_meta(context, volume, image_id=image_id, image_meta=image_meta)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 245, in _handle_bootable_volume_glance_meta\\n    self._capture_volume_image_metadata(context, volume.id, image_id, image_meta)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 343, in _capture_volume_image_metadata\\n    self.db.volume_glance_metadata_bulk_create(volume_id, volume_metadata)\\n', u'TypeError: volume_glance_metadata_bulk_create() takes exactly 3 arguments (2 given)\\n']",
+          "timestamp": "2018-09-28T14:24:14.799000",
+          "log_line": 285
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:48.371798"
+}

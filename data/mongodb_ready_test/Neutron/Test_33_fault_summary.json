@@ -1,0 +1,74 @@
+{
+  "_id": "fault_Neutron_Test_33",
+  "case_id": "Neutron_Test_33",
+  "subsystem": "Neutron",
+  "test_case": "Test_33",
+  "primary_fault_type": "other_error",
+  "total_fault_entries": 7,
+  "fault_types_count": 3,
+  "fault_details": {
+    "other_error": {
+      "count": 3,
+      "modules": {
+        "neutron.agent.dhcp.agent": 3
+      },
+      "sample_messages": [
+        {
+          "message": "Unable to enable dhcp for 5e9f3097-7b3c-4920-9630-0cf8a3cab35b.: AttributeError: 'NoneType' object has no attribute 'session'",
+          "timestamp": "2018-09-14T15:44:39.518000",
+          "log_line": 956
+        },
+        {
+          "message": "Unable to enable dhcp for 5e9f3097-7b3c-4920-9630-0cf8a3cab35b.: AttributeError: 'NoneType' object has no attribute 'session'",
+          "timestamp": "2018-09-14T15:44:40.757000",
+          "log_line": 1243
+        },
+        {
+          "message": "Unable to enable dhcp for 5e9f3097-7b3c-4920-9630-0cf8a3cab35b.: AttributeError: 'NoneType' object has no attribute 'session'",
+          "timestamp": "2018-09-14T15:45:08.100000",
+          "log_line": 1535
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 3,
+      "modules": {
+        "oslo_messaging.rpc.server": 3
+      },
+      "sample_messages": [
+        {
+          "message": "Exception during message handling: AttributeError: 'NoneType' object has no attribute 'session'",
+          "timestamp": "2018-09-14T15:44:37.918000",
+          "log_line": 2519
+        },
+        {
+          "message": "Exception during message handling: AttributeError: 'NoneType' object has no attribute 'session'",
+          "timestamp": "2018-09-14T15:44:40.698000",
+          "log_line": 2607
+        },
+        {
+          "message": "Exception during message handling: AttributeError: 'NoneType' object has no attribute 'session'",
+          "timestamp": "2018-09-14T15:45:08.042000",
+          "log_line": 2721
+        }
+      ],
+      "time_distribution": []
+    },
+    "resource_error": {
+      "count": 1,
+      "modules": {
+        "neutron.api.v2.resource": 1
+      },
+      "sample_messages": [
+        {
+          "message": "add_router_interface failed: No details.: AttributeError: 'NoneType' object has no attribute 'session'",
+          "timestamp": "2018-09-14T15:45:21.171000",
+          "log_line": 2824
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:08:17.869464"
+}

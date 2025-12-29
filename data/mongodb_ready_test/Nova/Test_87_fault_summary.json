@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Nova_Test_87",
+  "case_id": "Nova_Test_87",
+  "subsystem": "Nova",
+  "test_case": "Test_87",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "code_exception": {
+      "count": 1,
+      "modules": {
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Exception during message handling: Exception",
+          "timestamp": "2018-07-02T20:50:49.660000",
+          "log_line": 5137
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:47:07.944969"
+}

@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Nova_Test_127",
+  "case_id": "Nova_Test_127",
+  "subsystem": "Nova",
+  "test_case": "Test_127",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "code_exception": {
+      "count": 1,
+      "modules": {
+        "nova.api.openstack.extensions": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Unexpected exception in API method: TypeError: attribute name must be string, not 'NoneType'",
+          "timestamp": "2018-06-30T08:34:34.933000",
+          "log_line": 2991
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:34.231988"
+}

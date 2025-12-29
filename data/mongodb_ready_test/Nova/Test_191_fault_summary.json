@@ -1,0 +1,134 @@
+{
+  "_id": "fault_Nova_Test_191",
+  "case_id": "Nova_Test_191",
+  "subsystem": "Nova",
+  "test_case": "Test_191",
+  "primary_fault_type": "connection_error",
+  "total_fault_entries": 252,
+  "fault_types_count": 5,
+  "fault_details": {
+    "connection_error": {
+      "count": 133,
+      "modules": {
+        "nova.network.base_api": 108,
+        "nova.compute.manager": 25
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: d5393dd7-ad81-4d50-b7d2-8fc2056b4207] Failed storing info cache: TypeError: 'NoneType' object has no attribute '__getitem__'",
+          "timestamp": "2018-06-27T12:56:26.350000",
+          "log_line": 5639
+        },
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-06-27T12:56:26.350000",
+          "log_line": 5655
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/network/base_api.py\", line 55, in update_instance_cache_with_nw_info",
+          "timestamp": "2018-06-27T12:56:26.350000",
+          "log_line": 5656
+        }
+      ],
+      "time_distribution": []
+    },
+    "other_error": {
+      "count": 6,
+      "modules": {
+        "nova.compute.manager": 6
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: d5393dd7-ad81-4d50-b7d2-8fc2056b4207] Instance failed to spawn: TypeError: 'NoneType' object has no attribute '__getitem__'",
+          "timestamp": "2018-06-27T12:56:26.362000",
+          "log_line": 5752
+        },
+        {
+          "message": "TypeError: 'NoneType' object has no attribute '__getitem__'",
+          "timestamp": "2018-06-27T12:56:26.362000",
+          "log_line": 5829
+        },
+        {
+          "message": "TypeError: 'NoneType' object has no attribute '__getitem__'",
+          "timestamp": "2018-06-27T12:56:26.362000",
+          "log_line": 5844
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 12,
+      "modules": {
+        "nova.compute.manager": 11,
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-06-27T12:56:26.362000",
+          "log_line": 5768
+        },
+        {
+          "message": "LOG.exception(_LE('Failed storing info cache'), instance=instance)",
+          "timestamp": "2018-06-27T12:56:26.362000",
+          "log_line": 5810
+        },
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-06-27T12:56:26.362000",
+          "log_line": 5830
+        }
+      ],
+      "time_distribution": []
+    },
+    "resource_error": {
+      "count": 3,
+      "modules": {
+        "nova.compute.manager": 3
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 2200, in _build_resources",
+          "timestamp": "2018-06-27T12:56:26.362000",
+          "log_line": 5769
+        },
+        {
+          "message": "yield resources",
+          "timestamp": "2018-06-27T12:56:26.362000",
+          "log_line": 5770
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 2227, in _build_resources",
+          "timestamp": "2018-06-27T12:56:30.352000",
+          "log_line": 6161
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 98,
+      "modules": {
+        "nova.compute.manager": 98
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 2015, in _build_and_run_instance",
+          "timestamp": "2018-06-27T12:56:26.362000",
+          "log_line": 5771
+        },
+        {
+          "message": "block_device_info=block_device_info)",
+          "timestamp": "2018-06-27T12:56:26.362000",
+          "log_line": 5772
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/libvirt/driver.py\", line 2891, in spawn",
+          "timestamp": "2018-06-27T12:56:26.362000",
+          "log_line": 5773
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:45.721553"
+}

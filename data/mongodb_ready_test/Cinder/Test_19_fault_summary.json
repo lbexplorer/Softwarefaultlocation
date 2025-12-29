@@ -1,0 +1,52 @@
+{
+  "_id": "fault_Cinder_Test_19",
+  "case_id": "Cinder_Test_19",
+  "subsystem": "Cinder",
+  "test_case": "Test_19",
+  "primary_fault_type": "other_error",
+  "total_fault_entries": 4,
+  "fault_types_count": 2,
+  "fault_details": {
+    "other_error": {
+      "count": 2,
+      "modules": {
+        "cinder.volume.api": 1,
+        "cinder.volume.flows.manager.create_volume": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Volume status must be available to reserve, but the status is error.",
+          "timestamp": "2018-09-28T23:09:40.155000",
+          "log_line": 205
+        },
+        {
+          "message": "Volume 0768b671-2e8f-4915-ac7f-1420fdd3a92a: create failed",
+          "timestamp": "2018-09-28T23:07:53.851000",
+          "log_line": 515
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 2,
+      "modules": {
+        "cinder.volume.flows.manager.create_volume": 1,
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Failed to copy image 6bedfc91-1515-4178-b489-2e76dfb682cc to volume: 0768b671-2e8f-4915-ac7f-1420fdd3a92a: ProcessExecutionError: Unexpected error while running command.",
+          "timestamp": "2018-09-28T23:07:53.644000",
+          "log_line": 456
+        },
+        {
+          "message": "Exception during message handling: ImageCopyFailure: Failed to copy image to volume: qemu-img: Could not open 'None': Could not open 'None': No such file or directory",
+          "timestamp": "2018-09-28T23:07:53.937000",
+          "log_line": 520
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:31.516651"
+}

@@ -1,0 +1,36 @@
+{
+  "_id": "fault_Cinder_Test_45",
+  "case_id": "Cinder_Test_45",
+  "subsystem": "Cinder",
+  "test_case": "Test_45",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 6,
+  "fault_types_count": 1,
+  "fault_details": {
+    "code_exception": {
+      "count": 6,
+      "modules": {
+        "cinder.api.middleware.fault": 6
+      },
+      "sample_messages": [
+        {
+          "message": "Caught error: <type 'exceptions.Exception'> : Exception",
+          "timestamp": "2018-09-28T21:38:57.497000",
+          "log_line": 128
+        },
+        {
+          "message": "Caught error: <type 'exceptions.Exception'> : Exception",
+          "timestamp": "2018-09-28T21:39:09.811000",
+          "log_line": 193
+        },
+        {
+          "message": "Caught error: <type 'exceptions.Exception'> : Exception",
+          "timestamp": "2018-09-28T21:39:28.274000",
+          "log_line": 258
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:37.496814"
+}

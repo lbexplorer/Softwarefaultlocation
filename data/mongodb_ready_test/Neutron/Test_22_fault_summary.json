@@ -1,0 +1,40 @@
+{
+  "_id": "fault_Neutron_Test_22",
+  "case_id": "Neutron_Test_22",
+  "subsystem": "Neutron",
+  "test_case": "Test_22",
+  "primary_fault_type": "other_error",
+  "total_fault_entries": 2,
+  "fault_types_count": 2,
+  "fault_details": {
+    "other_error": {
+      "count": 1,
+      "modules": {
+        "neutron_lib.callbacks.manager": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Error during notification for neutron.api.rpc.agentnotifiers.dhcp_rpc_agent_api.DhcpAgentNotifyAPI._native_event_send_dhcp_notification--9223372036851229628 subnet, after_create: AttributeError: 'NoneType' object has no attribute '_enginefacade_context'",
+          "timestamp": "2018-09-14T03:49:31.959000",
+          "log_line": 1627
+        }
+      ],
+      "time_distribution": []
+    },
+    "resource_error": {
+      "count": 1,
+      "modules": {
+        "neutron.api.v2.resource": 1
+      },
+      "sample_messages": [
+        {
+          "message": "add_router_interface failed: No details.: AttributeError: 'NoneType' object has no attribute '_enginefacade_context'",
+          "timestamp": "2018-09-14T03:50:20.258000",
+          "log_line": 1774
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:08:16.498433"
+}

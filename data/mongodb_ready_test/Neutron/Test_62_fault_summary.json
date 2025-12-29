@@ -1,0 +1,54 @@
+{
+  "_id": "fault_Neutron_Test_62",
+  "case_id": "Neutron_Test_62",
+  "subsystem": "Neutron",
+  "test_case": "Test_62",
+  "primary_fault_type": "resource_error",
+  "total_fault_entries": 3,
+  "fault_types_count": 3,
+  "fault_details": {
+    "resource_error": {
+      "count": 1,
+      "modules": {
+        "neutron.api.v2.resource": 1
+      },
+      "sample_messages": [
+        {
+          "message": "update failed: No details.: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-09-12T20:31:44.036000",
+          "log_line": 7863
+        }
+      ],
+      "time_distribution": []
+    },
+    "other_error": {
+      "count": 1,
+      "modules": {
+        "neutron.pecan_wsgi.hooks.translation": 1
+      },
+      "sample_messages": [
+        {
+          "message": "DELETE failed.: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-09-12T20:43:30.623000",
+          "log_line": 8789
+        }
+      ],
+      "time_distribution": []
+    },
+    "connection_error": {
+      "count": 1,
+      "modules": {
+        "nova.api.openstack.compute.floating_ips": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Unable to associate floating IP 172.24.4.9 to fixed IP 11.210.1.12 for instance 38fe8f8c-4b0f-43cf-b428-a67668131aa0. Error: External network bcf73fc2-8df6-4f12-801c-ef4abf269c73 is not reachable from subnet 6883f93d-c365-4079-b3e6-14645e463c5a.  Therefore, cannot associate Port 7ce1bc97-8f47-48ef-bccc-587d1c36c655 with a Floating IP.",
+          "timestamp": "2018-09-12T20:33:21.631000",
+          "log_line": 9094
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:08:23.642843"
+}

@@ -1,0 +1,113 @@
+{
+  "_id": "fault_Neutron_Test_88",
+  "case_id": "Neutron_Test_88",
+  "subsystem": "Neutron",
+  "test_case": "Test_88",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 18,
+  "fault_types_count": 5,
+  "fault_details": {
+    "code_exception": {
+      "count": 4,
+      "modules": {
+        "nova.compute.manager": 3,
+        "nova.scheduler.utils": 1
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: 347a6ced-a6e2-4c95-80c6-f004e5ce6c82] Instance failed to spawn: NovaException: Unsupported VIF type unbound convert '_nova_to_osvif_vif_unbound'",
+          "timestamp": "2018-09-13T19:43:56.829000",
+          "log_line": 4921
+        },
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-09-13T19:43:56.829000",
+          "log_line": 4922
+        },
+        {
+          "message": "NovaException: Unsupported VIF type unbound convert '_nova_to_osvif_vif_unbound'",
+          "timestamp": "2018-09-13T19:43:56.829000",
+          "log_line": 4937
+        }
+      ],
+      "time_distribution": []
+    },
+    "resource_error": {
+      "count": 2,
+      "modules": {
+        "nova.compute.manager": 2
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 2200, in _build_resources",
+          "timestamp": "2018-09-13T19:43:56.829000",
+          "log_line": 4923
+        },
+        {
+          "message": "yield resources",
+          "timestamp": "2018-09-13T19:43:56.829000",
+          "log_line": 4924
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 9,
+      "modules": {
+        "nova.compute.manager": 9
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 2015, in _build_and_run_instance",
+          "timestamp": "2018-09-13T19:43:56.829000",
+          "log_line": 4925
+        },
+        {
+          "message": "block_device_info=block_device_info)",
+          "timestamp": "2018-09-13T19:43:56.829000",
+          "log_line": 4926
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/libvirt/driver.py\", line 2898, in spawn",
+          "timestamp": "2018-09-13T19:43:56.829000",
+          "log_line": 4927
+        }
+      ],
+      "time_distribution": []
+    },
+    "configuration_error": {
+      "count": 2,
+      "modules": {
+        "nova.compute.manager": 2
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/libvirt/driver.py\", line 5035, in _get_guest_config",
+          "timestamp": "2018-09-13T19:43:56.829000",
+          "log_line": 4931
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/libvirt/vif.py\", line 554, in get_config",
+          "timestamp": "2018-09-13T19:43:56.829000",
+          "log_line": 4933
+        }
+      ],
+      "time_distribution": []
+    },
+    "connection_error": {
+      "count": 1,
+      "modules": {
+        "nova.compute.manager": 1
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/network/os_vif_util.py\", line 486, in nova_to_osvif_vif",
+          "timestamp": "2018-09-13T19:43:56.829000",
+          "log_line": 4935
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:08:27.464281"
+}

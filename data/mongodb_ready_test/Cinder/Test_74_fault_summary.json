@@ -1,0 +1,89 @@
+{
+  "_id": "fault_Cinder_Test_74",
+  "case_id": "Cinder_Test_74",
+  "subsystem": "Cinder",
+  "test_case": "Test_74",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 39,
+  "fault_types_count": 3,
+  "fault_details": {
+    "code_exception": {
+      "count": 10,
+      "modules": {
+        "cinder.api.middleware.fault": 1,
+        "cinder.brick.local_dev.lvm": 3,
+        "oslo_messaging.rpc.server": 2,
+        "nova.compute.manager": 4
+      },
+      "sample_messages": [
+        {
+          "message": "Caught error: <class 'oslo_messaging.rpc.client.RemoteError'> Remote error: ProcessExecutionError Unexpected error while running command.",
+          "timestamp": "2018-09-29T20:41:06.805000",
+          "log_line": 199
+        },
+        {
+          "message": "Error activating LV: ProcessExecutionError: Unexpected error while running command.",
+          "timestamp": "2018-09-29T20:41:06.699000",
+          "log_line": 651
+        },
+        {
+          "message": "Cmd     :sudo cinder-rootwrap /etc/cinder/rootwrap.conf lvchange -a y --yes -K cinder-volumes2/volume-8611e0e5-db65-4209-b65c-784bdf74aff1: ProcessExecutionError: Unexpected error while running command.",
+          "timestamp": "2018-09-29T20:41:06.774000",
+          "log_line": 671
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 24,
+      "modules": {
+        "cinder.brick.local_dev.lvm": 1,
+        "nova.compute.manager": 23
+      },
+      "sample_messages": [
+        {
+          "message": "StdErr  :File descriptor 20 (/dev/urandom) leaked on lvchange invocation. Parent PID 3989: /usr/bin/python2",
+          "timestamp": "2018-09-29T20:41:06.777000",
+          "log_line": 681
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 4939, in _attach_volume",
+          "timestamp": "2018-09-29T20:41:07.422000",
+          "log_line": 9822
+        },
+        {
+          "message": "do_driver_attach=True)",
+          "timestamp": "2018-09-29T20:41:07.422000",
+          "log_line": 9823
+        }
+      ],
+      "time_distribution": []
+    },
+    "connection_error": {
+      "count": 5,
+      "modules": {
+        "nova.volume.cinder": 1,
+        "nova.compute.manager": 4
+      },
+      "sample_messages": [
+        {
+          "message": "Initialize connection failed for volume 8611e0e5-db65-4209-b65c-784bdf74aff1 on host localhost.localdomain. Error: The server has either erred or is incapable of performing the requested operation. (HTTP 500) (Request-ID: req-1768cbdb-b4d7-42da-bc77-5006d2b8cf02) Code: 500. Attempting to terminate connection.: ClientException: The server has either erred or is incapable of performing the requested operation. (HTTP 500) (Request-ID: req-1768cbdb-b4d7-42da-bc77-5006d2b8cf02)",
+          "timestamp": "2018-09-29T20:41:06.817000",
+          "log_line": 9813
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/volume/cinder.py\", line 436, in initialize_connection",
+          "timestamp": "2018-09-29T20:41:07.422000",
+          "log_line": 9832
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/volume/cinder.py\", line 410, in initialize_connection",
+          "timestamp": "2018-09-29T20:41:07.422000",
+          "log_line": 9838
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:43.822242"
+}

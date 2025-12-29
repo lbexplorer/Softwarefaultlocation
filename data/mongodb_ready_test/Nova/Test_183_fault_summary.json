@@ -1,0 +1,98 @@
+{
+  "_id": "fault_Nova_Test_183",
+  "case_id": "Nova_Test_183",
+  "subsystem": "Nova",
+  "test_case": "Test_183",
+  "primary_fault_type": "resource_error",
+  "total_fault_entries": 14,
+  "fault_types_count": 4,
+  "fault_details": {
+    "connection_error": {
+      "count": 3,
+      "modules": {
+        "neutron.notifiers.nova": 3
+      },
+      "sample_messages": [
+        {
+          "message": "Failed to notify nova on events: [{'tag': u'41d8bcfe-31af-46e5-92a2-91b04a6b349c', 'name': 'network-changed', 'server_uuid': u'aeb37a46-0ac5-4afc-9ff9-df37346b8df1'}]: ClientException: Errore API non previsto. Segnalarlo a http://bugs.launchpad.net/nova/ e allegare il log Nova API, se possibile.",
+          "timestamp": "2018-07-02T20:25:39.967000",
+          "log_line": 4782
+        },
+        {
+          "message": "Failed to notify nova on events: [{'status': 'completed', 'tag': u'41d8bcfe-31af-46e5-92a2-91b04a6b349c', 'name': 'network-vif-plugged', 'server_uuid': u'aeb37a46-0ac5-4afc-9ff9-df37346b8df1'}]: ClientException: Errore API non previsto. Segnalarlo a http://bugs.launchpad.net/nova/ e allegare il log Nova API, se possibile.",
+          "timestamp": "2018-07-02T20:25:45.906000",
+          "log_line": 4821
+        },
+        {
+          "message": "Failed to notify nova on events: [{'tag': u'41d8bcfe-31af-46e5-92a2-91b04a6b349c', 'name': 'network-changed', 'server_uuid': u'aeb37a46-0ac5-4afc-9ff9-df37346b8df1'}]: ClientException: Errore API non previsto. Segnalarlo a http://bugs.launchpad.net/nova/ e allegare il log Nova API, se possibile.",
+          "timestamp": "2018-07-02T20:26:59.059000",
+          "log_line": 4961
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 3,
+      "modules": {
+        "nova.api.openstack.extensions": 3
+      },
+      "sample_messages": [
+        {
+          "message": "Unexpected exception in API method: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-07-02T20:25:39.942000",
+          "log_line": 5149
+        },
+        {
+          "message": "Unexpected exception in API method: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-07-02T20:25:45.883000",
+          "log_line": 5185
+        },
+        {
+          "message": "Unexpected exception in API method: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-07-02T20:26:59.039000",
+          "log_line": 5299
+        }
+      ],
+      "time_distribution": []
+    },
+    "resource_error": {
+      "count": 7,
+      "modules": {
+        "nova.compute.manager": 7
+      },
+      "sample_messages": [
+        {
+          "message": "Error updating resources for node localhost.localdomain.: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-07-02T20:22:19.943000",
+          "log_line": 5425
+        },
+        {
+          "message": "Error updating resources for node localhost.localdomain.: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-07-02T20:23:04.206000",
+          "log_line": 5497
+        },
+        {
+          "message": "Error updating resources for node localhost.localdomain.: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-07-02T20:24:02.371000",
+          "log_line": 5570
+        }
+      ],
+      "time_distribution": []
+    },
+    "other_error": {
+      "count": 1,
+      "modules": {
+        "oslo_service.periodic_task": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Error during ComputeManager._run_pending_deletes: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-07-02T20:25:08.284000",
+          "log_line": 5722
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:44.255066"
+}

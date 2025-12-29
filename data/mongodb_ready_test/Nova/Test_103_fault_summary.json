@@ -1,0 +1,74 @@
+{
+  "_id": "fault_Nova_Test_103",
+  "case_id": "Nova_Test_103",
+  "subsystem": "Nova",
+  "test_case": "Test_103",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 9,
+  "fault_types_count": 3,
+  "fault_details": {
+    "code_exception": {
+      "count": 4,
+      "modules": {
+        "nova.compute.manager": 4
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: 6ca43c8a-8112-45f5-ab54-ce564b763f40] Unexpected build failure, not rescheduling build.: Exception",
+          "timestamp": "2018-06-30T04:42:11.694000",
+          "log_line": 6016
+        },
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-06-30T04:42:11.694000",
+          "log_line": 6017
+        },
+        {
+          "message": "raise Exception",
+          "timestamp": "2018-06-30T04:42:11.694000",
+          "log_line": 6023
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 4,
+      "modules": {
+        "nova.compute.manager": 4
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 1111, in _do_build_and_run_instance",
+          "timestamp": "2018-06-30T04:42:11.694000",
+          "log_line": 6018
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 1243, in _build_and_run_instance",
+          "timestamp": "2018-06-30T04:42:11.694000",
+          "log_line": 6020
+        },
+        {
+          "message": "self._update_scheduler_instance_info(context, instance)",
+          "timestamp": "2018-06-30T04:42:11.694000",
+          "log_line": 6021
+        }
+      ],
+      "time_distribution": []
+    },
+    "connection_error": {
+      "count": 1,
+      "modules": {
+        "nova.compute.manager": 1
+      },
+      "sample_messages": [
+        {
+          "message": "self._build_and_run_instance(context, instance, image, decoded_files, admin_password, requested_networks, security_groups, block_device_mapping, node, limits, filter_properties)",
+          "timestamp": "2018-06-30T04:42:11.694000",
+          "log_line": 6019
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:30.292901"
+}

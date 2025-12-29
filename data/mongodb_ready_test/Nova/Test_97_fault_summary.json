@@ -1,0 +1,69 @@
+{
+  "_id": "fault_Nova_Test_97",
+  "case_id": "Nova_Test_97",
+  "subsystem": "Nova",
+  "test_case": "Test_97",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 7,
+  "fault_types_count": 3,
+  "fault_details": {
+    "code_exception": {
+      "count": 4,
+      "modules": {
+        "nova.compute.manager": 4
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: 36e33986-2fc5-4133-b95f-0751a5164210] Unexpected build failure, not rescheduling build.: Exception",
+          "timestamp": "2018-06-30T09:46:55.746000",
+          "log_line": 5163
+        },
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-06-30T09:46:55.746000",
+          "log_line": 5164
+        },
+        {
+          "message": "raise Exception",
+          "timestamp": "2018-06-30T09:46:55.746000",
+          "log_line": 5168
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 2,
+      "modules": {
+        "nova.compute.manager": 2
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 1107, in _do_build_and_run_instance",
+          "timestamp": "2018-06-30T09:46:55.746000",
+          "log_line": 5165
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 1171, in _build_and_run_instance",
+          "timestamp": "2018-06-30T09:46:55.746000",
+          "log_line": 5167
+        }
+      ],
+      "time_distribution": []
+    },
+    "connection_error": {
+      "count": 1,
+      "modules": {
+        "nova.compute.manager": 1
+      },
+      "sample_messages": [
+        {
+          "message": "self._build_and_run_instance(context, instance, image, decoded_files, admin_password, requested_networks, security_groups, block_device_mapping, node, limits, filter_properties)",
+          "timestamp": "2018-06-30T09:46:55.746000",
+          "log_line": 5166
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:47:09.434322"
+}

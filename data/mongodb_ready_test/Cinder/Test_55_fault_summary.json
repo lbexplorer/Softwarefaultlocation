@@ -1,0 +1,65 @@
+{
+  "_id": "fault_Cinder_Test_55",
+  "case_id": "Cinder_Test_55",
+  "subsystem": "Cinder",
+  "test_case": "Test_55",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 8,
+  "fault_types_count": 3,
+  "fault_details": {
+    "unknown_error": {
+      "count": 1,
+      "modules": {
+        "cinder.volume.api": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Volume status must be available to reserve, but the status is creating.",
+          "timestamp": "2018-09-29T06:50:32.875000",
+          "log_line": 205
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 6,
+      "modules": {
+        "cinder.scheduler.filter_scheduler": 3,
+        "oslo_messaging.rpc.server": 3
+      },
+      "sample_messages": [
+        {
+          "message": "Error scheduling None from last vol-service: localhost.localdomain@lvm#lvm : [u'Traceback (most recent call last):\\n', u'  File \"/usr/lib/python2.7/site-packages/taskflow/engines/action_engine/executor.py\", line 53, in _execute_task\\n    result = task.execute(**arguments)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 1006, in execute\\n    **volume_spec)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 953, in _create_from_image\\n    image_service)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 830, in _create_from_image_cache_or_download\\n    backend_name = volume_utils.extract_host(volume.service_topic_queue)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/utils.py\", line 723, in extract_host\\n    raise exception.InvalidVolume(reason=msg)\\n', u'InvalidVolume: Invalid volume: volume is not assigned to a host\\n']",
+          "timestamp": "2018-09-29T06:48:41.298000",
+          "log_line": 243
+        },
+        {
+          "message": "Error scheduling None from last vol-service: localhost.localdomain@lvm#lvm : [u'Traceback (most recent call last):\\n', u'  File \"/usr/lib/python2.7/site-packages/taskflow/engines/action_engine/executor.py\", line 53, in _execute_task\\n    result = task.execute(**arguments)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 1006, in execute\\n    **volume_spec)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 953, in _create_from_image\\n    image_service)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 830, in _create_from_image_cache_or_download\\n    backend_name = volume_utils.extract_host(volume.service_topic_queue)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/utils.py\", line 723, in extract_host\\n    raise exception.InvalidVolume(reason=msg)\\n', u'InvalidVolume: Invalid volume: volume is not assigned to a host\\n']",
+          "timestamp": "2018-09-29T06:48:42.214000",
+          "log_line": 262
+        },
+        {
+          "message": "Error scheduling None from last vol-service: localhost.localdomain@lvm#lvm : [u'Traceback (most recent call last):\\n', u'  File \"/usr/lib/python2.7/site-packages/taskflow/engines/action_engine/executor.py\", line 53, in _execute_task\\n    result = task.execute(**arguments)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 1006, in execute\\n    **volume_spec)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 953, in _create_from_image\\n    image_service)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 830, in _create_from_image_cache_or_download\\n    backend_name = volume_utils.extract_host(volume.service_topic_queue)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/utils.py\", line 723, in extract_host\\n    raise exception.InvalidVolume(reason=msg)\\n', u'InvalidVolume: Invalid volume: volume is not assigned to a host\\n']",
+          "timestamp": "2018-09-29T06:48:43.900000",
+          "log_line": 281
+        }
+      ],
+      "time_distribution": []
+    },
+    "other_error": {
+      "count": 1,
+      "modules": {
+        "cinder.scheduler.flows.create_volume": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Failed to run task cinder.scheduler.flows.create_volume.ScheduleCreateVolumeTask;volume:create: No valid backend was found. Exceeded max scheduling attempts 3 for volume None: NoValidBackend: No valid backend was found. Exceeded max scheduling attempts 3 for volume None",
+          "timestamp": "2018-09-29T06:48:43.967000",
+          "log_line": 284
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:39.478603"
+}

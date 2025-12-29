@@ -1,0 +1,83 @@
+{
+  "_id": "fault_Nova_Test_203",
+  "case_id": "Nova_Test_203",
+  "subsystem": "Nova",
+  "test_case": "Test_203",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 29,
+  "fault_types_count": 3,
+  "fault_details": {
+    "code_exception": {
+      "count": 9,
+      "modules": {
+        "nova.virt.block_device": 4,
+        "nova.compute.manager": 4,
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: 0e7ab116-6d2b-44b0-9f3d-be30734f7a89] Driver failed to attach volume 224a0a2d-e34d-446d-918a-bf04214cfa5d at /dev/vdb: Exception",
+          "timestamp": "2018-07-03T01:24:24.068000",
+          "log_line": 9726
+        },
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-07-03T01:24:24.068000",
+          "log_line": 9727
+        },
+        {
+          "message": "raise Exception",
+          "timestamp": "2018-07-03T01:24:24.068000",
+          "log_line": 9733
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 18,
+      "modules": {
+        "nova.virt.block_device": 4,
+        "nova.compute.manager": 14
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/block_device.py\", line 393, in attach",
+          "timestamp": "2018-07-03T01:24:24.068000",
+          "log_line": 9728
+        },
+        {
+          "message": "device_type=self['device_type'], encryption=encryption)",
+          "timestamp": "2018-07-03T01:24:24.068000",
+          "log_line": 9729
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/libvirt/driver.py\", line 741, in attach_volume",
+          "timestamp": "2018-07-03T01:24:24.068000",
+          "log_line": 9730
+        }
+      ],
+      "time_distribution": []
+    },
+    "connection_error": {
+      "count": 2,
+      "modules": {
+        "nova.virt.block_device": 1,
+        "nova.compute.manager": 1
+      },
+      "sample_messages": [
+        {
+          "message": "self._connect_volume(connection_info, disk_info, instance)",
+          "timestamp": "2018-07-03T01:24:24.068000",
+          "log_line": 9731
+        },
+        {
+          "message": "self._connect_volume(connection_info, disk_info, instance)",
+          "timestamp": "2018-07-03T01:24:28.744000",
+          "log_line": 9757
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:47.872311"
+}

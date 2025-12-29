@@ -1,0 +1,65 @@
+{
+  "_id": "fault_Nova_Test_202",
+  "case_id": "Nova_Test_202",
+  "subsystem": "Nova",
+  "test_case": "Test_202",
+  "primary_fault_type": "connection_error",
+  "total_fault_entries": 24,
+  "fault_types_count": 3,
+  "fault_details": {
+    "resource_error": {
+      "count": 1,
+      "modules": {
+        "nova.compute.manager": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Error updating resources for node localhost.localdomain.: IOError: [Errno 24] Too many open files: '/proc/meminfo'",
+          "timestamp": "2018-07-02T17:45:42.535000",
+          "log_line": 4633
+        }
+      ],
+      "time_distribution": []
+    },
+    "connection_error": {
+      "count": 22,
+      "modules": {
+        "oslo_service.periodic_task": 10,
+        "nova.servicegroup.drivers.db": 12
+      },
+      "sample_messages": [
+        {
+          "message": "Error during ComputeManager._heal_instance_info_cache: ConnectionError: HTTPConnectionPool(host='0.0.0.0', port=9411): Max retries exceeded with url: /api/v1/spans (Caused by NewConnectionError('<requests.packages.urllib3.connection.HTTPConnection object at 0x7fd6383404d0>: Failed to establish a new connection: [Errno 24] Too many open files',))",
+          "timestamp": "2018-07-02T17:45:42.584000",
+          "log_line": 4651
+        },
+        {
+          "message": "Unexpected error while reporting service status: ConnectionError: HTTPConnectionPool(host='0.0.0.0', port=9411): Max retries exceeded with url: /api/v1/spans (Caused by NewConnectionError('<requests.packages.urllib3.connection.HTTPConnection object at 0x7fd63b798490>: Failed to establish a new connection: [Errno 24] Too many open files',))",
+          "timestamp": "2018-07-02T17:45:51.271000",
+          "log_line": 4678
+        },
+        {
+          "message": "Unexpected error while reporting service status: ConnectionError: HTTPConnectionPool(host='0.0.0.0', port=9411): Max retries exceeded with url: /api/v1/spans (Caused by NewConnectionError('<requests.packages.urllib3.connection.HTTPConnection object at 0x7fd63838cb50>: Failed to establish a new connection: [Errno 24] Too many open files',))",
+          "timestamp": "2018-07-02T17:46:31.301000",
+          "log_line": 4703
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 1,
+      "modules": {
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Exception during message handling: ImportError: No module named _strptime",
+          "timestamp": "2018-07-02T17:49:00.501000",
+          "log_line": 4960
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:47.561311"
+}

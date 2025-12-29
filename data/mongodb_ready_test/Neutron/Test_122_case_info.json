@@ -1,0 +1,35 @@
+{
+  "_id": "Neutron_Test_122",
+  "subsystem": "Neutron",
+  "test_case": "Test_122",
+  "log_file": "round_1.combined.formatted.log",
+  "log_file_path": "d:\\Python\\Softwarefaultlocation\\dataProcess\\data\\formatted_test\\fault\\Neutron\\Test_122\\round_1.combined.formatted.log",
+  "total_logs": 9895,
+  "error_logs": 140,
+  "primary_fault_type": "connection_error",
+  "fault_type_distribution": {
+    "connection_error": 140
+  },
+  "log_level_distribution": {
+    "DEBUG": 8634,
+    "WARNING": 75,
+    "INFO": 1046,
+    "ERROR": 140
+  },
+  "top_error_modules": [
+    {
+      "module": "neutron.plugins.ml2.drivers.openvswitch.agent.ovs_neutron_agent",
+      "error_count": 140
+    }
+  ],
+  "time_range": {
+    "start_time": "2018-09-14T08:57:09.453000",
+    "end_time": "2018-09-14T09:04:50.593000"
+  },
+  "processed_time": "2025-12-26T17:08:14.935321",
+  "metadata": {
+    "source": "OpenStack Log",
+    "format_version": "1.0",
+    "processing_script": "process_logs_for_mongodb.py"
+  }
+}

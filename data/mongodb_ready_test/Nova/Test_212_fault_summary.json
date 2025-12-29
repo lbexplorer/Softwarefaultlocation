@@ -1,0 +1,63 @@
+{
+  "_id": "fault_Nova_Test_212",
+  "case_id": "Nova_Test_212",
+  "subsystem": "Nova",
+  "test_case": "Test_212",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 25,
+  "fault_types_count": 2,
+  "fault_details": {
+    "code_exception": {
+      "count": 9,
+      "modules": {
+        "nova.virt.block_device": 4,
+        "nova.compute.manager": 4,
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: d2ef34c2-4f39-4936-9f1e-b65bce385a84] Driver failed to attach volume 9418bd73-30a7-4927-b450-e2af3cfb105d at /dev/vdb: Exception",
+          "timestamp": "2018-07-03T00:03:34.299000",
+          "log_line": 10046
+        },
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-07-03T00:03:34.299000",
+          "log_line": 10047
+        },
+        {
+          "message": "raise Exception",
+          "timestamp": "2018-07-03T00:03:34.299000",
+          "log_line": 10051
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 16,
+      "modules": {
+        "nova.virt.block_device": 3,
+        "nova.compute.manager": 13
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/block_device.py\", line 393, in attach",
+          "timestamp": "2018-07-03T00:03:34.299000",
+          "log_line": 10048
+        },
+        {
+          "message": "device_type=self['device_type'], encryption=encryption)",
+          "timestamp": "2018-07-03T00:03:34.299000",
+          "log_line": 10049
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/libvirt/driver.py\", line 743, in attach_volume",
+          "timestamp": "2018-07-03T00:03:34.299000",
+          "log_line": 10050
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:50.287676"
+}

@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Neutron_Test_65",
+  "case_id": "Neutron_Test_65",
+  "subsystem": "Neutron",
+  "test_case": "Test_65",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "code_exception": {
+      "count": 1,
+      "modules": {
+        "neutron.pecan_wsgi.hooks.translation": 1
+      },
+      "sample_messages": [
+        {
+          "message": "GET failed.: Exception",
+          "timestamp": "2018-09-13T11:19:11.205000",
+          "log_line": 975
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:08:23.858991"
+}

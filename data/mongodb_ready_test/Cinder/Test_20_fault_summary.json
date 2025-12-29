@@ -1,0 +1,57 @@
+{
+  "_id": "fault_Cinder_Test_20",
+  "case_id": "Cinder_Test_20",
+  "subsystem": "Cinder",
+  "test_case": "Test_20",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 8,
+  "fault_types_count": 2,
+  "fault_details": {
+    "other_error": {
+      "count": 2,
+      "modules": {
+        "cinder.volume.api": 1,
+        "cinder.scheduler.flows.create_volume": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Volume status must be available to reserve, but the status is error.",
+          "timestamp": "2018-09-29T00:05:52.981000",
+          "log_line": 204
+        },
+        {
+          "message": "Failed to run task cinder.scheduler.flows.create_volume.ScheduleCreateVolumeTask;volume:create: No valid backend was found. Exceeded max scheduling attempts 3 for volume None: NoValidBackend: No valid backend was found. Exceeded max scheduling attempts 3 for volume None",
+          "timestamp": "2018-09-29T00:04:16.857000",
+          "log_line": 321
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 6,
+      "modules": {
+        "cinder.scheduler.filter_scheduler": 3,
+        "oslo_messaging.rpc.server": 3
+      },
+      "sample_messages": [
+        {
+          "message": "Error scheduling None from last vol-service: localhost.localdomain@lvm#lvm : [u'Traceback (most recent call last):\\n', u'  File \"/usr/lib/python2.7/site-packages/taskflow/engines/action_engine/executor.py\", line 53, in _execute_task\\n    result = task.execute(**arguments)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 1006, in execute\\n    **volume_spec)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 953, in _create_from_image\\n    image_service)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 836, in _create_from_image_cache_or_download\\n    backend_name) as tmp_image:\\n', u'  File \"/usr/lib64/python2.7/contextlib.py\", line 17, in __enter__\\n    return self.gen.next()\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/image/image_utils.py\", line 493, in fetch\\n    fetch_verify_image(pycc_corrupt(context), image_service, image_id, tmp)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/image/image_utils.py\", line 260, in fetch_verify_image\\n    fetch(context, image_service, image_id, dest, None, None)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/image/image_utils.py\", line 230, in fetch\\n    image_service.download(context, image_id, image_file)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/image/glance.py\", line 336, in download\\n    _reraise_translated_image_exception(image_id)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/image/glance.py\", line 582, in _reraise_translated_image_exception\\n    six.reraise(type(new_exc), new_exc, exc_trace)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/image/glance.py\", line 334, in download\\n    image_chunks = self._client.call(context, \\'data\\', image_id)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/image/glance.py\", line 194, in call\\n    version)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/image/glance.py\", line 177, in _create_onetime_client\\n    self.use_ssl, version)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/image/glance.py\", line 99, in _create_glance_client\\n    params[\\'token\\'] = context.auth_token\\n', u\"AttributeError: 'NoneType' object has no attribute 'auth_token'\\n\"]",
+          "timestamp": "2018-09-29T00:04:11.981000",
+          "log_line": 280
+        },
+        {
+          "message": "Error scheduling None from last vol-service: localhost.localdomain@lvm#lvm : [u'Traceback (most recent call last):\\n', u'  File \"/usr/lib/python2.7/site-packages/taskflow/engines/action_engine/executor.py\", line 53, in _execute_task\\n    result = task.execute(**arguments)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 1006, in execute\\n    **volume_spec)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 953, in _create_from_image\\n    image_service)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 836, in _create_from_image_cache_or_download\\n    backend_name) as tmp_image:\\n', u'  File \"/usr/lib64/python2.7/contextlib.py\", line 17, in __enter__\\n    return self.gen.next()\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/image/image_utils.py\", line 493, in fetch\\n    fetch_verify_image(pycc_corrupt(context), image_service, image_id, tmp)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/image/image_utils.py\", line 260, in fetch_verify_image\\n    fetch(context, image_service, image_id, dest, None, None)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/image/image_utils.py\", line 230, in fetch\\n    image_service.download(context, image_id, image_file)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/image/glance.py\", line 336, in download\\n    _reraise_translated_image_exception(image_id)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/image/glance.py\", line 582, in _reraise_translated_image_exception\\n    six.reraise(type(new_exc), new_exc, exc_trace)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/image/glance.py\", line 334, in download\\n    image_chunks = self._client.call(context, \\'data\\', image_id)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/image/glance.py\", line 194, in call\\n    version)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/image/glance.py\", line 177, in _create_onetime_client\\n    self.use_ssl, version)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/image/glance.py\", line 99, in _create_glance_client\\n    params[\\'token\\'] = context.auth_token\\n', u\"AttributeError: 'NoneType' object has no attribute 'auth_token'\\n\"]",
+          "timestamp": "2018-09-29T00:04:15.481000",
+          "log_line": 299
+        },
+        {
+          "message": "Error scheduling None from last vol-service: localhost.localdomain@lvm#lvm : [u'Traceback (most recent call last):\\n', u'  File \"/usr/lib/python2.7/site-packages/taskflow/engines/action_engine/executor.py\", line 53, in _execute_task\\n    result = task.execute(**arguments)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 1006, in execute\\n    **volume_spec)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 953, in _create_from_image\\n    image_service)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 836, in _create_from_image_cache_or_download\\n    backend_name) as tmp_image:\\n', u'  File \"/usr/lib64/python2.7/contextlib.py\", line 17, in __enter__\\n    return self.gen.next()\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/image/image_utils.py\", line 493, in fetch\\n    fetch_verify_image(pycc_corrupt(context), image_service, image_id, tmp)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/image/image_utils.py\", line 260, in fetch_verify_image\\n    fetch(context, image_service, image_id, dest, None, None)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/image/image_utils.py\", line 230, in fetch\\n    image_service.download(context, image_id, image_file)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/image/glance.py\", line 336, in download\\n    _reraise_translated_image_exception(image_id)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/image/glance.py\", line 582, in _reraise_translated_image_exception\\n    six.reraise(type(new_exc), new_exc, exc_trace)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/image/glance.py\", line 334, in download\\n    image_chunks = self._client.call(context, \\'data\\', image_id)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/image/glance.py\", line 194, in call\\n    version)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/image/glance.py\", line 177, in _create_onetime_client\\n    self.use_ssl, version)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/image/glance.py\", line 99, in _create_glance_client\\n    params[\\'token\\'] = context.auth_token\\n', u\"AttributeError: 'NoneType' object has no attribute 'auth_token'\\n\"]",
+          "timestamp": "2018-09-29T00:04:16.789000",
+          "log_line": 318
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:31.861162"
+}

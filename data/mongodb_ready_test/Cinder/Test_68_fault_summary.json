@@ -1,0 +1,46 @@
+{
+  "_id": "fault_Cinder_Test_68",
+  "case_id": "Cinder_Test_68",
+  "subsystem": "Cinder",
+  "test_case": "Test_68",
+  "primary_fault_type": "other_error",
+  "total_fault_entries": 3,
+  "fault_types_count": 2,
+  "fault_details": {
+    "other_error": {
+      "count": 2,
+      "modules": {
+        "cinder.volume.api": 1,
+        "cinder.scheduler.flows.create_volume": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Volume status must be available to reserve, but the status is error.",
+          "timestamp": "2018-09-29T09:19:38.831000",
+          "log_line": 211
+        },
+        {
+          "message": "Failed to run task cinder.scheduler.flows.create_volume.ScheduleCreateVolumeTask;volume:create: 'NoneType' object has no attribute 'to_dict'",
+          "timestamp": "2018-09-29T09:17:58.262000",
+          "log_line": 242
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 1,
+      "modules": {
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Exception during message handling: AttributeError: 'NoneType' object has no attribute 'to_dict'",
+          "timestamp": "2018-09-29T09:17:58.296000",
+          "log_line": 274
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:42.190808"
+}

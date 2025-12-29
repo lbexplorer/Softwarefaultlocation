@@ -1,0 +1,46 @@
+{
+  "_id": "fault_Cinder_Test_69",
+  "case_id": "Cinder_Test_69",
+  "subsystem": "Cinder",
+  "test_case": "Test_69",
+  "primary_fault_type": "other_error",
+  "total_fault_entries": 3,
+  "fault_types_count": 2,
+  "fault_details": {
+    "other_error": {
+      "count": 2,
+      "modules": {
+        "cinder.volume.api": 1,
+        "cinder.scheduler.flows.create_volume": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Volume status must be available to reserve, but the status is error.",
+          "timestamp": "2018-09-29T11:06:40.184000",
+          "log_line": 202
+        },
+        {
+          "message": "Failed to run task cinder.scheduler.flows.create_volume.ScheduleCreateVolumeTask;volume:create: 'NoneType' object has no attribute 'elevated'",
+          "timestamp": "2018-09-29T11:05:08.313000",
+          "log_line": 222
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 1,
+      "modules": {
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Exception during message handling: AttributeError: 'NoneType' object has no attribute 'elevated'",
+          "timestamp": "2018-09-29T11:05:08.377000",
+          "log_line": 252
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:42.369076"
+}

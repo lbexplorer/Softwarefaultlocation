@@ -1,0 +1,36 @@
+{
+  "_id": "fault_Neutron_Test_53",
+  "case_id": "Neutron_Test_53",
+  "subsystem": "Neutron",
+  "test_case": "Test_53",
+  "primary_fault_type": "other_error",
+  "total_fault_entries": 4,
+  "fault_types_count": 1,
+  "fault_details": {
+    "other_error": {
+      "count": 4,
+      "modules": {
+        "neutron_lib.callbacks.manager": 4
+      },
+      "sample_messages": [
+        {
+          "message": "Error during notification for neutron.api.rpc.agentnotifiers.dhcp_rpc_agent_api.DhcpAgentNotifyAPI._native_event_send_dhcp_notification-670255 subnet, after_create: TypeError: argument of type 'NoneType' is not iterable",
+          "timestamp": "2018-09-12T08:52:51.187000",
+          "log_line": 7298
+        },
+        {
+          "message": "Error during notification for neutron.api.rpc.agentnotifiers.dhcp_rpc_agent_api.DhcpAgentNotifyAPI._native_event_send_dhcp_notification-670255 port, after_create: TypeError: argument of type 'NoneType' is not iterable",
+          "timestamp": "2018-09-12T08:53:36.207000",
+          "log_line": 7391
+        },
+        {
+          "message": "Error during notification for neutron.api.rpc.agentnotifiers.dhcp_rpc_agent_api.DhcpAgentNotifyAPI._after_router_interface_created-670238 router_interface, after_create: TypeError: argument of type 'NoneType' is not iterable",
+          "timestamp": "2018-09-12T08:53:37.790000",
+          "log_line": 7424
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:08:21.768344"
+}

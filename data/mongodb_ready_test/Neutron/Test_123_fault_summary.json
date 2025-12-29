@@ -1,0 +1,158 @@
+{
+  "_id": "fault_Neutron_Test_123",
+  "case_id": "Neutron_Test_123",
+  "subsystem": "Neutron",
+  "test_case": "Test_123",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 43,
+  "fault_types_count": 7,
+  "fault_details": {
+    "connection_error": {
+      "count": 4,
+      "modules": {
+        "neutron.plugins.ml2.drivers.openvswitch.agent.ovs_neutron_agent": 1,
+        "nova.compute.manager": 3
+      },
+      "sample_messages": [
+        {
+          "message": "Error while processing VIF ports: TypeError: _clean_network_ports() takes exactly 2 arguments (1 given)",
+          "timestamp": "2018-09-14T09:39:56.259000",
+          "log_line": 3851
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/libvirt/driver.py\", line 5452, in _create_domain_and_network",
+          "timestamp": "2018-09-14T09:39:50.419000",
+          "log_line": 6156
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/libvirt/driver.py\", line 5422, in _create_domain_and_network",
+          "timestamp": "2018-09-14T09:39:50.419000",
+          "log_line": 6162
+        }
+      ],
+      "time_distribution": []
+    },
+    "other_error": {
+      "count": 6,
+      "modules": {
+        "nova.virt.libvirt.guest": 1,
+        "nova.compute.manager": 5
+      },
+      "sample_messages": [
+        {
+          "message": "Error defining a guest with XML: <domain type=\"qemu\">",
+          "timestamp": "2018-09-14T09:39:49.828000",
+          "log_line": 6045
+        },
+        {
+          "message": "[instance: 0aecc0c3-33f1-44a4-a2d9-25a018aa575f] Instance failed to spawn: libvirtError: operation failed: domain 'instance-00000004' already exists with uuid a9f403e8-2b10-43e7-a4f9-3cd09cd0242b",
+          "timestamp": "2018-09-14T09:39:50.419000",
+          "log_line": 6148
+        },
+        {
+          "message": "destroy_disks_on_failure=True)",
+          "timestamp": "2018-09-14T09:39:50.419000",
+          "log_line": 6155
+        }
+      ],
+      "time_distribution": []
+    },
+    "service_error": {
+      "count": 1,
+      "modules": {
+        "nova.virt.libvirt.driver": 1
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: 0aecc0c3-33f1-44a4-a2d9-25a018aa575f] Failed to start libvirt guest: libvirtError: operation failed: domain 'instance-00000004' already exists with uuid a9f403e8-2b10-43e7-a4f9-3cd09cd0242b",
+          "timestamp": "2018-09-14T09:39:49.830000",
+          "log_line": 6122
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 2,
+      "modules": {
+        "nova.compute.manager": 1,
+        "nova.scheduler.utils": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-09-14T09:39:50.419000",
+          "log_line": 6149
+        },
+        {
+          "message": "[instance: 0aecc0c3-33f1-44a4-a2d9-25a018aa575f] Error from last host: localhost.localdomain (node localhost.localdomain): [u'Traceback (most recent call last):\\n', u'  File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 1855, in _do_build_and_run_instance\\n    filter_properties)\\n', u'  File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 2094, in _build_and_run_instance\\n    instance_uuid=instance.uuid, reason=six.text_type(e))\\n', u\"RescheduledException: Build of instance 0aecc0c3-33f1-44a4-a2d9-25a018aa575f was re-scheduled: operation failed: domain 'instance-00000004' already exists with uuid a9f403e8-2b10-43e7-a4f9-3cd09cd0242b\\n\"]",
+          "timestamp": "2018-09-14T09:39:56.763000",
+          "log_line": 6368
+        }
+      ],
+      "time_distribution": []
+    },
+    "resource_error": {
+      "count": 2,
+      "modules": {
+        "nova.compute.manager": 2
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 2200, in _build_resources",
+          "timestamp": "2018-09-14T09:39:50.419000",
+          "log_line": 6150
+        },
+        {
+          "message": "yield resources",
+          "timestamp": "2018-09-14T09:39:50.419000",
+          "log_line": 6151
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 26,
+      "modules": {
+        "nova.compute.manager": 26
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 2015, in _build_and_run_instance",
+          "timestamp": "2018-09-14T09:39:50.419000",
+          "log_line": 6152
+        },
+        {
+          "message": "block_device_info=block_device_info)",
+          "timestamp": "2018-09-14T09:39:50.419000",
+          "log_line": 6153
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/libvirt/driver.py\", line 2903, in spawn",
+          "timestamp": "2018-09-14T09:39:50.419000",
+          "log_line": 6154
+        }
+      ],
+      "time_distribution": []
+    },
+    "configuration_error": {
+      "count": 2,
+      "modules": {
+        "nova.compute.manager": 2
+      },
+      "sample_messages": [
+        {
+          "message": "guest = host.write_instance_config(xml)",
+          "timestamp": "2018-09-14T09:39:50.419000",
+          "log_line": 6173
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/libvirt/host.py\", line 836, in write_instance_config",
+          "timestamp": "2018-09-14T09:39:50.419000",
+          "log_line": 6174
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:08:15.303297"
+}

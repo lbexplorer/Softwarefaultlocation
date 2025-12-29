@@ -1,0 +1,62 @@
+{
+  "_id": "fault_Cinder_Test_34",
+  "case_id": "Cinder_Test_34",
+  "subsystem": "Cinder",
+  "test_case": "Test_34",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 35,
+  "fault_types_count": 2,
+  "fault_details": {
+    "code_exception": {
+      "count": 8,
+      "modules": {
+        "cinder.api.middleware.fault": 1,
+        "oslo_messaging.rpc.server": 3,
+        "nova.compute.manager": 4
+      },
+      "sample_messages": [
+        {
+          "message": "Caught error: <type 'exceptions.Exception'>",
+          "timestamp": "2018-09-29T13:41:40.983000",
+          "log_line": 212
+        },
+        {
+          "message": "Exception during message handling: Exception",
+          "timestamp": "2018-09-29T13:41:40.964000",
+          "log_line": 736
+        },
+        {
+          "message": "Exception during message handling: Exception",
+          "timestamp": "2018-09-29T13:44:49.999000",
+          "log_line": 803
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 27,
+      "modules": {
+        "nova.compute.manager": 27
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 4939, in _attach_volume",
+          "timestamp": "2018-09-29T13:41:46.423000",
+          "log_line": 9910
+        },
+        {
+          "message": "do_driver_attach=True)",
+          "timestamp": "2018-09-29T13:41:46.423000",
+          "log_line": 9911
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/block_device.py\", line 45, in wrapped",
+          "timestamp": "2018-09-29T13:41:46.423000",
+          "log_line": 9912
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:35.371906"
+}

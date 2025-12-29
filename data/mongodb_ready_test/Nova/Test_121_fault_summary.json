@@ -1,0 +1,36 @@
+{
+  "_id": "fault_Nova_Test_121",
+  "case_id": "Nova_Test_121",
+  "subsystem": "Nova",
+  "test_case": "Test_121",
+  "primary_fault_type": "other_error",
+  "total_fault_entries": 40,
+  "fault_types_count": 1,
+  "fault_details": {
+    "other_error": {
+      "count": 40,
+      "modules": {
+        "nova.api.metadata.handler": 40
+      },
+      "sample_messages": [
+        {
+          "message": "Failed to get metadata for instance id: 04b85c30-5f68-4106-a115-699be200f17b: AttributeError: 'NoneType' object has no attribute 'id'",
+          "timestamp": "2018-06-30T05:02:00.649000",
+          "log_line": 9450
+        },
+        {
+          "message": "Failed to get metadata for instance id: 04b85c30-5f68-4106-a115-699be200f17b: AttributeError: 'NoneType' object has no attribute 'id'",
+          "timestamp": "2018-06-30T05:02:05.494000",
+          "log_line": 9487
+        },
+        {
+          "message": "Failed to get metadata for instance id: 04b85c30-5f68-4106-a115-699be200f17b: AttributeError: 'NoneType' object has no attribute 'id'",
+          "timestamp": "2018-06-30T05:02:07.928000",
+          "log_line": 9542
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:33.406199"
+}

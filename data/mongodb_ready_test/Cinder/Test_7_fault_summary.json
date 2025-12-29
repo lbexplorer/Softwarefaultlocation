@@ -1,0 +1,57 @@
+{
+  "_id": "fault_Cinder_Test_7",
+  "case_id": "Cinder_Test_7",
+  "subsystem": "Cinder",
+  "test_case": "Test_7",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 8,
+  "fault_types_count": 2,
+  "fault_details": {
+    "other_error": {
+      "count": 2,
+      "modules": {
+        "cinder.volume.api": 1,
+        "cinder.scheduler.flows.create_volume": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Volume status must be available to reserve, but the status is error.",
+          "timestamp": "2018-09-29T03:06:39.466000",
+          "log_line": 203
+        },
+        {
+          "message": "Failed to run task cinder.scheduler.flows.create_volume.ScheduleCreateVolumeTask;volume:create: No valid backend was found. Exceeded max scheduling attempts 3 for volume None: NoValidBackend: No valid backend was found. Exceeded max scheduling attempts 3 for volume None",
+          "timestamp": "2018-09-29T03:05:10.678000",
+          "log_line": 281
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 6,
+      "modules": {
+        "cinder.scheduler.filter_scheduler": 3,
+        "oslo_messaging.rpc.server": 3
+      },
+      "sample_messages": [
+        {
+          "message": "Error scheduling None from last vol-service: localhost.localdomain@lvm#lvm : [u'Traceback (most recent call last):\\n', u'  File \"/usr/lib/python2.7/site-packages/taskflow/engines/action_engine/executor.py\", line 53, in _execute_task\\n    result = task.execute(**arguments)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 315, in execute\\n    image_href)\\n', u\"TypeError: 'NoneType' object is not iterable\\n\"]",
+          "timestamp": "2018-09-29T03:05:09.109000",
+          "log_line": 240
+        },
+        {
+          "message": "Error scheduling None from last vol-service: localhost.localdomain@lvm#lvm : [u'Traceback (most recent call last):\\n', u'  File \"/usr/lib/python2.7/site-packages/taskflow/engines/action_engine/executor.py\", line 53, in _execute_task\\n    result = task.execute(**arguments)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 315, in execute\\n    image_href)\\n', u\"TypeError: 'NoneType' object is not iterable\\n\"]",
+          "timestamp": "2018-09-29T03:05:10.109000",
+          "log_line": 259
+        },
+        {
+          "message": "Error scheduling None from last vol-service: localhost.localdomain@lvm#lvm : [u'Traceback (most recent call last):\\n', u'  File \"/usr/lib/python2.7/site-packages/taskflow/engines/action_engine/executor.py\", line 53, in _execute_task\\n    result = task.execute(**arguments)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 315, in execute\\n    image_href)\\n', u\"TypeError: 'NoneType' object is not iterable\\n\"]",
+          "timestamp": "2018-09-29T03:05:10.622000",
+          "log_line": 278
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:42.557963"
+}

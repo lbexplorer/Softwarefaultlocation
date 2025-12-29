@@ -1,0 +1,32 @@
+{
+  "_id": "fault_Cinder_Test_85",
+  "case_id": "Cinder_Test_85",
+  "subsystem": "Cinder",
+  "test_case": "Test_85",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 2,
+  "fault_types_count": 1,
+  "fault_details": {
+    "code_exception": {
+      "count": 2,
+      "modules": {
+        "cinder.api.middleware.fault": 1,
+        "nova.api.openstack.extensions": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Caught error: <type 'exceptions.AttributeError'> 'NoneType' object has no attribute 'get_db_volume': AttributeError: 'NoneType' object has no attribute 'get_db_volume'",
+          "timestamp": "2018-09-29T00:34:57.816000",
+          "log_line": 168
+        },
+        {
+          "message": "Unexpected exception in API method: ClientException: The server has either erred or is incapable of performing the requested operation. (HTTP 500) (Request-ID: req-25be2720-f7fe-45b8-a5a9-1ed201f66c05)",
+          "timestamp": "2018-09-29T00:34:57.845000",
+          "log_line": 5864
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:46.070934"
+}

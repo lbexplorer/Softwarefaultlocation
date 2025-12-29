@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Neutron_Test_4",
+  "case_id": "Neutron_Test_4",
+  "subsystem": "Neutron",
+  "test_case": "Test_4",
+  "primary_fault_type": "connection_error",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "connection_error": {
+      "count": 1,
+      "modules": {
+        "neutron.pecan_wsgi.hooks.translation": 1
+      },
+      "sample_messages": [
+        {
+          "message": "POST failed.: TypeError: _validate_network_tenant_ownership() takes exactly 3 arguments (2 given)",
+          "timestamp": "2018-09-14T10:53:32.833000",
+          "log_line": 994
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:08:19.348305"
+}

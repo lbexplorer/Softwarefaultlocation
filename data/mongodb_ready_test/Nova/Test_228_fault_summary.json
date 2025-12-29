@@ -1,0 +1,138 @@
+{
+  "_id": "fault_Nova_Test_228",
+  "case_id": "Nova_Test_228",
+  "subsystem": "Nova",
+  "test_case": "Test_228",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 33,
+  "fault_types_count": 5,
+  "fault_details": {
+    "other_error": {
+      "count": 4,
+      "modules": {
+        "nova.virt.block_device": 2,
+        "nova.compute.manager": 2
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: f19aedb0-72d0-4ab0-bd3c-8401f11001cf] Driver failed to attach volume 1dde94ea-57e7-46de-a093-dd5e48fb737d at /dev/vdb: KeyError: 'device_path'",
+          "timestamp": "2018-06-26T05:33:03.299000",
+          "log_line": 10008
+        },
+        {
+          "message": "KeyError: 'device_path'",
+          "timestamp": "2018-06-26T05:33:03.299000",
+          "log_line": 10018
+        },
+        {
+          "message": "[instance: f19aedb0-72d0-4ab0-bd3c-8401f11001cf] Failed to attach 1dde94ea-57e7-46de-a093-dd5e48fb737d at /dev/vdb: KeyError: 'device_path'",
+          "timestamp": "2018-06-26T05:33:08.926000",
+          "log_line": 10026
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 3,
+      "modules": {
+        "nova.virt.block_device": 1,
+        "nova.compute.manager": 1,
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-06-26T05:33:03.299000",
+          "log_line": 10009
+        },
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-06-26T05:33:08.926000",
+          "log_line": 10027
+        },
+        {
+          "message": "Exception during message handling: KeyError: 'device_path'",
+          "timestamp": "2018-06-26T05:33:09.291000",
+          "log_line": 10056
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 16,
+      "modules": {
+        "nova.virt.block_device": 3,
+        "nova.compute.manager": 13
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/block_device.py\", line 393, in attach",
+          "timestamp": "2018-06-26T05:33:03.299000",
+          "log_line": 10010
+        },
+        {
+          "message": "device_type=self['device_type'], encryption=encryption)",
+          "timestamp": "2018-06-26T05:33:03.299000",
+          "log_line": 10011
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/libvirt/driver.py\", line 744, in attach_volume",
+          "timestamp": "2018-06-26T05:33:03.299000",
+          "log_line": 10012
+        }
+      ],
+      "time_distribution": []
+    },
+    "connection_error": {
+      "count": 6,
+      "modules": {
+        "nova.virt.block_device": 3,
+        "nova.compute.manager": 3
+      },
+      "sample_messages": [
+        {
+          "message": "conf = self._get_volume_config(connection_info, disk_info)",
+          "timestamp": "2018-06-26T05:33:03.299000",
+          "log_line": 10013
+        },
+        {
+          "message": "conf = vol_driver.get_config(connection_info, disk_info)",
+          "timestamp": "2018-06-26T05:33:03.299000",
+          "log_line": 10015
+        },
+        {
+          "message": "conf.source_path = connection_info['data']['device_path']",
+          "timestamp": "2018-06-26T05:33:03.299000",
+          "log_line": 10017
+        }
+      ],
+      "time_distribution": []
+    },
+    "configuration_error": {
+      "count": 4,
+      "modules": {
+        "nova.virt.block_device": 2,
+        "nova.compute.manager": 2
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/libvirt/driver.py\", line 703, in _get_volume_config",
+          "timestamp": "2018-06-26T05:33:03.299000",
+          "log_line": 10014
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/libvirt/volume/iscsi.py\", line 55, in get_config",
+          "timestamp": "2018-06-26T05:33:03.299000",
+          "log_line": 10016
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/libvirt/driver.py\", line 703, in _get_volume_config",
+          "timestamp": "2018-06-26T05:33:08.926000",
+          "log_line": 10042
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:53.694786"
+}

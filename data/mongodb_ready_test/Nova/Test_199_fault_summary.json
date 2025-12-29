@@ -1,0 +1,88 @@
+{
+  "_id": "fault_Nova_Test_199",
+  "case_id": "Nova_Test_199",
+  "subsystem": "Nova",
+  "test_case": "Test_199",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 11,
+  "fault_types_count": 4,
+  "fault_details": {
+    "code_exception": {
+      "count": 2,
+      "modules": {
+        "nova.compute.manager": 2
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: 32d75409-f1b2-4a05-92de-4d7a329302b9] Unexpected build failure, not rescheduling build.: AttributeError: 'NoneType' object has no attribute 'info'",
+          "timestamp": "2018-06-28T05:40:29.312000",
+          "log_line": 4950
+        },
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-06-28T05:40:29.312000",
+          "log_line": 4951
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 6,
+      "modules": {
+        "nova.compute.manager": 6
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 1178, in _do_build_and_run_instance",
+          "timestamp": "2018-06-28T05:40:29.312000",
+          "log_line": 4952
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 1239, in _build_and_run_instance",
+          "timestamp": "2018-06-28T05:40:29.312000",
+          "log_line": 4954
+        },
+        {
+          "message": "self._notify_about_instance_usage(context, instance, 'create.start', extra_usage_info={'image_name': image_name})",
+          "timestamp": "2018-06-28T05:40:29.312000",
+          "log_line": 4955
+        }
+      ],
+      "time_distribution": []
+    },
+    "connection_error": {
+      "count": 2,
+      "modules": {
+        "nova.compute.manager": 2
+      },
+      "sample_messages": [
+        {
+          "message": "self._build_and_run_instance(context, instance, image, decoded_files, admin_password, requested_networks, security_groups, block_device_mapping, node, limits, filter_properties)",
+          "timestamp": "2018-06-28T05:40:29.312000",
+          "log_line": 4953
+        },
+        {
+          "message": "compute_utils.notify_about_instance_usage(pycc_corrupt(self.notifier), context, instance, event_suffix, network_info=network_info, system_metadata=system_metadata, extra_usage_info=extra_usage_info, fault=fault)",
+          "timestamp": "2018-06-28T05:40:29.312000",
+          "log_line": 4957
+        }
+      ],
+      "time_distribution": []
+    },
+    "other_error": {
+      "count": 1,
+      "modules": {
+        "nova.compute.manager": 1
+      },
+      "sample_messages": [
+        {
+          "message": "AttributeError: 'NoneType' object has no attribute 'info'",
+          "timestamp": "2018-06-28T05:40:29.312000",
+          "log_line": 4960
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:46.947805"
+}

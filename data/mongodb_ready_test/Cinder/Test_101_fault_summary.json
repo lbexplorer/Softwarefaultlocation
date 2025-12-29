@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Cinder_Test_101",
+  "case_id": "Cinder_Test_101",
+  "subsystem": "Cinder",
+  "test_case": "Test_101",
+  "primary_fault_type": "resource_error",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "resource_error": {
+      "count": 1,
+      "modules": {
+        "cinder.api.openstack.wsgi": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Exception handling resource: _add_volume_tenant_attribute() takes exactly 3 arguments (2 given): TypeError: _add_volume_tenant_attribute() takes exactly 3 arguments (2 given)",
+          "timestamp": "2018-09-28T18:47:26.588000",
+          "log_line": 176
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:24.577807"
+}

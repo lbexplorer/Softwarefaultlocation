@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Cinder_Test_124",
+  "case_id": "Cinder_Test_124",
+  "subsystem": "Cinder",
+  "test_case": "Test_124",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "code_exception": {
+      "count": 1,
+      "modules": {
+        "cinder.api.middleware.fault": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Caught error: <type 'exceptions.AttributeError'> 'NoneType' object has no attribute 'filter_by': AttributeError: 'NoneType' object has no attribute 'filter_by'",
+          "timestamp": "2018-09-29T11:49:23.565000",
+          "log_line": 138
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:29.977702"
+}

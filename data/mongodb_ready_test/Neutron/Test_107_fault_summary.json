@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Neutron_Test_107",
+  "case_id": "Neutron_Test_107",
+  "subsystem": "Neutron",
+  "test_case": "Test_107",
+  "primary_fault_type": "connection_error",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "connection_error": {
+      "count": 1,
+      "modules": {
+        "neutron.pecan_wsgi.hooks.translation": 1
+      },
+      "sample_messages": [
+        {
+          "message": "POST failed.: TypeError: process_create_network() takes exactly 4 arguments (3 given)",
+          "timestamp": "2018-09-13T23:17:32.605000",
+          "log_line": 1119
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:08:12.567075"
+}

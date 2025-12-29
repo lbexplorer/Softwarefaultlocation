@@ -1,0 +1,102 @@
+{
+  "_id": "fault_Nova_Test_165",
+  "case_id": "Nova_Test_165",
+  "subsystem": "Nova",
+  "test_case": "Test_165",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 26,
+  "fault_types_count": 4,
+  "fault_details": {
+    "other_error": {
+      "count": 4,
+      "modules": {
+        "nova.virt.block_device": 2,
+        "nova.compute.manager": 2
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: 7d0c1a79-8ef2-4c30-85e5-952dc0ad1175] Driver failed to attach volume 12b29c0f-b169-4ea1-a08f-a66f8777a016 at None: AttributeError: 'NoneType' object has no attribute 'rpartition'",
+          "timestamp": "2018-06-27T03:36:07.255000",
+          "log_line": 15779
+        },
+        {
+          "message": "AttributeError: 'NoneType' object has no attribute 'rpartition'",
+          "timestamp": "2018-06-27T03:36:07.255000",
+          "log_line": 15785
+        },
+        {
+          "message": "[instance: 7d0c1a79-8ef2-4c30-85e5-952dc0ad1175] Failed to attach 12b29c0f-b169-4ea1-a08f-a66f8777a016 at None: AttributeError: 'NoneType' object has no attribute 'rpartition'",
+          "timestamp": "2018-06-27T03:36:11.948000",
+          "log_line": 15811
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 3,
+      "modules": {
+        "nova.virt.block_device": 1,
+        "nova.compute.manager": 1,
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-06-27T03:36:07.255000",
+          "log_line": 15780
+        },
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-06-27T03:36:11.948000",
+          "log_line": 15812
+        },
+        {
+          "message": "Exception during message handling: AttributeError: 'NoneType' object has no attribute 'rpartition'",
+          "timestamp": "2018-06-27T03:36:12.238000",
+          "log_line": 15842
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 18,
+      "modules": {
+        "nova.virt.block_device": 4,
+        "nova.compute.manager": 14
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/block_device.py\", line 393, in attach",
+          "timestamp": "2018-06-27T03:36:07.255000",
+          "log_line": 15781
+        },
+        {
+          "message": "device_type=self['device_type'], encryption=encryption)",
+          "timestamp": "2018-06-27T03:36:07.255000",
+          "log_line": 15782
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/libvirt/driver.py\", line 794, in attach_volume",
+          "timestamp": "2018-06-27T03:36:07.255000",
+          "log_line": 15783
+        }
+      ],
+      "time_distribution": []
+    },
+    "resource_error": {
+      "count": 1,
+      "modules": {
+        "nova.compute.manager": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Error updating resources for node localhost.localdomain.: AttributeError: 'NoneType' object has no attribute 'rpartition'",
+          "timestamp": "2018-06-27T03:36:09.417000",
+          "log_line": 15792
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:41.787162"
+}

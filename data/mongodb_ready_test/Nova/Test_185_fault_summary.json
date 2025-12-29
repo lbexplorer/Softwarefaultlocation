@@ -1,0 +1,111 @@
+{
+  "_id": "fault_Nova_Test_185",
+  "case_id": "Nova_Test_185",
+  "subsystem": "Nova",
+  "test_case": "Test_185",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 187,
+  "fault_types_count": 4,
+  "fault_details": {
+    "code_exception": {
+      "count": 19,
+      "modules": {
+        "nova.api.openstack.extensions": 7,
+        "nova.virt.driver": 4,
+        "nova.compute.manager": 8
+      },
+      "sample_messages": [
+        {
+          "message": "Unexpected exception in API method: TypeError: 'NoneType' object has no attribute '__getitem__'",
+          "timestamp": "2018-06-27T02:25:08.234000",
+          "log_line": 5191
+        },
+        {
+          "message": "Unexpected exception in API method: TypeError: 'NoneType' object has no attribute '__getitem__'",
+          "timestamp": "2018-06-27T02:25:16.300000",
+          "log_line": 5253
+        },
+        {
+          "message": "Unexpected exception in API method: TypeError: 'NoneType' object has no attribute '__getitem__'",
+          "timestamp": "2018-06-27T02:25:27.797000",
+          "log_line": 5312
+        }
+      ],
+      "time_distribution": []
+    },
+    "other_error": {
+      "count": 29,
+      "modules": {
+        "nova.api.metadata.handler": 20,
+        "nova.compute.manager": 9
+      },
+      "sample_messages": [
+        {
+          "message": "Failed to get metadata for instance id: c0ca284b-5a6f-4a18-94b8-ab374cf84123: TypeError: 'NoneType' object has no attribute '__getitem__'",
+          "timestamp": "2018-06-27T02:25:57.377000",
+          "log_line": 5432
+        },
+        {
+          "message": "Failed to get metadata for instance id: c0ca284b-5a6f-4a18-94b8-ab374cf84123: TypeError: 'NoneType' object has no attribute '__getitem__'",
+          "timestamp": "2018-06-27T02:26:01.001000",
+          "log_line": 5454
+        },
+        {
+          "message": "Failed to get metadata for instance id: c0ca284b-5a6f-4a18-94b8-ab374cf84123: TypeError: 'NoneType' object has no attribute '__getitem__'",
+          "timestamp": "2018-06-27T02:26:03.494000",
+          "log_line": 5474
+        }
+      ],
+      "time_distribution": []
+    },
+    "connection_error": {
+      "count": 20,
+      "modules": {
+        "nova.compute.manager": 20
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: c0ca284b-5a6f-4a18-94b8-ab374cf84123] An error occurred while refreshing the network cache.: TypeError: 'NoneType' object has no attribute '__getitem__'",
+          "timestamp": "2018-06-27T02:25:55.510000",
+          "log_line": 6472
+        },
+        {
+          "message": "self.network_api.get_instance_nw_info(context, instance)",
+          "timestamp": "2018-06-27T02:25:55.510000",
+          "log_line": 6490
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/network/base_api.py\", line 255, in get_instance_nw_info",
+          "timestamp": "2018-06-27T02:25:55.510000",
+          "log_line": 6491
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 119,
+      "modules": {
+        "nova.compute.manager": 119
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 6121, in _heal_instance_info_cache",
+          "timestamp": "2018-06-27T02:25:55.510000",
+          "log_line": 6489
+        },
+        {
+          "message": "result = self._get_instance_nw_info(context, instance, **kwargs)",
+          "timestamp": "2018-06-27T02:25:55.510000",
+          "log_line": 6492
+        },
+        {
+          "message": "compute_utils.refresh_info_cache_for_instance(context, instance)",
+          "timestamp": "2018-06-27T02:25:55.510000",
+          "log_line": 6494
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:44.609221"
+}

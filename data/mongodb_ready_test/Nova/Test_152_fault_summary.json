@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Nova_Test_152",
+  "case_id": "Nova_Test_152",
+  "subsystem": "Nova",
+  "test_case": "Test_152",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "code_exception": {
+      "count": 1,
+      "modules": {
+        "nova.api.openstack.extensions": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Unexpected exception in API method: AttributeError: 'NoneType' object has no attribute 'get_auth_plugin'",
+          "timestamp": "2018-06-30T03:08:04.480000",
+          "log_line": 5539
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:39.096243"
+}

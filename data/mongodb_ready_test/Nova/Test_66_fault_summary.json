@@ -1,0 +1,40 @@
+{
+  "_id": "fault_Nova_Test_66",
+  "case_id": "Nova_Test_66",
+  "subsystem": "Nova",
+  "test_case": "Test_66",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 2,
+  "fault_types_count": 2,
+  "fault_details": {
+    "unknown_error": {
+      "count": 1,
+      "modules": {
+        "nova.compute.manager": 1
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: acf647b1-9a1b-4d22-8c90-67f31b05caac] Cannot reboot instance: _connect_volume() takes exactly 4 arguments (3 given)",
+          "timestamp": "2018-06-27T04:03:21.755000",
+          "log_line": 10469
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 1,
+      "modules": {
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Exception during message handling: TypeError: _connect_volume() takes exactly 4 arguments (3 given)",
+          "timestamp": "2018-06-27T04:03:22.841000",
+          "log_line": 10474
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:47:03.895067"
+}

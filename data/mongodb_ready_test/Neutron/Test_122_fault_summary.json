@@ -1,0 +1,36 @@
+{
+  "_id": "fault_Neutron_Test_122",
+  "case_id": "Neutron_Test_122",
+  "subsystem": "Neutron",
+  "test_case": "Test_122",
+  "primary_fault_type": "connection_error",
+  "total_fault_entries": 140,
+  "fault_types_count": 1,
+  "fault_details": {
+    "connection_error": {
+      "count": 140,
+      "modules": {
+        "neutron.plugins.ml2.drivers.openvswitch.agent.ovs_neutron_agent": 140
+      },
+      "sample_messages": [
+        {
+          "message": "Error while processing VIF ports: TypeError: _update_port_network() takes exactly 3 arguments (2 given)",
+          "timestamp": "2018-09-14T09:00:09.852000",
+          "log_line": 3373
+        },
+        {
+          "message": "Error while processing VIF ports: TypeError: _update_port_network() takes exactly 3 arguments (2 given)",
+          "timestamp": "2018-09-14T09:00:12.093000",
+          "log_line": 3421
+        },
+        {
+          "message": "Error while processing VIF ports: TypeError: _update_port_network() takes exactly 3 arguments (2 given)",
+          "timestamp": "2018-09-14T09:00:14.342000",
+          "log_line": 3469
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:08:15.115160"
+}

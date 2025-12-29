@@ -1,0 +1,38 @@
+{
+  "_id": "fault_Neutron_Test_111",
+  "case_id": "Neutron_Test_111",
+  "subsystem": "Neutron",
+  "test_case": "Test_111",
+  "primary_fault_type": "connection_error",
+  "total_fault_entries": 7,
+  "fault_types_count": 1,
+  "fault_details": {
+    "connection_error": {
+      "count": 7,
+      "modules": {
+        "neutron.agent.dhcp.agent": 3,
+        "oslo_messaging.rpc.server": 3,
+        "neutron.api.v2.resource": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Unable to enable dhcp for 01edb53f-682a-4f2c-9299-3caaa54f6607.: TypeError: _get_network() takes exactly 3 arguments (2 given)",
+          "timestamp": "2018-09-13T18:42:01.040000",
+          "log_line": 959
+        },
+        {
+          "message": "Unable to enable dhcp for 01edb53f-682a-4f2c-9299-3caaa54f6607.: TypeError: _get_network() takes exactly 3 arguments (2 given)",
+          "timestamp": "2018-09-13T18:42:01.864000",
+          "log_line": 1228
+        },
+        {
+          "message": "Unable to enable dhcp for 01edb53f-682a-4f2c-9299-3caaa54f6607.: TypeError: _get_network() takes exactly 3 arguments (2 given)",
+          "timestamp": "2018-09-13T18:42:24.643000",
+          "log_line": 1502
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:08:13.032685"
+}

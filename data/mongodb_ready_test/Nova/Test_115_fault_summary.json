@@ -1,0 +1,103 @@
+{
+  "_id": "fault_Nova_Test_115",
+  "case_id": "Nova_Test_115",
+  "subsystem": "Nova",
+  "test_case": "Test_115",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 36,
+  "fault_types_count": 4,
+  "fault_details": {
+    "other_error": {
+      "count": 2,
+      "modules": {
+        "nova.compute.manager": 2
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: 8a2e36e3-5e39-4dbb-868c-015ff940892b] Failure prepping block device: AttributeError: 'NoneType' object has no attribute 'properties'",
+          "timestamp": "2018-06-30T01:00:10.946000",
+          "log_line": 5382
+        },
+        {
+          "message": "AttributeError: 'NoneType' object has no attribute 'properties'",
+          "timestamp": "2018-06-30T01:00:10.946000",
+          "log_line": 5400
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 5,
+      "modules": {
+        "nova.compute.manager": 5
+      },
+      "sample_messages": [
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-06-30T01:00:10.946000",
+          "log_line": 5383
+        },
+        {
+          "message": "[instance: 8a2e36e3-5e39-4dbb-868c-015ff940892b] La build dell'istanza 8a2e36e3-5e39-4dbb-868c-015ff940892b è stata interrotta: Errore durante l'esecuzione preparatoria del dispositivo di blocco.: BuildAbortException: La build dell'istanza 8a2e36e3-5e39-4dbb-868c-015ff940892b \\xe8 stata interrotta: Errore durante l'esecuzione preparatoria del dispositivo di blocco.",
+          "timestamp": "2018-06-30T01:00:21.098000",
+          "log_line": 5418
+        },
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-06-30T01:00:21.098000",
+          "log_line": 5419
+        }
+      ],
+      "time_distribution": []
+    },
+    "resource_error": {
+      "count": 3,
+      "modules": {
+        "nova.compute.manager": 3
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 2165, in _build_resources",
+          "timestamp": "2018-06-30T01:00:10.946000",
+          "log_line": 5384
+        },
+        {
+          "message": "block_device_mapping) as resources:",
+          "timestamp": "2018-06-30T01:00:21.098000",
+          "log_line": 5429
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 2197, in _build_resources",
+          "timestamp": "2018-06-30T01:00:21.098000",
+          "log_line": 5432
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 26,
+      "modules": {
+        "nova.compute.manager": 26
+      },
+      "sample_messages": [
+        {
+          "message": "block_device_mapping)",
+          "timestamp": "2018-06-30T01:00:10.946000",
+          "log_line": 5385
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 1559, in _default_block_device_names",
+          "timestamp": "2018-06-30T01:00:10.946000",
+          "log_line": 5386
+        },
+        {
+          "message": "block_device_mapping)",
+          "timestamp": "2018-06-30T01:00:10.946000",
+          "log_line": 5387
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:32.425464"
+}

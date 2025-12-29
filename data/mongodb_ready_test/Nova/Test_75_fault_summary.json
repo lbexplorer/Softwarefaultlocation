@@ -1,0 +1,88 @@
+{
+  "_id": "fault_Nova_Test_75",
+  "case_id": "Nova_Test_75",
+  "subsystem": "Nova",
+  "test_case": "Test_75",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 25,
+  "fault_types_count": 3,
+  "fault_details": {
+    "other_error": {
+      "count": 4,
+      "modules": {
+        "nova.virt.block_device": 2,
+        "nova.compute.manager": 2
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: 649ab8c9-f02f-4dbe-b63a-4642f134742e] Driver failed to attach volume ce05fefb-19ef-47c2-8295-0742aaede39b at /dev/vdb: TypeError: _check_discard_for_attach_volume() takes exactly 3 arguments (2 given)",
+          "timestamp": "2018-06-27T05:27:36.903000",
+          "log_line": 10288
+        },
+        {
+          "message": "TypeError: _check_discard_for_attach_volume() takes exactly 3 arguments (2 given)",
+          "timestamp": "2018-06-27T05:27:36.903000",
+          "log_line": 10294
+        },
+        {
+          "message": "[instance: 649ab8c9-f02f-4dbe-b63a-4642f134742e] Failed to attach ce05fefb-19ef-47c2-8295-0742aaede39b at /dev/vdb: TypeError: _check_discard_for_attach_volume() takes exactly 3 arguments (2 given)",
+          "timestamp": "2018-06-27T05:27:40.555000",
+          "log_line": 10325
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 3,
+      "modules": {
+        "nova.virt.block_device": 1,
+        "nova.compute.manager": 1,
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-06-27T05:27:36.903000",
+          "log_line": 10289
+        },
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-06-27T05:27:40.555000",
+          "log_line": 10326
+        },
+        {
+          "message": "Exception during message handling: TypeError: _check_discard_for_attach_volume() takes exactly 3 arguments (2 given)",
+          "timestamp": "2018-06-27T05:27:40.949000",
+          "log_line": 10351
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 18,
+      "modules": {
+        "nova.virt.block_device": 4,
+        "nova.compute.manager": 14
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/block_device.py\", line 393, in attach",
+          "timestamp": "2018-06-27T05:27:36.903000",
+          "log_line": 10290
+        },
+        {
+          "message": "device_type=self['device_type'], encryption=encryption)",
+          "timestamp": "2018-06-27T05:27:36.903000",
+          "log_line": 10291
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/libvirt/driver.py\", line 743, in attach_volume",
+          "timestamp": "2018-06-27T05:27:36.903000",
+          "log_line": 10292
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:47:05.687783"
+}

@@ -1,0 +1,116 @@
+{
+  "_id": "fault_Nova_Test_137",
+  "case_id": "Nova_Test_137",
+  "subsystem": "Nova",
+  "test_case": "Test_137",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 78,
+  "fault_types_count": 4,
+  "fault_details": {
+    "other_error": {
+      "count": 6,
+      "modules": {
+        "nova.virt.libvirt.driver": 2,
+        "nova.virt.block_device": 2,
+        "nova.compute.manager": 2
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: 4df3fcb0-f225-4619-a935-5b7a10781542] Failed to attach volume at mountpoint: /dev/vdb: AttributeError: 'NoneType' object has no attribute 'to_dict'",
+          "timestamp": "2018-06-30T10:05:20.261000",
+          "log_line": 9936
+        },
+        {
+          "message": "AttributeError: 'NoneType' object has no attribute 'to_dict'",
+          "timestamp": "2018-06-30T10:05:20.261000",
+          "log_line": 9952
+        },
+        {
+          "message": "[instance: 4df3fcb0-f225-4619-a935-5b7a10781542] Driver failed to attach volume 48cfa181-7df6-426d-8d49-a8b0294a4d09 at /dev/vdb: AttributeError: 'NoneType' object has no attribute 'to_dict'",
+          "timestamp": "2018-06-30T10:05:22.399000",
+          "log_line": 10010
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 4,
+      "modules": {
+        "nova.virt.libvirt.driver": 1,
+        "nova.virt.block_device": 1,
+        "nova.compute.manager": 1,
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-06-30T10:05:20.261000",
+          "log_line": 9937
+        },
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-06-30T10:05:22.399000",
+          "log_line": 10011
+        },
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-06-30T10:05:27.231000",
+          "log_line": 10043
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 63,
+      "modules": {
+        "nova.virt.libvirt.driver": 14,
+        "nova.virt.block_device": 20,
+        "nova.compute.manager": 29
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/libvirt/driver.py\", line 1296, in attach_volume",
+          "timestamp": "2018-06-30T10:05:20.261000",
+          "log_line": 9938
+        },
+        {
+          "message": "context, instance)",
+          "timestamp": "2018-06-30T10:05:20.261000",
+          "log_line": 9939
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/libvirt/driver.py\", line 8064, in _build_device_metadata",
+          "timestamp": "2018-06-30T10:05:20.261000",
+          "log_line": 9940
+        }
+      ],
+      "time_distribution": []
+    },
+    "connection_error": {
+      "count": 5,
+      "modules": {
+        "nova.virt.block_device": 2,
+        "nova.compute.manager": 3
+      },
+      "sample_messages": [
+        {
+          "message": "virt_driver.attach_volume(pycc_corrupt(context), connection_info, instance, self['mount_device'], disk_bus=self['disk_bus'], device_type=self['device_type'], encryption=encryption)",
+          "timestamp": "2018-06-30T10:05:22.399000",
+          "log_line": 10013
+        },
+        {
+          "message": "self._disconnect_volume(connection_info, disk_dev, instance)",
+          "timestamp": "2018-06-30T10:05:22.399000",
+          "log_line": 10015
+        },
+        {
+          "message": "volume_api.terminate_connection(context, volume_id, connector)",
+          "timestamp": "2018-06-30T10:05:27.231000",
+          "log_line": 10049
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:36.077405"
+}

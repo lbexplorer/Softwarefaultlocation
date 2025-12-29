@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Nova_Test_26",
+  "case_id": "Nova_Test_26",
+  "subsystem": "Nova",
+  "test_case": "Test_26",
+  "primary_fault_type": "other_error",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "other_error": {
+      "count": 1,
+      "modules": {
+        "nova.conductor.manager": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Failed to schedule instances: TypeError: setup_instance_group() takes exactly 2 arguments (1 given)",
+          "timestamp": "2018-06-28T01:34:14.819000",
+          "log_line": 5141
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:55.153985"
+}

@@ -1,0 +1,53 @@
+{
+  "_id": "Cinder_Test_74",
+  "subsystem": "Cinder",
+  "test_case": "Test_74",
+  "log_file": "round_1.combined.formatted.log",
+  "log_file_path": "d:\\Python\\Softwarefaultlocation\\dataProcess\\data\\formatted_test\\fault\\Cinder\\Test_74\\round_1.combined.formatted.log",
+  "total_logs": 8941,
+  "error_logs": 39,
+  "primary_fault_type": "unknown_error",
+  "fault_type_distribution": {
+    "code_exception": 10,
+    "unknown_error": 24,
+    "connection_error": 5
+  },
+  "log_level_distribution": {
+    "DEBUG": 7593,
+    "WARNING": 98,
+    "INFO": 1211,
+    "ERROR": 39
+  },
+  "top_error_modules": [
+    {
+      "module": "nova.compute.manager",
+      "error_count": 31
+    },
+    {
+      "module": "cinder.brick.local_dev.lvm",
+      "error_count": 4
+    },
+    {
+      "module": "oslo_messaging.rpc.server",
+      "error_count": 2
+    },
+    {
+      "module": "cinder.api.middleware.fault",
+      "error_count": 1
+    },
+    {
+      "module": "nova.volume.cinder",
+      "error_count": 1
+    }
+  ],
+  "time_range": {
+    "start_time": "2018-09-29T20:35:28.892000",
+    "end_time": "2018-09-29T20:46:06.722000"
+  },
+  "processed_time": "2025-12-26T17:07:43.676369",
+  "metadata": {
+    "source": "OpenStack Log",
+    "format_version": "1.0",
+    "processing_script": "process_logs_for_mongodb.py"
+  }
+}

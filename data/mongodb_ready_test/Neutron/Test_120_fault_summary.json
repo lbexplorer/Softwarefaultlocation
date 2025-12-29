@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Neutron_Test_120",
+  "case_id": "Neutron_Test_120",
+  "subsystem": "Neutron",
+  "test_case": "Test_120",
+  "primary_fault_type": "connection_error",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "connection_error": {
+      "count": 1,
+      "modules": {
+        "neutron.pecan_wsgi.hooks.translation": 1
+      },
+      "sample_messages": [
+        {
+          "message": "DELETE failed.: CallbackFailure: Callback neutron.services.segments.db._delete_segments_for_network--9223363255197948329 failed with \"Callback neutron.plugins.ml2.plugin.Ml2Plugin._handle_segment_change-1856785 failed with \"update_network_precommit() takes exactly 2 arguments (1 given)\"\"",
+          "timestamp": "2018-09-14T07:11:15.290000",
+          "log_line": 8391
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:08:14.724853"
+}

@@ -1,0 +1,36 @@
+{
+  "_id": "fault_Neutron_Test_58",
+  "case_id": "Neutron_Test_58",
+  "subsystem": "Neutron",
+  "test_case": "Test_58",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 108,
+  "fault_types_count": 1,
+  "fault_details": {
+    "code_exception": {
+      "count": 108,
+      "modules": {
+        "neutron.plugins.ml2.drivers.openvswitch.agent.ovs_neutron_agent": 108
+      },
+      "sample_messages": [
+        {
+          "message": "Error while processing VIF ports: Exception",
+          "timestamp": "2018-09-13T18:55:52.949000",
+          "log_line": 3089
+        },
+        {
+          "message": "Error while processing VIF ports: Exception",
+          "timestamp": "2018-09-13T18:55:55.130000",
+          "log_line": 3137
+        },
+        {
+          "message": "Error while processing VIF ports: Exception",
+          "timestamp": "2018-09-13T18:55:57.114000",
+          "log_line": 3185
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:08:22.689542"
+}

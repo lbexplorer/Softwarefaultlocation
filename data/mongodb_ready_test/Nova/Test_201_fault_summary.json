@@ -1,0 +1,83 @@
+{
+  "_id": "fault_Nova_Test_201",
+  "case_id": "Nova_Test_201",
+  "subsystem": "Nova",
+  "test_case": "Test_201",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 9,
+  "fault_types_count": 4,
+  "fault_details": {
+    "code_exception": {
+      "count": 2,
+      "modules": {
+        "nova.compute.manager": 2
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: 0a1cd93a-d70d-4f87-9357-b0ab157275b7] Unexpected build failure, not rescheduling build.: AttributeError: 'NoneType' object has no attribute 'elevated'",
+          "timestamp": "2018-06-27T22:01:13.758000",
+          "log_line": 5260
+        },
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-06-27T22:01:13.758000",
+          "log_line": 5261
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 5,
+      "modules": {
+        "nova.compute.manager": 5
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 1174, in _do_build_and_run_instance",
+          "timestamp": "2018-06-27T22:01:13.758000",
+          "log_line": 5262
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 1308, in _build_and_run_instance",
+          "timestamp": "2018-06-27T22:01:13.758000",
+          "log_line": 5264
+        },
+        {
+          "message": "self._update_scheduler_instance_info(pycc_corrupt(context), instance)",
+          "timestamp": "2018-06-27T22:01:13.758000",
+          "log_line": 5265
+        }
+      ],
+      "time_distribution": []
+    },
+    "connection_error": {
+      "count": 1,
+      "modules": {
+        "nova.compute.manager": 1
+      },
+      "sample_messages": [
+        {
+          "message": "self._build_and_run_instance(context, instance, image, decoded_files, admin_password, requested_networks, security_groups, block_device_mapping, node, limits, filter_properties)",
+          "timestamp": "2018-06-27T22:01:13.758000",
+          "log_line": 5263
+        }
+      ],
+      "time_distribution": []
+    },
+    "other_error": {
+      "count": 1,
+      "modules": {
+        "nova.compute.manager": 1
+      },
+      "sample_messages": [
+        {
+          "message": "AttributeError: 'NoneType' object has no attribute 'elevated'",
+          "timestamp": "2018-06-27T22:01:13.758000",
+          "log_line": 5268
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:47.426904"
+}

@@ -1,0 +1,37 @@
+{
+  "_id": "fault_Nova_Test_72",
+  "case_id": "Nova_Test_72",
+  "subsystem": "Nova",
+  "test_case": "Test_72",
+  "primary_fault_type": "connection_error",
+  "total_fault_entries": 6,
+  "fault_types_count": 1,
+  "fault_details": {
+    "connection_error": {
+      "count": 6,
+      "modules": {
+        "neutron.notifiers.nova": 3,
+        "nova.api.openstack.extensions": 3
+      },
+      "sample_messages": [
+        {
+          "message": "Failed to notify nova on events: [{'tag': u'a33cc481-9fc4-4d16-b16d-42bf7cfe8a9a', 'name': 'network-changed', 'server_uuid': u'93800a9a-3d5f-4124-91e0-90747819d4a1'}]: ClientException: Errore API non previsto. Segnalarlo a http://bugs.launchpad.net/nova/ e allegare il log Nova API, se possibile.",
+          "timestamp": "2018-06-26T15:13:39.918000",
+          "log_line": 4927
+        },
+        {
+          "message": "Failed to notify nova on events: [{'status': 'completed', 'tag': u'a33cc481-9fc4-4d16-b16d-42bf7cfe8a9a', 'name': 'network-vif-plugged', 'server_uuid': u'93800a9a-3d5f-4124-91e0-90747819d4a1'}]: ClientException: Errore API non previsto. Segnalarlo a http://bugs.launchpad.net/nova/ e allegare il log Nova API, se possibile.",
+          "timestamp": "2018-06-26T15:13:45.842000",
+          "log_line": 4970
+        },
+        {
+          "message": "Failed to notify nova on events: [{'tag': u'a33cc481-9fc4-4d16-b16d-42bf7cfe8a9a', 'name': 'network-changed', 'server_uuid': u'93800a9a-3d5f-4124-91e0-90747819d4a1'}]: ClientException: Errore API non previsto. Segnalarlo a http://bugs.launchpad.net/nova/ e allegare il log Nova API, se possibile.",
+          "timestamp": "2018-06-26T15:15:18.147000",
+          "log_line": 5083
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:47:05.113802"
+}

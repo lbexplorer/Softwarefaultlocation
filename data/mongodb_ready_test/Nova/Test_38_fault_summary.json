@@ -1,0 +1,83 @@
+{
+  "_id": "fault_Nova_Test_38",
+  "case_id": "Nova_Test_38",
+  "subsystem": "Nova",
+  "test_case": "Test_38",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 7,
+  "fault_types_count": 4,
+  "fault_details": {
+    "code_exception": {
+      "count": 2,
+      "modules": {
+        "nova.compute.manager": 2
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: 36c5d1b9-3b1d-40e9-8a0b-6e9c596d5e81] Unexpected build failure, not rescheduling build.: TypeError: _notify_about_instance_usage() takes at least 4 arguments (4 given)",
+          "timestamp": "2018-06-28T20:54:34.209000",
+          "log_line": 5127
+        },
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-06-28T20:54:34.209000",
+          "log_line": 5128
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 3,
+      "modules": {
+        "nova.compute.manager": 3
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 1107, in _do_build_and_run_instance",
+          "timestamp": "2018-06-28T20:54:34.209000",
+          "log_line": 5129
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 1170, in _build_and_run_instance",
+          "timestamp": "2018-06-28T20:54:34.209000",
+          "log_line": 5131
+        },
+        {
+          "message": "self._notify_about_instance_usage(instance, 'create.start', extra_usage_info={'image_name': image_name})",
+          "timestamp": "2018-06-28T20:54:34.209000",
+          "log_line": 5132
+        }
+      ],
+      "time_distribution": []
+    },
+    "connection_error": {
+      "count": 1,
+      "modules": {
+        "nova.compute.manager": 1
+      },
+      "sample_messages": [
+        {
+          "message": "self._build_and_run_instance(context, instance, image, decoded_files, admin_password, requested_networks, security_groups, block_device_mapping, node, limits, filter_properties)",
+          "timestamp": "2018-06-28T20:54:34.209000",
+          "log_line": 5130
+        }
+      ],
+      "time_distribution": []
+    },
+    "other_error": {
+      "count": 1,
+      "modules": {
+        "nova.compute.manager": 1
+      },
+      "sample_messages": [
+        {
+          "message": "TypeError: _notify_about_instance_usage() takes at least 4 arguments (4 given)",
+          "timestamp": "2018-06-28T20:54:34.209000",
+          "log_line": 5133
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:57.788234"
+}

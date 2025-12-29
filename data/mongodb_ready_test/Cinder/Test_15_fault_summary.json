@@ -1,0 +1,46 @@
+{
+  "_id": "fault_Cinder_Test_15",
+  "case_id": "Cinder_Test_15",
+  "subsystem": "Cinder",
+  "test_case": "Test_15",
+  "primary_fault_type": "other_error",
+  "total_fault_entries": 3,
+  "fault_types_count": 2,
+  "fault_details": {
+    "other_error": {
+      "count": 2,
+      "modules": {
+        "cinder.volume.api": 1,
+        "cinder.scheduler.flows.create_volume": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Volume status must be available to reserve, but the status is error.",
+          "timestamp": "2018-09-29T04:27:11.830000",
+          "log_line": 211
+        },
+        {
+          "message": "Failed to run task cinder.scheduler.flows.create_volume.ScheduleCreateVolumeTask;volume:create: create_volume() takes at least 5 arguments (5 given)",
+          "timestamp": "2018-09-29T04:25:36.649000",
+          "log_line": 241
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 1,
+      "modules": {
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Exception during message handling: TypeError: create_volume() takes at least 5 arguments (5 given)",
+          "timestamp": "2018-09-29T04:25:36.714000",
+          "log_line": 267
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:30.794962"
+}

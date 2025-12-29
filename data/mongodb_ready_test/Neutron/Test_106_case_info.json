@@ -1,0 +1,35 @@
+{
+  "_id": "Neutron_Test_106",
+  "subsystem": "Neutron",
+  "test_case": "Test_106",
+  "log_file": "round_1.combined.formatted.log",
+  "log_file_path": "d:\\Python\\Softwarefaultlocation\\dataProcess\\data\\formatted_test\\fault\\Neutron\\Test_106\\round_1.combined.formatted.log",
+  "total_logs": 2745,
+  "error_logs": 1,
+  "primary_fault_type": "connection_error",
+  "fault_type_distribution": {
+    "connection_error": 1
+  },
+  "log_level_distribution": {
+    "DEBUG": 2541,
+    "INFO": 172,
+    "WARNING": 31,
+    "ERROR": 1
+  },
+  "top_error_modules": [
+    {
+      "module": "neutron.pecan_wsgi.hooks.translation",
+      "error_count": 1
+    }
+  ],
+  "time_range": {
+    "start_time": "2018-09-13T22:42:39.794000",
+    "end_time": "2018-09-13T22:45:14.162000"
+  },
+  "processed_time": "2025-12-26T17:08:12.457844",
+  "metadata": {
+    "source": "OpenStack Log",
+    "format_version": "1.0",
+    "processing_script": "process_logs_for_mongodb.py"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "_id": "fault_Neutron_Test_36",
+  "case_id": "Neutron_Test_36",
+  "subsystem": "Neutron",
+  "test_case": "Test_36",
+  "primary_fault_type": "other_error",
+  "total_fault_entries": 2,
+  "fault_types_count": 2,
+  "fault_details": {
+    "other_error": {
+      "count": 1,
+      "modules": {
+        "neutron_lib.callbacks.manager": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Error during notification for neutron.db.l3_dvrscheduler_db._notify_l3_agent_new_port--9223363267371779015 port, after_create: AttributeError: 'NoneType' object has no attribute 'add_arp_entry'",
+          "timestamp": "2018-09-17T04:18:45.694000",
+          "log_line": 1949
+        }
+      ],
+      "time_distribution": []
+    },
+    "resource_error": {
+      "count": 1,
+      "modules": {
+        "neutron.api.v2.resource": 1
+      },
+      "sample_messages": [
+        {
+          "message": "add_router_interface failed: No details.: AttributeError: 'NoneType' object has no attribute 'routers_updated'",
+          "timestamp": "2018-09-17T04:19:31.747000",
+          "log_line": 2172
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:08:18.340543"
+}

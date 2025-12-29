@@ -1,0 +1,52 @@
+{
+  "_id": "fault_Cinder_Test_80",
+  "case_id": "Cinder_Test_80",
+  "subsystem": "Cinder",
+  "test_case": "Test_80",
+  "primary_fault_type": "other_error",
+  "total_fault_entries": 4,
+  "fault_types_count": 2,
+  "fault_details": {
+    "other_error": {
+      "count": 2,
+      "modules": {
+        "cinder.volume.api": 1,
+        "cinder.volume.flows.manager.create_volume": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Volume status must be available to reserve, but the status is error.",
+          "timestamp": "2018-09-28T20:17:16.420000",
+          "log_line": 211
+        },
+        {
+          "message": "Volume 8e92ee03-3aa0-44e3-a82e-c48234c7d4b9: create failed",
+          "timestamp": "2018-09-28T20:15:40.493000",
+          "log_line": 532
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 2,
+      "modules": {
+        "cinder.volume.flows.manager.create_volume": 1,
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Failed updating volume 8e92ee03-3aa0-44e3-a82e-c48234c7d4b9 metadata using the provided image 2815ab0b-f77a-463d-82bb-684d68c8dcc7 metadata: CinderException: Use of empty request context is deprecated",
+          "timestamp": "2018-09-28T20:15:40.384000",
+          "log_line": 492
+        },
+        {
+          "message": "Exception during message handling: MetadataCopyFailure: Failed to copy metadata to volume: Use of empty request context is deprecated",
+          "timestamp": "2018-09-28T20:15:40.567000",
+          "log_line": 537
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:45.258607"
+}

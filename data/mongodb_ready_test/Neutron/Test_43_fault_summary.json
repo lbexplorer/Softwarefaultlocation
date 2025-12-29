@@ -1,0 +1,74 @@
+{
+  "_id": "fault_Neutron_Test_43",
+  "case_id": "Neutron_Test_43",
+  "subsystem": "Neutron",
+  "test_case": "Test_43",
+  "primary_fault_type": "other_error",
+  "total_fault_entries": 9,
+  "fault_types_count": 3,
+  "fault_details": {
+    "other_error": {
+      "count": 4,
+      "modules": {
+        "neutron.agent.dhcp.agent": 4
+      },
+      "sample_messages": [
+        {
+          "message": "Unable to enable dhcp for 1e26f8c1-9ce4-4380-9a66-68a0fca77410.: AttributeError: 'NoneType' object has no attribute 'add_entity'",
+          "timestamp": "2018-09-13T09:07:27.562000",
+          "log_line": 983
+        },
+        {
+          "message": "Unable to enable dhcp for 1e26f8c1-9ce4-4380-9a66-68a0fca77410.: AttributeError: 'NoneType' object has no attribute 'add_entity'",
+          "timestamp": "2018-09-13T09:07:29.260000",
+          "log_line": 1300
+        },
+        {
+          "message": "Unable to enable dhcp for 1e26f8c1-9ce4-4380-9a66-68a0fca77410.: AttributeError: 'NoneType' object has no attribute 'add_entity'",
+          "timestamp": "2018-09-13T09:07:40.004000",
+          "log_line": 1622
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 4,
+      "modules": {
+        "oslo_messaging.rpc.server": 4
+      },
+      "sample_messages": [
+        {
+          "message": "Exception during message handling: AttributeError: 'NoneType' object has no attribute 'add_entity'",
+          "timestamp": "2018-09-13T09:07:27.515000",
+          "log_line": 2955
+        },
+        {
+          "message": "Exception during message handling: AttributeError: 'NoneType' object has no attribute 'add_entity'",
+          "timestamp": "2018-09-13T09:07:29.219000",
+          "log_line": 3052
+        },
+        {
+          "message": "Exception during message handling: AttributeError: 'NoneType' object has no attribute 'add_entity'",
+          "timestamp": "2018-09-13T09:07:39.949000",
+          "log_line": 3165
+        }
+      ],
+      "time_distribution": []
+    },
+    "resource_error": {
+      "count": 1,
+      "modules": {
+        "neutron.api.v2.resource": 1
+      },
+      "sample_messages": [
+        {
+          "message": "add_router_interface failed: No details.: AttributeError: 'NoneType' object has no attribute 'add_entity'",
+          "timestamp": "2018-09-13T09:08:12.639000",
+          "log_line": 3396
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:08:19.859302"
+}

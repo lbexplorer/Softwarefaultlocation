@@ -1,0 +1,36 @@
+{
+  "_id": "fault_Nova_Test_62",
+  "case_id": "Nova_Test_62",
+  "subsystem": "Nova",
+  "test_case": "Test_62",
+  "primary_fault_type": "other_error",
+  "total_fault_entries": 16,
+  "fault_types_count": 1,
+  "fault_details": {
+    "other_error": {
+      "count": 16,
+      "modules": {
+        "nova.api.metadata.handler": 16
+      },
+      "sample_messages": [
+        {
+          "message": "Failed to get metadata for instance id: 4bf6186c-3979-4e7a-90b1-8e270777c695",
+          "timestamp": "2018-06-28T17:04:33.867000",
+          "log_line": 9385
+        },
+        {
+          "message": "Failed to get metadata for instance id: 4bf6186c-3979-4e7a-90b1-8e270777c695",
+          "timestamp": "2018-06-28T17:04:39.476000",
+          "log_line": 9418
+        },
+        {
+          "message": "Failed to get metadata for instance id: 4bf6186c-3979-4e7a-90b1-8e270777c695",
+          "timestamp": "2018-06-28T17:04:43.689000",
+          "log_line": 9435
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:47:03.207801"
+}

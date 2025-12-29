@@ -1,0 +1,38 @@
+{
+  "_id": "fault_Neutron_Test_50",
+  "case_id": "Neutron_Test_50",
+  "subsystem": "Neutron",
+  "test_case": "Test_50",
+  "primary_fault_type": "connection_error",
+  "total_fault_entries": 3,
+  "fault_types_count": 1,
+  "fault_details": {
+    "connection_error": {
+      "count": 3,
+      "modules": {
+        "neutron.agent.dhcp.agent": 1,
+        "oslo_messaging.rpc.server": 1,
+        "neutron.api.v2.resource": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Unable to enable dhcp for 1f0b1de0-afec-4afa-a596-1c42f912fad6.: AttributeError: 'NoneType' object has no attribute 'network_segments'",
+          "timestamp": "2018-09-17T04:53:37.372000",
+          "log_line": 982
+        },
+        {
+          "message": "Exception during message handling: AttributeError: 'NoneType' object has no attribute 'network_segments'",
+          "timestamp": "2018-09-17T04:53:37.311000",
+          "log_line": 2184
+        },
+        {
+          "message": "add_router_interface failed: No details.: AttributeError: 'NoneType' object has no attribute 'network_segments'",
+          "timestamp": "2018-09-17T04:54:21.758000",
+          "log_line": 2387
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:08:21.208077"
+}

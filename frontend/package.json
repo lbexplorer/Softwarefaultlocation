@@ -1,0 +1,17 @@
+{
+  "name": "software-fault-location-frontend",
+  "version": "1.0.0",
+  "description": "软件故障定位数据管理系统前端",
+  "main": "index.html",
+  "scripts": {
+    "start": "node ./node_modules/http-server/bin/http-server -p 8080 --proxy http://127.0.0.1:5000/"
+  },
+  "dependencies": {
+    "axios": "^1.6.2",
+    "bootstrap": "^5.3.0",
+    "chart.js": "^4.4.0"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}

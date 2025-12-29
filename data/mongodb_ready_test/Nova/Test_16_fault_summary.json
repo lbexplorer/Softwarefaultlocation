@@ -1,0 +1,104 @@
+{
+  "_id": "fault_Nova_Test_16",
+  "case_id": "Nova_Test_16",
+  "subsystem": "Nova",
+  "test_case": "Test_16",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 24,
+  "fault_types_count": 4,
+  "fault_details": {
+    "unknown_error": {
+      "count": 16,
+      "modules": {
+        "nova.compute.manager": 16
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: ffbfb7ce-9365-4014-b8fc-f9ae9ff7aa68] Cannot reboot instance: unfilter_instance() takes exactly 3 arguments (2 given)",
+          "timestamp": "2018-07-02T18:34:28.123000",
+          "log_line": 9701
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 2509, in do_terminate_instance",
+          "timestamp": "2018-07-02T18:38:49.540000",
+          "log_line": 9956
+        },
+        {
+          "message": "self._delete_instance(context, instance, bdms)",
+          "timestamp": "2018-07-02T18:38:49.540000",
+          "log_line": 9957
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 3,
+      "modules": {
+        "oslo_messaging.rpc.server": 2,
+        "nova.compute.manager": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Exception during message handling: TypeError: unfilter_instance() takes exactly 3 arguments (2 given)",
+          "timestamp": "2018-07-02T18:34:28.993000",
+          "log_line": 9706
+        },
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-07-02T18:38:49.540000",
+          "log_line": 9955
+        },
+        {
+          "message": "Exception during message handling: TypeError: unfilter_instance() takes exactly 3 arguments (2 given)",
+          "timestamp": "2018-07-02T18:38:50.316000",
+          "log_line": 10010
+        }
+      ],
+      "time_distribution": []
+    },
+    "other_error": {
+      "count": 2,
+      "modules": {
+        "nova.compute.manager": 2
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: ffbfb7ce-9365-4014-b8fc-f9ae9ff7aa68] Setting instance vm_state to ERROR: TypeError: unfilter_instance() takes exactly 3 arguments (2 given)",
+          "timestamp": "2018-07-02T18:38:49.540000",
+          "log_line": 9954
+        },
+        {
+          "message": "TypeError: unfilter_instance() takes exactly 3 arguments (2 given)",
+          "timestamp": "2018-07-02T18:38:49.540000",
+          "log_line": 9974
+        }
+      ],
+      "time_distribution": []
+    },
+    "connection_error": {
+      "count": 3,
+      "modules": {
+        "nova.compute.manager": 3
+      },
+      "sample_messages": [
+        {
+          "message": "requested_networks)",
+          "timestamp": "2018-07-02T18:38:49.540000",
+          "log_line": 9963
+        },
+        {
+          "message": "self.cleanup(context, instance, network_info, block_device_info, destroy_disks)",
+          "timestamp": "2018-07-02T18:38:49.540000",
+          "log_line": 9971
+        },
+        {
+          "message": "self.unfilter_instance(network_info)",
+          "timestamp": "2018-07-02T18:38:49.540000",
+          "log_line": 9973
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:40.592661"
+}

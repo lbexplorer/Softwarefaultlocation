@@ -1,0 +1,40 @@
+{
+  "_id": "fault_Nova_Test_216",
+  "case_id": "Nova_Test_216",
+  "subsystem": "Nova",
+  "test_case": "Test_216",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 2,
+  "fault_types_count": 2,
+  "fault_details": {
+    "unknown_error": {
+      "count": 1,
+      "modules": {
+        "nova.compute.manager": 1
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: 8e05b77b-b960-4a66-8fef-55468f17e37e] Cannot reboot instance: 'function' object has no attribute 'cache'",
+          "timestamp": "2018-06-28T07:04:44.861000",
+          "log_line": 10637
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 1,
+      "modules": {
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Exception during message handling: AttributeError: 'function' object has no attribute 'cache'",
+          "timestamp": "2018-06-28T07:04:45.713000",
+          "log_line": 10642
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:51.215530"
+}

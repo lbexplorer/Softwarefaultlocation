@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Cinder_Test_92",
+  "case_id": "Cinder_Test_92",
+  "subsystem": "Cinder",
+  "test_case": "Test_92",
+  "primary_fault_type": "resource_error",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "resource_error": {
+      "count": 1,
+      "modules": {
+        "cinder.api.openstack.wsgi": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Exception handling resource: add_volume_type_opts() takes exactly 4 arguments (3 given): TypeError: add_volume_type_opts() takes exactly 4 arguments (3 given)",
+          "timestamp": "2018-09-28T12:22:58.489000",
+          "log_line": 129
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:47.780327"
+}

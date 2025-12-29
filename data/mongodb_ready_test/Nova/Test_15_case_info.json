@@ -1,0 +1,27 @@
+{
+  "_id": "Nova_Test_15",
+  "subsystem": "Nova",
+  "test_case": "Test_15",
+  "log_file": "round_1.combined.formatted.log",
+  "log_file_path": "d:\\Python\\Softwarefaultlocation\\dataProcess\\data\\formatted_test\\fault\\Nova\\Test_15\\round_1.combined.formatted.log",
+  "total_logs": 4724,
+  "error_logs": 0,
+  "primary_fault_type": "no_error",
+  "fault_type_distribution": {},
+  "log_level_distribution": {
+    "DEBUG": 4127,
+    "WARNING": 41,
+    "INFO": 556
+  },
+  "top_error_modules": [],
+  "time_range": {
+    "start_time": "2018-07-02T22:03:01.606000",
+    "end_time": "2018-07-02T22:10:22.457000"
+  },
+  "processed_time": "2025-12-26T16:46:38.469634",
+  "metadata": {
+    "source": "OpenStack Log",
+    "format_version": "1.0",
+    "processing_script": "process_logs_for_mongodb.py"
+  }
+}

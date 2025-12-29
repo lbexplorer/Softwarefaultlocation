@@ -1,0 +1,46 @@
+{
+  "_id": "fault_Cinder_Test_30",
+  "case_id": "Cinder_Test_30",
+  "subsystem": "Cinder",
+  "test_case": "Test_30",
+  "primary_fault_type": "other_error",
+  "total_fault_entries": 3,
+  "fault_types_count": 2,
+  "fault_details": {
+    "other_error": {
+      "count": 2,
+      "modules": {
+        "cinder.volume.api": 1,
+        "cinder.scheduler.flows.create_volume": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Volume status must be available to reserve, but the status is error.",
+          "timestamp": "2018-09-29T05:51:26.191000",
+          "log_line": 210
+        },
+        {
+          "message": "Failed to run task cinder.scheduler.flows.create_volume.ScheduleCreateVolumeTask;volume:create: update_from_volume_capability() takes at least 2 arguments (2 given)",
+          "timestamp": "2018-09-29T05:49:50.527000",
+          "log_line": 230
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 1,
+      "modules": {
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Exception during message handling: TypeError: update_from_volume_capability() takes at least 2 arguments (2 given)",
+          "timestamp": "2018-09-29T05:49:50.596000",
+          "log_line": 264
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:34.256359"
+}

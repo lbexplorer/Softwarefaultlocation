@@ -1,0 +1,31 @@
+{
+  "_id": "fault_Nova_Test_47",
+  "case_id": "Nova_Test_47",
+  "subsystem": "Nova",
+  "test_case": "Test_47",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 2,
+  "fault_types_count": 1,
+  "fault_details": {
+    "code_exception": {
+      "count": 2,
+      "modules": {
+        "nova.api.openstack.extensions": 2
+      },
+      "sample_messages": [
+        {
+          "message": "Unexpected exception in API method: AttributeError: 'NoneType' object has no attribute 'path'",
+          "timestamp": "2018-06-28T15:29:06.647000",
+          "log_line": 2681
+        },
+        {
+          "message": "Unexpected exception in API method: AttributeError: 'NoneType' object has no attribute 'path'",
+          "timestamp": "2018-06-28T15:29:06.762000",
+          "log_line": 2707
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:59.593773"
+}

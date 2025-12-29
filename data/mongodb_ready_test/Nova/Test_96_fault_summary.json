@@ -1,0 +1,98 @@
+{
+  "_id": "fault_Nova_Test_96",
+  "case_id": "Nova_Test_96",
+  "subsystem": "Nova",
+  "test_case": "Test_96",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 26,
+  "fault_types_count": 4,
+  "fault_details": {
+    "code_exception": {
+      "count": 9,
+      "modules": {
+        "nova.compute.manager": 9
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: 904659ca-99a0-4c37-89aa-2062262f47b0] Failure prepping block device: Exception",
+          "timestamp": "2018-06-30T05:51:43.376000",
+          "log_line": 5266
+        },
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-06-30T05:51:43.376000",
+          "log_line": 5267
+        },
+        {
+          "message": "raise Exception",
+          "timestamp": "2018-06-30T05:51:43.376000",
+          "log_line": 5273
+        }
+      ],
+      "time_distribution": []
+    },
+    "resource_error": {
+      "count": 2,
+      "modules": {
+        "nova.compute.manager": 2
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 1264, in _build_resources",
+          "timestamp": "2018-06-30T05:51:43.376000",
+          "log_line": 5268
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 1284, in _build_resources",
+          "timestamp": "2018-06-30T05:51:49.975000",
+          "log_line": 5326
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 13,
+      "modules": {
+        "nova.compute.manager": 13
+      },
+      "sample_messages": [
+        {
+          "message": "self._default_block_device_names(instance, image_meta, block_device_mapping)",
+          "timestamp": "2018-06-30T05:51:43.376000",
+          "log_line": 5269
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 940, in _default_block_device_names",
+          "timestamp": "2018-06-30T05:51:43.376000",
+          "log_line": 5270
+        },
+        {
+          "message": "self._default_device_names_for_instance(instance, root_device_name, ephemerals, swap, block_device_mapping)",
+          "timestamp": "2018-06-30T05:51:43.376000",
+          "log_line": 5271
+        }
+      ],
+      "time_distribution": []
+    },
+    "connection_error": {
+      "count": 2,
+      "modules": {
+        "nova.compute.manager": 2
+      },
+      "sample_messages": [
+        {
+          "message": "self._build_and_run_instance(context, instance, image, decoded_files, admin_password, requested_networks, security_groups, block_device_mapping, node, limits, filter_properties)",
+          "timestamp": "2018-06-30T05:51:49.975000",
+          "log_line": 5315
+        },
+        {
+          "message": "with self._build_resources(context, instance, requested_networks, security_groups, image_meta, block_device_mapping) as resources:",
+          "timestamp": "2018-06-30T05:51:49.975000",
+          "log_line": 5323
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:47:09.257903"
+}

@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Nova_Test_123",
+  "case_id": "Nova_Test_123",
+  "subsystem": "Nova",
+  "test_case": "Test_123",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "code_exception": {
+      "count": 1,
+      "modules": {
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Exception during message handling: TypeError: 'NoneType' object has no attribute '__getitem__'",
+          "timestamp": "2018-06-30T06:25:09.818000",
+          "log_line": 5158
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:33.871813"
+}

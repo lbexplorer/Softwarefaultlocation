@@ -1,0 +1,51 @@
+{
+  "_id": "fault_Neutron_Test_75",
+  "case_id": "Neutron_Test_75",
+  "subsystem": "Neutron",
+  "test_case": "Test_75",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 7,
+  "fault_types_count": 2,
+  "fault_details": {
+    "code_exception": {
+      "count": 6,
+      "modules": {
+        "neutron.agent.dhcp.agent": 3,
+        "oslo_messaging.rpc.server": 3
+      },
+      "sample_messages": [
+        {
+          "message": "Unable to enable dhcp for ae0bb534-9410-4149-95d9-1fe2bd38faf6.: Exception:",
+          "timestamp": "2018-09-13T22:11:10.434000",
+          "log_line": 802
+        },
+        {
+          "message": "Unable to enable dhcp for ae0bb534-9410-4149-95d9-1fe2bd38faf6.: Exception:",
+          "timestamp": "2018-09-13T22:11:11.737000",
+          "log_line": 1071
+        },
+        {
+          "message": "Unable to enable dhcp for ae0bb534-9410-4149-95d9-1fe2bd38faf6.: Exception:",
+          "timestamp": "2018-09-13T22:11:25.506000",
+          "log_line": 1345
+        }
+      ],
+      "time_distribution": []
+    },
+    "resource_error": {
+      "count": 1,
+      "modules": {
+        "neutron.api.v2.resource": 1
+      },
+      "sample_messages": [
+        {
+          "message": "add_router_interface failed: No details.: Exception",
+          "timestamp": "2018-09-13T22:11:43.584000",
+          "log_line": 2480
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:08:25.379376"
+}

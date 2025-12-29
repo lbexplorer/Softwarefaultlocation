@@ -1,0 +1,86 @@
+{
+  "_id": "fault_Neutron_Test_54",
+  "case_id": "Neutron_Test_54",
+  "subsystem": "Neutron",
+  "test_case": "Test_54",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 84,
+  "fault_types_count": 3,
+  "fault_details": {
+    "unknown_error": {
+      "count": 46,
+      "modules": {
+        "neutron.agent.linux.utils": 28,
+        "neutron.agent.l3.router_info": 18
+      },
+      "sample_messages": [
+        {
+          "message": "Exit code: 2; Stdin: ; Stdout: ; Stderr: RTNETLINK answers: Invalid argument",
+          "timestamp": "2018-09-12T10:19:17.681000",
+          "log_line": 2639
+        },
+        {
+          "message": "Exit code: 2; Stdin: ; Stdout: ; Stderr: RTNETLINK answers: Invalid argument",
+          "timestamp": "2018-09-12T10:19:24.100000",
+          "log_line": 2724
+        },
+        {
+          "message": "Exit code: 2; Stdin: ; Stdout: ; Stderr: RTNETLINK answers: Invalid argument",
+          "timestamp": "2018-09-12T10:19:30.319000",
+          "log_line": 2824
+        }
+      ],
+      "time_distribution": []
+    },
+    "connection_error": {
+      "count": 10,
+      "modules": {
+        "neutron.agent.linux.dhcp": 10
+      },
+      "sample_messages": [
+        {
+          "message": "Unable to plug DHCP port for network 60401d8b-012f-4e33-9a51-65ebcd6307f8. Releasing port.: ProcessExecutionError: Exit code: 2; Stdin: ; Stdout: ; Stderr: RTNETLINK answers: Invalid argument",
+          "timestamp": "2018-09-12T10:19:17.682000",
+          "log_line": 2641
+        },
+        {
+          "message": "Unable to plug DHCP port for network 60401d8b-012f-4e33-9a51-65ebcd6307f8. Releasing port.: ProcessExecutionError: Exit code: 2; Stdin: ; Stdout: ; Stderr: RTNETLINK answers: Invalid argument",
+          "timestamp": "2018-09-12T10:19:24.102000",
+          "log_line": 2726
+        },
+        {
+          "message": "Unable to plug DHCP port for network 60401d8b-012f-4e33-9a51-65ebcd6307f8. Releasing port.: ProcessExecutionError: Exit code: 2; Stdin: ; Stdout: ; Stderr: RTNETLINK answers: Invalid argument",
+          "timestamp": "2018-09-12T10:19:30.321000",
+          "log_line": 2826
+        }
+      ],
+      "time_distribution": []
+    },
+    "other_error": {
+      "count": 28,
+      "modules": {
+        "neutron.agent.dhcp.agent": 10,
+        "neutron.agent.l3.agent": 18
+      },
+      "sample_messages": [
+        {
+          "message": "Unable to enable dhcp for 60401d8b-012f-4e33-9a51-65ebcd6307f8.: ProcessExecutionError: Exit code: 2; Stdin: ; Stdout: ; Stderr: RTNETLINK answers: Invalid argument",
+          "timestamp": "2018-09-12T10:19:19.878000",
+          "log_line": 2668
+        },
+        {
+          "message": "Unable to enable dhcp for 60401d8b-012f-4e33-9a51-65ebcd6307f8.: ProcessExecutionError: Exit code: 2; Stdin: ; Stdout: ; Stderr: RTNETLINK answers: Invalid argument",
+          "timestamp": "2018-09-12T10:19:25.837000",
+          "log_line": 2753
+        },
+        {
+          "message": "Unable to enable dhcp for 60401d8b-012f-4e33-9a51-65ebcd6307f8.: ProcessExecutionError: Exit code: 2; Stdin: ; Stdout: ; Stderr: RTNETLINK answers: Invalid argument",
+          "timestamp": "2018-09-12T10:19:32.103000",
+          "log_line": 2853
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:08:21.991344"
+}

@@ -1,0 +1,36 @@
+{
+  "_id": "fault_Cinder_Test_61",
+  "case_id": "Cinder_Test_61",
+  "subsystem": "Cinder",
+  "test_case": "Test_61",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 6,
+  "fault_types_count": 1,
+  "fault_details": {
+    "code_exception": {
+      "count": 6,
+      "modules": {
+        "cinder.api.middleware.fault": 6
+      },
+      "sample_messages": [
+        {
+          "message": "Caught error: <type 'exceptions.AttributeError'> 'NoneType' object has no attribute 'get': AttributeError: 'NoneType' object has no attribute 'get'",
+          "timestamp": "2018-09-28T22:31:20.682000",
+          "log_line": 136
+        },
+        {
+          "message": "Caught error: <type 'exceptions.AttributeError'> 'NoneType' object has no attribute 'get': AttributeError: 'NoneType' object has no attribute 'get'",
+          "timestamp": "2018-09-28T22:31:29.342000",
+          "log_line": 201
+        },
+        {
+          "message": "Caught error: <type 'exceptions.AttributeError'> 'NoneType' object has no attribute 'get': AttributeError: 'NoneType' object has no attribute 'get'",
+          "timestamp": "2018-09-28T22:31:42.234000",
+          "log_line": 270
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:40.970116"
+}

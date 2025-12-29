@@ -1,0 +1,79 @@
+{
+  "_id": "fault_Nova_Test_192",
+  "case_id": "Nova_Test_192",
+  "subsystem": "Nova",
+  "test_case": "Test_192",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 16,
+  "fault_types_count": 3,
+  "fault_details": {
+    "code_exception": {
+      "count": 10,
+      "modules": {
+        "nova.api.openstack.extensions": 10
+      },
+      "sample_messages": [
+        {
+          "message": "Unexpected exception in API method: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-06-27T02:22:58.756000",
+          "log_line": 4144
+        },
+        {
+          "message": "Unexpected exception in API method: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-06-27T02:23:26.193000",
+          "log_line": 4201
+        },
+        {
+          "message": "Unexpected exception in API method: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-06-27T02:25:58.606000",
+          "log_line": 4291
+        }
+      ],
+      "time_distribution": []
+    },
+    "resource_error": {
+      "count": 4,
+      "modules": {
+        "nova.compute.manager": 4
+      },
+      "sample_messages": [
+        {
+          "message": "Error updating resources for node localhost.localdomain.: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-06-27T02:22:04.002000",
+          "log_line": 4782
+        },
+        {
+          "message": "Error updating resources for node localhost.localdomain.: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-06-27T02:23:18.507000",
+          "log_line": 4874
+        },
+        {
+          "message": "Error updating resources for node localhost.localdomain.: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-06-27T02:24:06.942000",
+          "log_line": 4964
+        }
+      ],
+      "time_distribution": []
+    },
+    "other_error": {
+      "count": 2,
+      "modules": {
+        "oslo_service.periodic_task": 2
+      },
+      "sample_messages": [
+        {
+          "message": "Error during ComputeManager._poll_bandwidth_usage: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-06-27T02:24:56.203000",
+          "log_line": 5040
+        },
+        {
+          "message": "Error during ComputeManager._run_pending_deletes: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-06-27T02:25:00.161000",
+          "log_line": 5123
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:45.893317"
+}

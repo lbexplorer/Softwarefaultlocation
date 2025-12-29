@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Nova_Test_160",
+  "case_id": "Nova_Test_160",
+  "subsystem": "Nova",
+  "test_case": "Test_160",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "code_exception": {
+      "count": 1,
+      "modules": {
+        "nova.conductor.manager": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Failed to schedule instances: Exception",
+          "timestamp": "2018-06-26T03:59:21.486000",
+          "log_line": 4884
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:40.740067"
+}

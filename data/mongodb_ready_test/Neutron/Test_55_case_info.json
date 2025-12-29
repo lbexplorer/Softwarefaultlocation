@@ -1,0 +1,35 @@
+{
+  "_id": "Neutron_Test_55",
+  "subsystem": "Neutron",
+  "test_case": "Test_55",
+  "log_file": "round_1.combined.formatted.log",
+  "log_file_path": "d:\\Python\\Softwarefaultlocation\\dataProcess\\data\\formatted_test\\fault\\Neutron\\Test_55\\round_1.combined.formatted.log",
+  "total_logs": 1022,
+  "error_logs": 1,
+  "primary_fault_type": "connection_error",
+  "fault_type_distribution": {
+    "connection_error": 1
+  },
+  "log_level_distribution": {
+    "DEBUG": 868,
+    "WARNING": 15,
+    "INFO": 138,
+    "ERROR": 1
+  },
+  "top_error_modules": [
+    {
+      "module": "oslo_middleware.catch_errors",
+      "error_count": 1
+    }
+  ],
+  "time_range": {
+    "start_time": "2018-09-12T10:53:53.887000",
+    "end_time": "2018-09-12T10:56:11.020000"
+  },
+  "processed_time": "2025-12-26T17:08:22.009726",
+  "metadata": {
+    "source": "OpenStack Log",
+    "format_version": "1.0",
+    "processing_script": "process_logs_for_mongodb.py"
+  }
+}

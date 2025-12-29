@@ -1,0 +1,63 @@
+{
+  "_id": "fault_Neutron_Test_69",
+  "case_id": "Neutron_Test_69",
+  "subsystem": "Neutron",
+  "test_case": "Test_69",
+  "primary_fault_type": "other_error",
+  "total_fault_entries": 27,
+  "fault_types_count": 2,
+  "fault_details": {
+    "other_error": {
+      "count": 14,
+      "modules": {
+        "neutron.agent.l3.agent": 6,
+        "neutron.agent.rpc": 6,
+        "neutron.pecan_wsgi.hooks.translation": 2
+      },
+      "sample_messages": [
+        {
+          "message": "Failed to fetch router information for 'fd7e9be7-ec95-4b6c-a7d0-61503f5ade17': TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-09-13T01:10:12.492000",
+          "log_line": 1244
+        },
+        {
+          "message": "Failed to fetch router information for 'fd7e9be7-ec95-4b6c-a7d0-61503f5ade17': TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-09-13T01:10:12.892000",
+          "log_line": 1510
+        },
+        {
+          "message": "Failed to fetch router information for 'fd7e9be7-ec95-4b6c-a7d0-61503f5ade17': TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-09-13T01:10:13.290000",
+          "log_line": 1776
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 13,
+      "modules": {
+        "oslo_messaging.rpc.server": 12,
+        "nova.api.openstack.extensions": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Exception during message handling: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-09-13T01:09:26.203000",
+          "log_line": 4392
+        },
+        {
+          "message": "Exception during message handling: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-09-13T01:09:28.194000",
+          "log_line": 4412
+        },
+        {
+          "message": "Exception during message handling: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-09-13T01:09:30.200000",
+          "log_line": 4439
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:08:24.341625"
+}

@@ -1,0 +1,52 @@
+{
+  "_id": "fault_Cinder_Test_63",
+  "case_id": "Cinder_Test_63",
+  "subsystem": "Cinder",
+  "test_case": "Test_63",
+  "primary_fault_type": "other_error",
+  "total_fault_entries": 4,
+  "fault_types_count": 2,
+  "fault_details": {
+    "other_error": {
+      "count": 2,
+      "modules": {
+        "cinder.volume.api": 1,
+        "cinder.volume.flows.manager.create_volume": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Volume status must be available to reserve, but the status is error.",
+          "timestamp": "2018-09-29T05:56:17.138000",
+          "log_line": 199
+        },
+        {
+          "message": "Volume 0b20b839-d5b1-4994-a93d-17d19350ec8d: create failed",
+          "timestamp": "2018-09-29T05:54:49.595000",
+          "log_line": 436
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 2,
+      "modules": {
+        "cinder.volume.flows.manager.create_volume": 1,
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Failed to copy image f6e26b72-599e-4d0c-8bab-185e7b1aa115 to volume: 0b20b839-d5b1-4994-a93d-17d19350ec8d: Exception",
+          "timestamp": "2018-09-29T05:54:49.535000",
+          "log_line": 400
+        },
+        {
+          "message": "Exception during message handling: ImageCopyFailure: Failed to copy image to volume:",
+          "timestamp": "2018-09-29T05:54:49.627000",
+          "log_line": 441
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:41.346411"
+}

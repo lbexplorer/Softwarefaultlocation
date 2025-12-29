@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Nova_Test_9",
+  "case_id": "Nova_Test_9",
+  "subsystem": "Nova",
+  "test_case": "Test_9",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "code_exception": {
+      "count": 1,
+      "modules": {
+        "nova.api.openstack.extensions": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Unexpected exception in API method: ValueError: Field `block_device_mappings' cannot be None",
+          "timestamp": "2018-06-27T02:55:13.113000",
+          "log_line": 2787
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:47:08.262219"
+}

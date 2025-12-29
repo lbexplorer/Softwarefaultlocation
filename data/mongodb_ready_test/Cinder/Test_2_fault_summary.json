@@ -1,0 +1,52 @@
+{
+  "_id": "fault_Cinder_Test_2",
+  "case_id": "Cinder_Test_2",
+  "subsystem": "Cinder",
+  "test_case": "Test_2",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 4,
+  "fault_types_count": 2,
+  "fault_details": {
+    "code_exception": {
+      "count": 3,
+      "modules": {
+        "cinder.api.middleware.fault": 1,
+        "oslo_messaging.rpc.server": 1,
+        "nova.api.openstack.extensions": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Caught error: <type 'exceptions.AttributeError'> 'NoneType' object has no attribute 'get': AttributeError: 'NoneType' object has no attribute 'get'",
+          "timestamp": "2018-09-29T16:11:35.821000",
+          "log_line": 204
+        },
+        {
+          "message": "Exception during message handling: AttributeError: 'NoneType' object has no attribute 'get'",
+          "timestamp": "2018-09-29T16:09:35.845000",
+          "log_line": 327
+        },
+        {
+          "message": "Unexpected exception in API method: ClientException: The server has either erred or is incapable of performing the requested operation. (HTTP 500) (Request-ID: req-e4740daf-c056-49f5-ba3c-c2171cc8e7e0)",
+          "timestamp": "2018-09-29T16:11:35.862000",
+          "log_line": 5970
+        }
+      ],
+      "time_distribution": []
+    },
+    "other_error": {
+      "count": 1,
+      "modules": {
+        "cinder.scheduler.flows.create_volume": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Failed to run task cinder.scheduler.flows.create_volume.ScheduleCreateVolumeTask;volume:create: 'NoneType' object has no attribute 'get'",
+          "timestamp": "2018-09-29T16:09:35.758000",
+          "log_line": 295
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:31.686799"
+}

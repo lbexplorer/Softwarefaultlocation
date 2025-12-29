@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Neutron_Test_83",
+  "case_id": "Neutron_Test_83",
+  "subsystem": "Neutron",
+  "test_case": "Test_83",
+  "primary_fault_type": "resource_error",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "resource_error": {
+      "count": 1,
+      "modules": {
+        "neutron.api.v2.resource": 1
+      },
+      "sample_messages": [
+        {
+          "message": "create failed: No details.: Exception",
+          "timestamp": "2018-09-14T01:05:16.833000",
+          "log_line": 593
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:08:26.738245"
+}

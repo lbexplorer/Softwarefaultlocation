@@ -1,0 +1,57 @@
+{
+  "_id": "fault_Cinder_Test_94",
+  "case_id": "Cinder_Test_94",
+  "subsystem": "Cinder",
+  "test_case": "Test_94",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 8,
+  "fault_types_count": 2,
+  "fault_details": {
+    "other_error": {
+      "count": 2,
+      "modules": {
+        "cinder.volume.api": 1,
+        "cinder.scheduler.flows.create_volume": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Volume status must be available to reserve, but the status is error.",
+          "timestamp": "2018-09-28T13:44:06.924000",
+          "log_line": 207
+        },
+        {
+          "message": "Failed to run task cinder.scheduler.flows.create_volume.ScheduleCreateVolumeTask;volume:create: No valid backend was found. Exceeded max scheduling attempts 3 for volume None: NoValidBackend: No valid backend was found. Exceeded max scheduling attempts 3 for volume None",
+          "timestamp": "2018-09-28T13:42:31.388000",
+          "log_line": 284
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 6,
+      "modules": {
+        "cinder.scheduler.filter_scheduler": 3,
+        "oslo_messaging.rpc.server": 3
+      },
+      "sample_messages": [
+        {
+          "message": "Error scheduling None from last vol-service: localhost.localdomain@lvm#lvm : [u'Traceback (most recent call last):\\n', u'  File \"/usr/lib/python2.7/site-packages/taskflow/engines/action_engine/executor.py\", line 53, in _execute_task\\n    result = task.execute(**arguments)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 200, in execute\\n    volume_utils.notify_about_volume_usage(volume, self.event_suffix, host=volume.host)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/utils.py\", line 1105, in wrapped\\n    return f(*args, **kwargs)\\n', u'TypeError: notify_about_volume_usage() takes at least 3 arguments (3 given)\\n']",
+          "timestamp": "2018-09-28T13:42:29.491000",
+          "log_line": 243
+        },
+        {
+          "message": "Error scheduling None from last vol-service: localhost.localdomain@lvm#lvm : [u'Traceback (most recent call last):\\n', u'  File \"/usr/lib/python2.7/site-packages/taskflow/engines/action_engine/executor.py\", line 53, in _execute_task\\n    result = task.execute(**arguments)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 200, in execute\\n    volume_utils.notify_about_volume_usage(volume, self.event_suffix, host=volume.host)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/utils.py\", line 1105, in wrapped\\n    return f(*args, **kwargs)\\n', u'TypeError: notify_about_volume_usage() takes at least 3 arguments (3 given)\\n']",
+          "timestamp": "2018-09-28T13:42:30.670000",
+          "log_line": 262
+        },
+        {
+          "message": "Error scheduling None from last vol-service: localhost.localdomain@lvm#lvm : [u'Traceback (most recent call last):\\n', u'  File \"/usr/lib/python2.7/site-packages/taskflow/engines/action_engine/executor.py\", line 53, in _execute_task\\n    result = task.execute(**arguments)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 200, in execute\\n    volume_utils.notify_about_volume_usage(volume, self.event_suffix, host=volume.host)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/utils.py\", line 1105, in wrapped\\n    return f(*args, **kwargs)\\n', u'TypeError: notify_about_volume_usage() takes at least 3 arguments (3 given)\\n']",
+          "timestamp": "2018-09-28T13:42:31.350000",
+          "log_line": 281
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:48.148659"
+}

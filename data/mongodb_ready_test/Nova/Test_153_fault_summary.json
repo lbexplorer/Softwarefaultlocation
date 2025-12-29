@@ -1,0 +1,40 @@
+{
+  "_id": "fault_Nova_Test_153",
+  "case_id": "Nova_Test_153",
+  "subsystem": "Nova",
+  "test_case": "Test_153",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 2,
+  "fault_types_count": 2,
+  "fault_details": {
+    "unknown_error": {
+      "count": 1,
+      "modules": {
+        "nova.compute.manager": 1
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: a998d73f-744a-4491-8717-cc3f07d72f5f] Cannot reboot instance: 'data'",
+          "timestamp": "2018-06-30T01:47:27.403000",
+          "log_line": 9985
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 1,
+      "modules": {
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Exception during message handling: KeyError: 'data'",
+          "timestamp": "2018-06-30T01:47:28.265000",
+          "log_line": 9990
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:39.392144"
+}

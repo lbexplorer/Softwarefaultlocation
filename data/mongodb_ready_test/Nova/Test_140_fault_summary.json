@@ -1,0 +1,128 @@
+{
+  "_id": "fault_Nova_Test_140",
+  "case_id": "Nova_Test_140",
+  "subsystem": "Nova",
+  "test_case": "Test_140",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 33,
+  "fault_types_count": 5,
+  "fault_details": {
+    "other_error": {
+      "count": 2,
+      "modules": {
+        "nova.virt.block_device": 1,
+        "nova.compute.manager": 1
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: 7b64e464-0192-4808-b44d-142ec345e50d] Driver failed to attach volume 1107e6a3-d8ab-4c5e-86e3-a55d328041b4 at /dev/vdb: VolumeDriverNotFound: Impossibile trovare un gestore per il volume None.",
+          "timestamp": "2018-06-30T12:53:50.367000",
+          "log_line": 10221
+        },
+        {
+          "message": "[instance: 7b64e464-0192-4808-b44d-142ec345e50d] Failed to attach 1107e6a3-d8ab-4c5e-86e3-a55d328041b4 at /dev/vdb: VolumeDriverNotFound: Impossibile trovare un gestore per il volume None.",
+          "timestamp": "2018-06-30T12:53:56.381000",
+          "log_line": 10239
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 5,
+      "modules": {
+        "nova.virt.block_device": 2,
+        "nova.compute.manager": 2,
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-06-30T12:53:50.367000",
+          "log_line": 10222
+        },
+        {
+          "message": "raise exception.VolumeDriverNotFound(driver_type=driver_type)",
+          "timestamp": "2018-06-30T12:53:50.367000",
+          "log_line": 10230
+        },
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-06-30T12:53:56.381000",
+          "log_line": 10240
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 20,
+      "modules": {
+        "nova.virt.block_device": 5,
+        "nova.compute.manager": 15
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/block_device.py\", line 393, in attach",
+          "timestamp": "2018-06-30T12:53:50.367000",
+          "log_line": 10223
+        },
+        {
+          "message": "device_type=self['device_type'], encryption=encryption)",
+          "timestamp": "2018-06-30T12:53:50.367000",
+          "log_line": 10224
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/libvirt/driver.py\", line 811, in attach_volume",
+          "timestamp": "2018-06-30T12:53:50.367000",
+          "log_line": 10225
+        }
+      ],
+      "time_distribution": []
+    },
+    "connection_error": {
+      "count": 4,
+      "modules": {
+        "nova.virt.block_device": 2,
+        "nova.compute.manager": 2
+      },
+      "sample_messages": [
+        {
+          "message": "conf = self._get_volume_config(connection_info, disk_info)",
+          "timestamp": "2018-06-30T12:53:50.367000",
+          "log_line": 10226
+        },
+        {
+          "message": "vol_driver = self._get_volume_driver(connection_info)",
+          "timestamp": "2018-06-30T12:53:50.367000",
+          "log_line": 10228
+        },
+        {
+          "message": "conf = self._get_volume_config(connection_info, disk_info)",
+          "timestamp": "2018-06-30T12:53:56.381000",
+          "log_line": 10254
+        }
+      ],
+      "time_distribution": []
+    },
+    "configuration_error": {
+      "count": 2,
+      "modules": {
+        "nova.virt.block_device": 1,
+        "nova.compute.manager": 1
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/libvirt/driver.py\", line 773, in _get_volume_config",
+          "timestamp": "2018-06-30T12:53:50.367000",
+          "log_line": 10227
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/libvirt/driver.py\", line 773, in _get_volume_config",
+          "timestamp": "2018-06-30T12:53:56.381000",
+          "log_line": 10255
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:37.047605"
+}

@@ -1,0 +1,113 @@
+{
+  "_id": "fault_Nova_Test_4",
+  "case_id": "Nova_Test_4",
+  "subsystem": "Nova",
+  "test_case": "Test_4",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 29,
+  "fault_types_count": 4,
+  "fault_details": {
+    "other_error": {
+      "count": 4,
+      "modules": {
+        "nova.virt.block_device": 2,
+        "nova.compute.manager": 2
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: 21650a9c-df8f-4ecf-bbb8-726f08f41670] Driver failed to attach volume 7a93642b-d282-4fbe-a8a3-4f5e2083fb7a at /dev/vdb: AttributeError: 'NoneType' object has no attribute 'connect_volume'",
+          "timestamp": "2018-06-27T21:26:09.152000",
+          "log_line": 10210
+        },
+        {
+          "message": "AttributeError: 'NoneType' object has no attribute 'connect_volume'",
+          "timestamp": "2018-06-27T21:26:09.152000",
+          "log_line": 10218
+        },
+        {
+          "message": "[instance: 21650a9c-df8f-4ecf-bbb8-726f08f41670] Failed to attach 7a93642b-d282-4fbe-a8a3-4f5e2083fb7a at /dev/vdb: AttributeError: 'NoneType' object has no attribute 'connect_volume'",
+          "timestamp": "2018-06-27T21:26:15.191000",
+          "log_line": 10236
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 3,
+      "modules": {
+        "nova.virt.block_device": 1,
+        "nova.compute.manager": 1,
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-06-27T21:26:09.152000",
+          "log_line": 10211
+        },
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-06-27T21:26:15.191000",
+          "log_line": 10237
+        },
+        {
+          "message": "Exception during message handling: AttributeError: 'NoneType' object has no attribute 'connect_volume'",
+          "timestamp": "2018-06-27T21:26:15.548000",
+          "log_line": 10264
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 18,
+      "modules": {
+        "nova.virt.block_device": 4,
+        "nova.compute.manager": 14
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/block_device.py\", line 393, in attach",
+          "timestamp": "2018-06-27T21:26:09.152000",
+          "log_line": 10212
+        },
+        {
+          "message": "device_type=self['device_type'], encryption=encryption)",
+          "timestamp": "2018-06-27T21:26:09.152000",
+          "log_line": 10213
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/libvirt/driver.py\", line 808, in attach_volume",
+          "timestamp": "2018-06-27T21:26:09.152000",
+          "log_line": 10214
+        }
+      ],
+      "time_distribution": []
+    },
+    "connection_error": {
+      "count": 4,
+      "modules": {
+        "nova.virt.block_device": 2,
+        "nova.compute.manager": 2
+      },
+      "sample_messages": [
+        {
+          "message": "self._connect_volume(connection_info, disk_info, instance)",
+          "timestamp": "2018-06-27T21:26:09.152000",
+          "log_line": 10215
+        },
+        {
+          "message": "vol_driver.connect_volume(connection_info, disk_info, instance)",
+          "timestamp": "2018-06-27T21:26:09.152000",
+          "log_line": 10217
+        },
+        {
+          "message": "self._connect_volume(connection_info, disk_info, instance)",
+          "timestamp": "2018-06-27T21:26:15.191000",
+          "log_line": 10251
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:58.260165"
+}

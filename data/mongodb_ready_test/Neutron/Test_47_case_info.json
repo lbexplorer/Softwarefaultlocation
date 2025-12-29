@@ -1,0 +1,35 @@
+{
+  "_id": "Neutron_Test_47",
+  "subsystem": "Neutron",
+  "test_case": "Test_47",
+  "log_file": "round_1.combined.formatted.log",
+  "log_file_path": "d:\\Python\\Softwarefaultlocation\\dataProcess\\data\\formatted_test\\fault\\Neutron\\Test_47\\round_1.combined.formatted.log",
+  "total_logs": 10343,
+  "error_logs": 32,
+  "primary_fault_type": "other_error",
+  "fault_type_distribution": {
+    "other_error": 32
+  },
+  "log_level_distribution": {
+    "DEBUG": 8999,
+    "WARNING": 168,
+    "INFO": 1144,
+    "ERROR": 32
+  },
+  "top_error_modules": [
+    {
+      "module": "neutron.agent.dhcp.agent",
+      "error_count": 32
+    }
+  ],
+  "time_range": {
+    "start_time": "2018-09-13T17:32:58.883000",
+    "end_time": "2018-09-13T17:48:56.651000"
+  },
+  "processed_time": "2025-12-26T17:08:20.543388",
+  "metadata": {
+    "source": "OpenStack Log",
+    "format_version": "1.0",
+    "processing_script": "process_logs_for_mongodb.py"
+  }
+}

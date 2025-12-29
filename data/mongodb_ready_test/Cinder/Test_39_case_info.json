@@ -1,0 +1,35 @@
+{
+  "_id": "Cinder_Test_39",
+  "subsystem": "Cinder",
+  "test_case": "Test_39",
+  "log_file": "round_1.combined.formatted.log",
+  "log_file_path": "d:\\Python\\Softwarefaultlocation\\dataProcess\\data\\formatted_test\\fault\\Cinder\\Test_39\\round_1.combined.formatted.log",
+  "total_logs": 4425,
+  "error_logs": 1,
+  "primary_fault_type": "code_exception",
+  "fault_type_distribution": {
+    "code_exception": 1
+  },
+  "log_level_distribution": {
+    "DEBUG": 3842,
+    "WARNING": 50,
+    "INFO": 532,
+    "ERROR": 1
+  },
+  "top_error_modules": [
+    {
+      "module": "cinder.api.middleware.fault",
+      "error_count": 1
+    }
+  ],
+  "time_range": {
+    "start_time": "2018-09-28T17:22:01.845000",
+    "end_time": "2018-09-28T17:27:24.083000"
+  },
+  "processed_time": "2025-12-26T17:07:36.140781",
+  "metadata": {
+    "source": "OpenStack Log",
+    "format_version": "1.0",
+    "processing_script": "process_logs_for_mongodb.py"
+  }
+}

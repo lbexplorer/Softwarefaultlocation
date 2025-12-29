@@ -1,0 +1,83 @@
+{
+  "_id": "fault_Nova_Test_37",
+  "case_id": "Nova_Test_37",
+  "subsystem": "Nova",
+  "test_case": "Test_37",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 7,
+  "fault_types_count": 4,
+  "fault_details": {
+    "code_exception": {
+      "count": 2,
+      "modules": {
+        "nova.compute.manager": 2
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: 8f6dbfa5-ad66-440e-bccc-5cb080b4a6bd] Unexpected build failure, not rescheduling build.: TypeError: _update_instance_after_spawn() takes exactly 3 arguments (2 given)",
+          "timestamp": "2018-06-28T16:10:49.846000",
+          "log_line": 5741
+        },
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-06-28T16:10:49.846000",
+          "log_line": 5742
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 3,
+      "modules": {
+        "nova.compute.manager": 3
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 1107, in _do_build_and_run_instance",
+          "timestamp": "2018-06-28T16:10:49.846000",
+          "log_line": 5743
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 1234, in _build_and_run_instance",
+          "timestamp": "2018-06-28T16:10:49.846000",
+          "log_line": 5745
+        },
+        {
+          "message": "self._update_instance_after_spawn(instance)",
+          "timestamp": "2018-06-28T16:10:49.846000",
+          "log_line": 5746
+        }
+      ],
+      "time_distribution": []
+    },
+    "connection_error": {
+      "count": 1,
+      "modules": {
+        "nova.compute.manager": 1
+      },
+      "sample_messages": [
+        {
+          "message": "self._build_and_run_instance(context, instance, image, decoded_files, admin_password, requested_networks, security_groups, block_device_mapping, node, limits, filter_properties)",
+          "timestamp": "2018-06-28T16:10:49.846000",
+          "log_line": 5744
+        }
+      ],
+      "time_distribution": []
+    },
+    "other_error": {
+      "count": 1,
+      "modules": {
+        "nova.compute.manager": 1
+      },
+      "sample_messages": [
+        {
+          "message": "TypeError: _update_instance_after_spawn() takes exactly 3 arguments (2 given)",
+          "timestamp": "2018-06-28T16:10:49.846000",
+          "log_line": 5747
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:57.625466"
+}

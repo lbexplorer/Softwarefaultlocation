@@ -1,0 +1,35 @@
+{
+  "_id": "Nova_Test_28",
+  "subsystem": "Nova",
+  "test_case": "Test_28",
+  "log_file": "round_1.combined.formatted.log",
+  "log_file_path": "d:\\Python\\Softwarefaultlocation\\dataProcess\\data\\formatted_test\\fault\\Nova\\Test_28\\round_1.combined.formatted.log",
+  "total_logs": 5325,
+  "error_logs": 1,
+  "primary_fault_type": "code_exception",
+  "fault_type_distribution": {
+    "code_exception": 1
+  },
+  "log_level_distribution": {
+    "DEBUG": 4717,
+    "WARNING": 50,
+    "INFO": 557,
+    "ERROR": 1
+  },
+  "top_error_modules": [
+    {
+      "module": "oslo_messaging.rpc.server",
+      "error_count": 1
+    }
+  ],
+  "time_range": {
+    "start_time": "2018-06-28T02:05:14.335000",
+    "end_time": "2018-06-28T02:12:18.400000"
+  },
+  "processed_time": "2025-12-26T16:46:55.328429",
+  "metadata": {
+    "source": "OpenStack Log",
+    "format_version": "1.0",
+    "processing_script": "process_logs_for_mongodb.py"
+  }
+}

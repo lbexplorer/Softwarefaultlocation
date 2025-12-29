@@ -1,0 +1,40 @@
+{
+  "_id": "fault_Nova_Test_78",
+  "case_id": "Nova_Test_78",
+  "subsystem": "Nova",
+  "test_case": "Test_78",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 2,
+  "fault_types_count": 2,
+  "fault_details": {
+    "unknown_error": {
+      "count": 1,
+      "modules": {
+        "nova.compute.manager": 1
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: 8d314b55-288b-4cb3-82d4-29606c37351d] Cannot reboot instance: disconnect_volume() takes exactly 4 arguments (3 given)",
+          "timestamp": "2018-06-27T00:38:16.927000",
+          "log_line": 10102
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 1,
+      "modules": {
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Exception during message handling: TypeError: disconnect_volume() takes exactly 4 arguments (3 given)",
+          "timestamp": "2018-06-27T00:38:17.941000",
+          "log_line": 10107
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:47:06.300975"
+}

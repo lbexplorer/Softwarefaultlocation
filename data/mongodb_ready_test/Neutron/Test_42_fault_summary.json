@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Neutron_Test_42",
+  "case_id": "Neutron_Test_42",
+  "subsystem": "Neutron",
+  "test_case": "Test_42",
+  "primary_fault_type": "other_error",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "other_error": {
+      "count": 1,
+      "modules": {
+        "neutron.pecan_wsgi.hooks.translation": 1
+      },
+      "sample_messages": [
+        {
+          "message": "POST failed.: AttributeError: 'NoneType' object has no attribute 'id'",
+          "timestamp": "2018-09-13T08:34:10.242000",
+          "log_line": 1173
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:08:19.793430"
+}

@@ -1,0 +1,70 @@
+{
+  "_id": "fault_Neutron_Test_37",
+  "case_id": "Neutron_Test_37",
+  "subsystem": "Neutron",
+  "test_case": "Test_37",
+  "primary_fault_type": "connection_error",
+  "total_fault_entries": 6,
+  "fault_types_count": 3,
+  "fault_details": {
+    "connection_error": {
+      "count": 2,
+      "modules": {
+        "neutron.agent.dhcp.agent": 2
+      },
+      "sample_messages": [
+        {
+          "message": "Unable to sync network state.: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-09-13T04:01:43.260000",
+          "log_line": 10078
+        },
+        {
+          "message": "Unable to sync network state.: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-09-13T04:02:13.768000",
+          "log_line": 10131
+        }
+      ],
+      "time_distribution": []
+    },
+    "service_error": {
+      "count": 2,
+      "modules": {
+        "keystonemiddleware.auth_token": 1,
+        "nova.api.metadata.handler": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Bad response code while validating token: 503: ServiceUnavailable: Service Unavailable (HTTP 503)",
+          "timestamp": "2018-09-13T03:50:13.164000",
+          "log_line": 14855
+        },
+        {
+          "message": "Failed to get metadata for instance id: 2ab6d0d4-6f19-4295-aa3f-e0108a08047e: ServiceUnavailable: The server is currently unavailable. Please try again at a later time.<br /><br />",
+          "timestamp": "2018-09-13T03:50:13.174000",
+          "log_line": 15788
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 2,
+      "modules": {
+        "oslo_messaging.rpc.server": 2
+      },
+      "sample_messages": [
+        {
+          "message": "Exception during message handling: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-09-13T04:01:43.240000",
+          "log_line": 15579
+        },
+        {
+          "message": "Exception during message handling: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-09-13T04:02:13.753000",
+          "log_line": 15599
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:08:19.043110"
+}

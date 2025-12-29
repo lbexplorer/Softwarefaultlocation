@@ -1,0 +1,69 @@
+{
+  "_id": "fault_Nova_Test_214",
+  "case_id": "Nova_Test_214",
+  "subsystem": "Nova",
+  "test_case": "Test_214",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 23,
+  "fault_types_count": 3,
+  "fault_details": {
+    "code_exception": {
+      "count": 2,
+      "modules": {
+        "nova.compute.manager": 2
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: c30fe46f-e3df-4f82-bb1d-b167e441f568] Unexpected build failure, not rescheduling build.: AttributeError: 'NoneType' object has no attribute 'to_dict'",
+          "timestamp": "2018-06-27T21:23:12.922000",
+          "log_line": 5291
+        },
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-06-27T21:23:12.922000",
+          "log_line": 5292
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 20,
+      "modules": {
+        "nova.compute.manager": 20
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 1855, in _do_build_and_run_instance",
+          "timestamp": "2018-06-27T21:23:12.922000",
+          "log_line": 5293
+        },
+        {
+          "message": "filter_properties)",
+          "timestamp": "2018-06-27T21:23:12.922000",
+          "log_line": 5294
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 2128, in _build_and_run_instance",
+          "timestamp": "2018-06-27T21:23:12.922000",
+          "log_line": 5295
+        }
+      ],
+      "time_distribution": []
+    },
+    "other_error": {
+      "count": 1,
+      "modules": {
+        "nova.compute.manager": 1
+      },
+      "sample_messages": [
+        {
+          "message": "AttributeError: 'NoneType' object has no attribute 'to_dict'",
+          "timestamp": "2018-06-27T21:23:12.922000",
+          "log_line": 5313
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:50.740684"
+}

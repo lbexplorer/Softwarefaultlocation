@@ -1,0 +1,50 @@
+{
+  "_id": "fault_Nova_Test_107",
+  "case_id": "Nova_Test_107",
+  "subsystem": "Nova",
+  "test_case": "Test_107",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 11,
+  "fault_types_count": 2,
+  "fault_details": {
+    "code_exception": {
+      "count": 10,
+      "modules": {
+        "nova.api.openstack.extensions": 10
+      },
+      "sample_messages": [
+        {
+          "message": "Unexpected exception in API method: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-06-27T03:40:36.133000",
+          "log_line": 4275
+        },
+        {
+          "message": "Unexpected exception in API method: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-06-27T03:40:46.542000",
+          "log_line": 4325
+        },
+        {
+          "message": "Unexpected exception in API method: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-06-27T03:43:21.805000",
+          "log_line": 4424
+        }
+      ],
+      "time_distribution": []
+    },
+    "other_error": {
+      "count": 1,
+      "modules": {
+        "oslo_service.periodic_task": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Error during ComputeManager._poll_bandwidth_usage: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-06-27T03:41:46.784000",
+          "log_line": 4955
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:31.166837"
+}

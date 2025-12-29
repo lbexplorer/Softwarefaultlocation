@@ -1,0 +1,62 @@
+{
+  "_id": "fault_Cinder_Test_73",
+  "case_id": "Cinder_Test_73",
+  "subsystem": "Cinder",
+  "test_case": "Test_73",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 34,
+  "fault_types_count": 2,
+  "fault_details": {
+    "code_exception": {
+      "count": 7,
+      "modules": {
+        "cinder.api.middleware.fault": 1,
+        "oslo_messaging.rpc.server": 2,
+        "nova.compute.manager": 4
+      },
+      "sample_messages": [
+        {
+          "message": "Caught error: <class 'oslo_messaging.rpc.client.RemoteError'> Remote error: CinderException Use of empty request context is deprecated",
+          "timestamp": "2018-09-29T19:34:38.766000",
+          "log_line": 218
+        },
+        {
+          "message": "Exception during message handling: CinderException: Use of empty request context is deprecated",
+          "timestamp": "2018-09-29T19:34:38.745000",
+          "log_line": 689
+        },
+        {
+          "message": "[instance: c1e72cd5-b1cc-430e-9fee-6f7080d5016e] Failed to attach e1c8dfce-4f07-4ebe-8eae-b79c6e7832cb at /dev/vdb: ClientException: The server has either erred or is incapable of performing the requested operation. (HTTP 500) (Request-ID: req-e00ddd86-1c00-4233-b7dd-8d7765b054dd)",
+          "timestamp": "2018-09-29T19:34:43.781000",
+          "log_line": 10209
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 27,
+      "modules": {
+        "nova.compute.manager": 27
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 4939, in _attach_volume",
+          "timestamp": "2018-09-29T19:34:43.781000",
+          "log_line": 10211
+        },
+        {
+          "message": "do_driver_attach=True)",
+          "timestamp": "2018-09-29T19:34:43.781000",
+          "log_line": 10212
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/block_device.py\", line 45, in wrapped",
+          "timestamp": "2018-09-29T19:34:43.781000",
+          "log_line": 10213
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:43.558386"
+}

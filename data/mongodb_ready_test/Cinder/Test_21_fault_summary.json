@@ -1,0 +1,40 @@
+{
+  "_id": "fault_Cinder_Test_21",
+  "case_id": "Cinder_Test_21",
+  "subsystem": "Cinder",
+  "test_case": "Test_21",
+  "primary_fault_type": "other_error",
+  "total_fault_entries": 2,
+  "fault_types_count": 2,
+  "fault_details": {
+    "other_error": {
+      "count": 1,
+      "modules": {
+        "cinder.volume.api": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Volume status must be available to reserve, but the status is error.",
+          "timestamp": "2018-09-29T05:09:24.499000",
+          "log_line": 206
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 1,
+      "modules": {
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Exception during message handling: TypeError: consume_from_volume() takes exactly 2 arguments (1 given)",
+          "timestamp": "2018-09-29T05:07:49.072000",
+          "log_line": 265
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:32.021854"
+}

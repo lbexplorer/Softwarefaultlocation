@@ -1,0 +1,11 @@
+{
+  "_id": "fault_Neutron_Test_39",
+  "case_id": "Neutron_Test_39",
+  "subsystem": "Neutron",
+  "test_case": "Test_39",
+  "primary_fault_type": "no_error",
+  "total_fault_entries": 0,
+  "fault_types_count": 0,
+  "fault_details": {},
+  "processed_time": "2025-12-26T17:08:19.289247"
+}

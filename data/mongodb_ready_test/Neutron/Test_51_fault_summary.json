@@ -1,0 +1,132 @@
+{
+  "_id": "fault_Neutron_Test_51",
+  "case_id": "Neutron_Test_51",
+  "subsystem": "Neutron",
+  "test_case": "Test_51",
+  "primary_fault_type": "connection_error",
+  "total_fault_entries": 142,
+  "fault_types_count": 5,
+  "fault_details": {
+    "other_error": {
+      "count": 48,
+      "modules": {
+        "neutron_lib.callbacks.manager": 5,
+        "neutron.plugins.ml2.managers": 40,
+        "nova.compute.manager": 3
+      },
+      "sample_messages": [
+        {
+          "message": "Error during notification for neutron.api.rpc.agentnotifiers.dhcp_rpc_agent_api.DhcpAgentNotifyAPI._native_event_send_dhcp_notification-1326548 subnet, after_create: TypeError: argument of type 'NoneType' is not iterable",
+          "timestamp": "2018-09-12T08:16:10.472000",
+          "log_line": 4071
+        },
+        {
+          "message": "Error during notification for neutron.services.segments.db._update_segment_host_mapping_for_agent--9223363308085683535 agent, after_update: TypeError: argument of type 'NoneType' is not iterable",
+          "timestamp": "2018-09-12T08:16:49.980000",
+          "log_line": 4150
+        },
+        {
+          "message": "Error during notification for neutron.api.rpc.agentnotifiers.dhcp_rpc_agent_api.DhcpAgentNotifyAPI._native_event_send_dhcp_notification-1326548 port, after_create: TypeError: argument of type 'NoneType' is not iterable",
+          "timestamp": "2018-09-12T08:16:57.309000",
+          "log_line": 4188
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 37,
+      "modules": {
+        "neutron_lib.callbacks.manager": 4,
+        "nova.compute.manager": 33
+      },
+      "sample_messages": [
+        {
+          "message": "for agent in hostable_agents])",
+          "timestamp": "2018-09-12T08:16:10.472000",
+          "log_line": 4092
+        },
+        {
+          "message": "for agent in hostable_agents])",
+          "timestamp": "2018-09-12T08:16:57.309000",
+          "log_line": 4209
+        },
+        {
+          "message": "for agent in hostable_agents])",
+          "timestamp": "2018-09-12T08:16:58.737000",
+          "log_line": 4251
+        }
+      ],
+      "time_distribution": []
+    },
+    "connection_error": {
+      "count": 52,
+      "modules": {
+        "neutron.plugins.ml2.managers": 40,
+        "nova.compute.manager": 12
+      },
+      "sample_messages": [
+        {
+          "message": "Failed to bind port b8570978-8465-4c82-8801-71a4e934d381 on host localhost.localdomain for vnic_type normal using segments [{'network_id': '5a60de22-e8af-4a8b-b356-ba0ce993f559', 'segmentation_id': 34, 'physical_network': None, 'id': 'd6c57164-eb86-4f20-af75-70c0bf9ff523', 'network_type': u'vxlan'}]",
+          "timestamp": "2018-09-12T08:17:02.616000",
+          "log_line": 4334
+        },
+        {
+          "message": "Failed to bind port b8570978-8465-4c82-8801-71a4e934d381 on host localhost.localdomain for vnic_type normal using segments [{'network_id': '5a60de22-e8af-4a8b-b356-ba0ce993f559', 'segmentation_id': 34, 'physical_network': None, 'id': 'd6c57164-eb86-4f20-af75-70c0bf9ff523', 'network_type': u'vxlan'}]",
+          "timestamp": "2018-09-12T08:17:02.682000",
+          "log_line": 4355
+        },
+        {
+          "message": "Failed to bind port b8570978-8465-4c82-8801-71a4e934d381 on host localhost.localdomain for vnic_type normal using segments [{'network_id': '5a60de22-e8af-4a8b-b356-ba0ce993f559', 'segmentation_id': 34, 'physical_network': None, 'id': 'd6c57164-eb86-4f20-af75-70c0bf9ff523', 'network_type': u'vxlan'}]",
+          "timestamp": "2018-09-12T08:17:02.755000",
+          "log_line": 4376
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 3,
+      "modules": {
+        "nova.compute.manager": 2,
+        "nova.scheduler.utils": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-09-12T08:17:47.973000",
+          "log_line": 6054
+        },
+        {
+          "message": "raise exception.PortBindingFailed(port_id=port['id'])",
+          "timestamp": "2018-09-12T08:17:47.973000",
+          "log_line": 6102
+        },
+        {
+          "message": "[instance: 0d95ba58-1009-4e52-b789-1dec971a8037] Error from last host: localhost.localdomain (node localhost.localdomain): [u'Traceback (most recent call last):\\n', u'  File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 1855, in _do_build_and_run_instance\\n    filter_properties)\\n', u'  File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 2094, in _build_and_run_instance\\n    instance_uuid=instance.uuid, reason=six.text_type(e))\\n', u'RescheduledException: Build of instance 0d95ba58-1009-4e52-b789-1dec971a8037 was re-scheduled: Binding failed for port 1495cbd7-e09a-4d3b-8c79-a5e3ab0ad750, please check neutron logs for more information.\\n']",
+          "timestamp": "2018-09-12T08:17:49.972000",
+          "log_line": 6255
+        }
+      ],
+      "time_distribution": []
+    },
+    "resource_error": {
+      "count": 2,
+      "modules": {
+        "nova.compute.manager": 2
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 2200, in _build_resources",
+          "timestamp": "2018-09-12T08:17:47.973000",
+          "log_line": 6055
+        },
+        {
+          "message": "yield resources",
+          "timestamp": "2018-09-12T08:17:47.973000",
+          "log_line": 6056
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:08:21.399098"
+}

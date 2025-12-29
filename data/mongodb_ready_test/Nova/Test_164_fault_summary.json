@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Nova_Test_164",
+  "case_id": "Nova_Test_164",
+  "subsystem": "Nova",
+  "test_case": "Test_164",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "code_exception": {
+      "count": 1,
+      "modules": {
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Exception during message handling: TypeError: izip argument #3 must support iteration",
+          "timestamp": "2018-06-27T06:17:47.949000",
+          "log_line": 4941
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:41.198980"
+}

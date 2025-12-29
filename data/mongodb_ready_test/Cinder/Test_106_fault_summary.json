@@ -1,0 +1,36 @@
+{
+  "_id": "fault_Cinder_Test_106",
+  "case_id": "Cinder_Test_106",
+  "subsystem": "Cinder",
+  "test_case": "Test_106",
+  "primary_fault_type": "resource_error",
+  "total_fault_entries": 5,
+  "fault_types_count": 1,
+  "fault_details": {
+    "resource_error": {
+      "count": 5,
+      "modules": {
+        "cinder.api.openstack.wsgi": 5
+      },
+      "sample_messages": [
+        {
+          "message": "Exception handling resource: 'NoneType' object is not iterable: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-09-29T00:00:59.851000",
+          "log_line": 231
+        },
+        {
+          "message": "Exception handling resource: 'NoneType' object is not iterable: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-09-29T00:01:16.076000",
+          "log_line": 258
+        },
+        {
+          "message": "Exception handling resource: 'NoneType' object is not iterable: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-09-29T00:01:30.182000",
+          "log_line": 285
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:25.637869"
+}

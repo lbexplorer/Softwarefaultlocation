@@ -1,0 +1,37 @@
+{
+  "_id": "fault_Nova_Test_168",
+  "case_id": "Nova_Test_168",
+  "subsystem": "Nova",
+  "test_case": "Test_168",
+  "primary_fault_type": "resource_error",
+  "total_fault_entries": 5,
+  "fault_types_count": 1,
+  "fault_details": {
+    "resource_error": {
+      "count": 5,
+      "modules": {
+        "nova.api.openstack.wsgi": 1,
+        "nova.compute.manager": 4
+      },
+      "sample_messages": [
+        {
+          "message": "Exception handling resource: 'NoneType' object is not iterable: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-06-27T10:45:44.046000",
+          "log_line": 2946
+        },
+        {
+          "message": "Error updating resources for node localhost.localdomain.: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-06-27T10:42:36.765000",
+          "log_line": 2977
+        },
+        {
+          "message": "Error updating resources for node localhost.localdomain.: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-06-27T10:42:58.753000",
+          "log_line": 3005
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:42.104426"
+}

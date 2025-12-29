@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Nova_Test_58",
+  "case_id": "Nova_Test_58",
+  "subsystem": "Nova",
+  "test_case": "Test_58",
+  "primary_fault_type": "resource_error",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "resource_error": {
+      "count": 1,
+      "modules": {
+        "nova.api.openstack.wsgi": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Exception handling resource: 'NoneType' object has no attribute '__getitem__': TypeError: 'NoneType' object has no attribute '__getitem__'",
+          "timestamp": "2018-07-03T14:06:48.117000",
+          "log_line": 2923
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:47:02.099425"
+}

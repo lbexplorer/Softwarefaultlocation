@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Neutron_Test_10",
+  "case_id": "Neutron_Test_10",
+  "subsystem": "Neutron",
+  "test_case": "Test_10",
+  "primary_fault_type": "connection_error",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "connection_error": {
+      "count": 1,
+      "modules": {
+        "neutron.api.v2.resource": 1
+      },
+      "sample_messages": [
+        {
+          "message": "create failed: No details.: TypeError: _validate_network_tenant_ownership() takes exactly 3 arguments (2 given)",
+          "timestamp": "2018-09-14T14:29:29.213000",
+          "log_line": 638
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:08:11.617390"
+}

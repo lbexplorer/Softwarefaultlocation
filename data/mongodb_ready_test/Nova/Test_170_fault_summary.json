@@ -1,0 +1,146 @@
+{
+  "_id": "fault_Nova_Test_170",
+  "case_id": "Nova_Test_170",
+  "subsystem": "Nova",
+  "test_case": "Test_170",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 44,
+  "fault_types_count": 6,
+  "fault_details": {
+    "other_error": {
+      "count": 2,
+      "modules": {
+        "nova.compute.manager": 2
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: f69134e5-3d6a-4409-8fb1-a1a67f23f911] Instance failed to spawn: KeyError: 'dns'",
+          "timestamp": "2018-06-27T06:43:27.264000",
+          "log_line": 5569
+        },
+        {
+          "message": "KeyError: 'dns'",
+          "timestamp": "2018-06-27T06:43:27.264000",
+          "log_line": 5595
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 6,
+      "modules": {
+        "nova.compute.manager": 6
+      },
+      "sample_messages": [
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-06-27T06:43:27.264000",
+          "log_line": 5570
+        },
+        {
+          "message": "[instance: f69134e5-3d6a-4409-8fb1-a1a67f23f911] La build dell'istanza f69134e5-3d6a-4409-8fb1-a1a67f23f911 è stata interrotta: 'dns': BuildAbortException: La build dell'istanza f69134e5-3d6a-4409-8fb1-a1a67f23f911 \\xe8 stata interrotta: 'dns'",
+          "timestamp": "2018-06-27T06:43:28.224000",
+          "log_line": 5615
+        },
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-06-27T06:43:28.224000",
+          "log_line": 5616
+        }
+      ],
+      "time_distribution": []
+    },
+    "resource_error": {
+      "count": 3,
+      "modules": {
+        "nova.compute.manager": 3
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 2200, in _build_resources",
+          "timestamp": "2018-06-27T06:43:27.264000",
+          "log_line": 5571
+        },
+        {
+          "message": "yield resources",
+          "timestamp": "2018-06-27T06:43:27.264000",
+          "log_line": 5572
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 2227, in _build_resources",
+          "timestamp": "2018-06-27T06:43:28.224000",
+          "log_line": 5629
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 23,
+      "modules": {
+        "nova.compute.manager": 23
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 2015, in _build_and_run_instance",
+          "timestamp": "2018-06-27T06:43:27.264000",
+          "log_line": 5573
+        },
+        {
+          "message": "block_device_info=block_device_info)",
+          "timestamp": "2018-06-27T06:43:27.264000",
+          "log_line": 5574
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/libvirt/driver.py\", line 2898, in spawn",
+          "timestamp": "2018-06-27T06:43:27.264000",
+          "log_line": 5575
+        }
+      ],
+      "time_distribution": []
+    },
+    "configuration_error": {
+      "count": 2,
+      "modules": {
+        "nova.compute.manager": 2
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/libvirt/driver.py\", line 5035, in _get_guest_config",
+          "timestamp": "2018-06-27T06:43:27.264000",
+          "log_line": 5579
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/libvirt/vif.py\", line 554, in get_config",
+          "timestamp": "2018-06-27T06:43:27.264000",
+          "log_line": 5581
+        }
+      ],
+      "time_distribution": []
+    },
+    "connection_error": {
+      "count": 8,
+      "modules": {
+        "nova.compute.manager": 8
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/network/os_vif_util.py\", line 489, in nova_to_osvif_vif",
+          "timestamp": "2018-06-27T06:43:27.264000",
+          "log_line": 5583
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/network/os_vif_util.py\", line 305, in _nova_to_osvif_vif_ovs",
+          "timestamp": "2018-06-27T06:43:27.264000",
+          "log_line": 5585
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/network/os_vif_util.py\", line 260, in _get_vif_instance",
+          "timestamp": "2018-06-27T06:43:27.264000",
+          "log_line": 5587
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:42.423261"
+}

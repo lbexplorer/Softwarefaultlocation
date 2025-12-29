@@ -1,0 +1,80 @@
+{
+  "_id": "fault_Cinder_Test_37",
+  "case_id": "Cinder_Test_37",
+  "subsystem": "Cinder",
+  "test_case": "Test_37",
+  "primary_fault_type": "configuration_error",
+  "total_fault_entries": 8,
+  "fault_types_count": 3,
+  "fault_details": {
+    "other_error": {
+      "count": 2,
+      "modules": {
+        "cinder.volume.api": 1,
+        "cinder.scheduler.flows.create_volume": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Volume status must be available to reserve, but the status is error.",
+          "timestamp": "2018-09-29T17:04:57.860000",
+          "log_line": 201
+        },
+        {
+          "message": "Failed to run task cinder.scheduler.flows.create_volume.ScheduleCreateVolumeTask;volume:create: No valid backend was found. Exceeded max scheduling attempts 3 for volume None: NoValidBackend: No valid backend was found. Exceeded max scheduling attempts 3 for volume None",
+          "timestamp": "2018-09-29T17:03:32.875000",
+          "log_line": 279
+        }
+      ],
+      "time_distribution": []
+    },
+    "configuration_error": {
+      "count": 3,
+      "modules": {
+        "cinder.scheduler.filter_scheduler": 3
+      },
+      "sample_messages": [
+        {
+          "message": "Error scheduling None from last vol-service: localhost.localdomain@lvm#lvm : [u'Traceback (most recent call last):\\n', u'  File \"/usr/lib/python2.7/site-packages/taskflow/engines/action_engine/executor.py\", line 53, in _execute_task\\n    result = task.execute(**arguments)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 1006, in execute\\n    **volume_spec)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 953, in _create_from_image\\n    image_service)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 854, in _create_from_image_cache_or_download\\n    image_service\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 685, in _create_from_image_download\\n    model_update = self.driver.create_volume(volume) or {}\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/drivers/lvm.py\", line 215, in create_volume\\n    self._create_volume(volume[\\'name\\'], self._sizestr(volume[\\'size\\']), self.configuration.lvm_type, mirror_count)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/drivers/lvm.py\", line 124, in _create_volume\\n    raise Exception\\n', u'Exception\\n']",
+          "timestamp": "2018-09-29T17:03:23.862000",
+          "log_line": 238
+        },
+        {
+          "message": "Error scheduling None from last vol-service: localhost.localdomain@lvm#lvm : [u'Traceback (most recent call last):\\n', u'  File \"/usr/lib/python2.7/site-packages/taskflow/engines/action_engine/executor.py\", line 53, in _execute_task\\n    result = task.execute(**arguments)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 1006, in execute\\n    **volume_spec)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 953, in _create_from_image\\n    image_service)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 854, in _create_from_image_cache_or_download\\n    image_service\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 685, in _create_from_image_download\\n    model_update = self.driver.create_volume(volume) or {}\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/drivers/lvm.py\", line 215, in create_volume\\n    self._create_volume(volume[\\'name\\'], self._sizestr(volume[\\'size\\']), self.configuration.lvm_type, mirror_count)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/drivers/lvm.py\", line 124, in _create_volume\\n    raise Exception\\n', u'Exception\\n']",
+          "timestamp": "2018-09-29T17:03:28.849000",
+          "log_line": 257
+        },
+        {
+          "message": "Error scheduling None from last vol-service: localhost.localdomain@lvm#lvm : [u'Traceback (most recent call last):\\n', u'  File \"/usr/lib/python2.7/site-packages/taskflow/engines/action_engine/executor.py\", line 53, in _execute_task\\n    result = task.execute(**arguments)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 1006, in execute\\n    **volume_spec)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 953, in _create_from_image\\n    image_service)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 854, in _create_from_image_cache_or_download\\n    image_service\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 685, in _create_from_image_download\\n    model_update = self.driver.create_volume(volume) or {}\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/drivers/lvm.py\", line 215, in create_volume\\n    self._create_volume(volume[\\'name\\'], self._sizestr(volume[\\'size\\']), self.configuration.lvm_type, mirror_count)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/drivers/lvm.py\", line 124, in _create_volume\\n    raise Exception\\n', u'Exception\\n']",
+          "timestamp": "2018-09-29T17:03:32.820000",
+          "log_line": 276
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 3,
+      "modules": {
+        "oslo_messaging.rpc.server": 3
+      },
+      "sample_messages": [
+        {
+          "message": "Exception during message handling: Exception",
+          "timestamp": "2018-09-29T17:03:24.816000",
+          "log_line": 536
+        },
+        {
+          "message": "Exception during message handling: Exception",
+          "timestamp": "2018-09-29T17:03:29.849000",
+          "log_line": 757
+        },
+        {
+          "message": "Exception during message handling: Exception",
+          "timestamp": "2018-09-29T17:03:33.756000",
+          "log_line": 897
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:35.912047"
+}

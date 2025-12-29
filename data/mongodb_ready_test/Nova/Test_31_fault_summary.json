@@ -1,0 +1,85 @@
+{
+  "_id": "fault_Nova_Test_31",
+  "case_id": "Nova_Test_31",
+  "subsystem": "Nova",
+  "test_case": "Test_31",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 19,
+  "fault_types_count": 3,
+  "fault_details": {
+    "code_exception": {
+      "count": 9,
+      "modules": {
+        "nova.api.openstack.extensions": 8,
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Unexpected exception in API method: KeyTypeError: Key None must be of type basestring not NoneType",
+          "timestamp": "2018-06-28T20:26:23.967000",
+          "log_line": 3334
+        },
+        {
+          "message": "Unexpected exception in API method: KeyTypeError: Key None must be of type basestring not NoneType",
+          "timestamp": "2018-06-28T20:26:32.940000",
+          "log_line": 3396
+        },
+        {
+          "message": "Unexpected exception in API method: KeyTypeError: Key None must be of type basestring not NoneType",
+          "timestamp": "2018-06-28T20:26:43.323000",
+          "log_line": 3455
+        }
+      ],
+      "time_distribution": []
+    },
+    "resource_error": {
+      "count": 5,
+      "modules": {
+        "nova.compute.manager": 5
+      },
+      "sample_messages": [
+        {
+          "message": "Error updating resources for node localhost.localdomain.: RemoteError: Remote error: KeyTypeError Key None must be of type basestring not NoneType",
+          "timestamp": "2018-06-28T20:23:05.143000",
+          "log_line": 3796
+        },
+        {
+          "message": "Error updating resources for node localhost.localdomain.: RemoteError: Remote error: KeyTypeError Key None must be of type basestring not NoneType",
+          "timestamp": "2018-06-28T20:24:07.994000",
+          "log_line": 3852
+        },
+        {
+          "message": "Error updating resources for node localhost.localdomain.: RemoteError: Remote error: KeyTypeError Key None must be of type basestring not NoneType",
+          "timestamp": "2018-06-28T20:24:52.852000",
+          "log_line": 3902
+        }
+      ],
+      "time_distribution": []
+    },
+    "other_error": {
+      "count": 5,
+      "modules": {
+        "nova.compute.manager": 5
+      },
+      "sample_messages": [
+        {
+          "message": "= utils.instance_sys_meta(db_inst)\\n', u'  File \"/usr/lib/python2.7/site-packages/oslo_versionedobjects/base.py\", line 765, in __setitem__\\n    setattr(self, name, value)\\n', u'  File \"/usr/lib/python2.7/site-packages/oslo_versionedobjects/base.py\", line 72, in setter\\n    field_value = field.coerce(self, name, value)\\n', u'  File \"/usr/lib/python2.7/site-packages/oslo_versionedobjects/fields.py\", line 195, in coerce\\n    return self._type.coerce(obj, attr, value)\\n', u'  File \"/usr/lib/python2.7/site-packages/oslo_versionedobjects/fields.py\", line 667, in coerce\\n    coerced_dict.update(value)\\n', u'  File \"/usr/lib/python2.7/site-packages/oslo_versionedobjects/fields.py\", line 1294, in update\\n    super(CoercedDict, self).update(self._coerce_dict(other),\\n', u'  File \"/usr/lib/python2.7/site-packages/oslo_versionedobjects/fields.py\", line 1272, in _coerce_dict\\n    res[key] = self._coerce_item(key, element)\\n', u'  File \"/usr/lib/python2.7/site-packages/oslo_versionedobjects/fields.py\", line 1281, in _coerce_item\\n    raise KeyTypeError(six.string_types[0], key)\\n', u'KeyTypeError: Key None must be of type basestring not NoneType\\n'].",
+          "timestamp": "2018-06-28T20:23:05.143000",
+          "log_line": 3820
+        },
+        {
+          "message": "= utils.instance_sys_meta(db_inst)\\n', u'  File \"/usr/lib/python2.7/site-packages/oslo_versionedobjects/base.py\", line 765, in __setitem__\\n    setattr(self, name, value)\\n', u'  File \"/usr/lib/python2.7/site-packages/oslo_versionedobjects/base.py\", line 72, in setter\\n    field_value = field.coerce(self, name, value)\\n', u'  File \"/usr/lib/python2.7/site-packages/oslo_versionedobjects/fields.py\", line 195, in coerce\\n    return self._type.coerce(obj, attr, value)\\n', u'  File \"/usr/lib/python2.7/site-packages/oslo_versionedobjects/fields.py\", line 667, in coerce\\n    coerced_dict.update(value)\\n', u'  File \"/usr/lib/python2.7/site-packages/oslo_versionedobjects/fields.py\", line 1294, in update\\n    super(CoercedDict, self).update(self._coerce_dict(other),\\n', u'  File \"/usr/lib/python2.7/site-packages/oslo_versionedobjects/fields.py\", line 1272, in _coerce_dict\\n    res[key] = self._coerce_item(key, element)\\n', u'  File \"/usr/lib/python2.7/site-packages/oslo_versionedobjects/fields.py\", line 1281, in _coerce_item\\n    raise KeyTypeError(six.string_types[0], key)\\n', u'KeyTypeError: Key None must be of type basestring not NoneType\\n'].",
+          "timestamp": "2018-06-28T20:24:07.994000",
+          "log_line": 3876
+        },
+        {
+          "message": "= utils.instance_sys_meta(db_inst)\\n', u'  File \"/usr/lib/python2.7/site-packages/oslo_versionedobjects/base.py\", line 765, in __setitem__\\n    setattr(self, name, value)\\n', u'  File \"/usr/lib/python2.7/site-packages/oslo_versionedobjects/base.py\", line 72, in setter\\n    field_value = field.coerce(self, name, value)\\n', u'  File \"/usr/lib/python2.7/site-packages/oslo_versionedobjects/fields.py\", line 195, in coerce\\n    return self._type.coerce(obj, attr, value)\\n', u'  File \"/usr/lib/python2.7/site-packages/oslo_versionedobjects/fields.py\", line 667, in coerce\\n    coerced_dict.update(value)\\n', u'  File \"/usr/lib/python2.7/site-packages/oslo_versionedobjects/fields.py\", line 1294, in update\\n    super(CoercedDict, self).update(self._coerce_dict(other),\\n', u'  File \"/usr/lib/python2.7/site-packages/oslo_versionedobjects/fields.py\", line 1272, in _coerce_dict\\n    res[key] = self._coerce_item(key, element)\\n', u'  File \"/usr/lib/python2.7/site-packages/oslo_versionedobjects/fields.py\", line 1281, in _coerce_item\\n    raise KeyTypeError(six.string_types[0], key)\\n', u'KeyTypeError: Key None must be of type basestring not NoneType\\n'].",
+          "timestamp": "2018-06-28T20:24:52.852000",
+          "log_line": 3926
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:56.103419"
+}

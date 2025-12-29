@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Cinder_Test_76",
+  "case_id": "Cinder_Test_76",
+  "subsystem": "Cinder",
+  "test_case": "Test_76",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "code_exception": {
+      "count": 1,
+      "modules": {
+        "cinder.api.middleware.fault": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Caught error: <class 'cinder.exception.CinderException'> Use of empty request context is deprecated: CinderException: Use of empty request context is deprecated",
+          "timestamp": "2018-09-28T16:46:59.757000",
+          "log_line": 137
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:44.235876"
+}

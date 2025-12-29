@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Neutron_Test_101",
+  "case_id": "Neutron_Test_101",
+  "subsystem": "Neutron",
+  "test_case": "Test_101",
+  "primary_fault_type": "connection_error",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "connection_error": {
+      "count": 1,
+      "modules": {
+        "neutron.pecan_wsgi.hooks.translation": 1
+      },
+      "sample_messages": [
+        {
+          "message": "DELETE failed.: TypeError: _ensure_network_not_in_use() takes exactly 3 arguments (2 given)",
+          "timestamp": "2018-09-13T18:09:42.598000",
+          "log_line": 8411
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:08:12.074703"
+}

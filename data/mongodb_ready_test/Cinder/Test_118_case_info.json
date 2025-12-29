@@ -1,0 +1,35 @@
+{
+  "_id": "Cinder_Test_118",
+  "subsystem": "Cinder",
+  "test_case": "Test_118",
+  "log_file": "round_1.combined.formatted.log",
+  "log_file_path": "d:\\Python\\Softwarefaultlocation\\dataProcess\\data\\formatted_test\\fault\\Cinder\\Test_118\\round_1.combined.formatted.log",
+  "total_logs": 7081,
+  "error_logs": 5,
+  "primary_fault_type": "resource_error",
+  "fault_type_distribution": {
+    "resource_error": 5
+  },
+  "log_level_distribution": {
+    "DEBUG": 6164,
+    "WARNING": 78,
+    "INFO": 834,
+    "ERROR": 5
+  },
+  "top_error_modules": [
+    {
+      "module": "cinder.api.openstack.wsgi",
+      "error_count": 5
+    }
+  ],
+  "time_range": {
+    "start_time": "2018-09-29T05:23:48.163000",
+    "end_time": "2018-09-29T05:31:48.656000"
+  },
+  "processed_time": "2025-12-26T17:07:28.430422",
+  "metadata": {
+    "source": "OpenStack Log",
+    "format_version": "1.0",
+    "processing_script": "process_logs_for_mongodb.py"
+  }
+}

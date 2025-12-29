@@ -1,0 +1,36 @@
+{
+  "_id": "fault_Nova_Test_81",
+  "case_id": "Nova_Test_81",
+  "subsystem": "Nova",
+  "test_case": "Test_81",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 10,
+  "fault_types_count": 1,
+  "fault_details": {
+    "code_exception": {
+      "count": 10,
+      "modules": {
+        "nova.api.openstack.extensions": 10
+      },
+      "sample_messages": [
+        {
+          "message": "Unexpected exception in API method: Exception",
+          "timestamp": "2018-06-29T04:21:09.447000",
+          "log_line": 4137
+        },
+        {
+          "message": "Unexpected exception in API method: Exception",
+          "timestamp": "2018-06-29T04:24:22.502000",
+          "log_line": 4222
+        },
+        {
+          "message": "Unexpected exception in API method: Exception",
+          "timestamp": "2018-06-29T04:24:30.800000",
+          "log_line": 4258
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:47:07.295781"
+}

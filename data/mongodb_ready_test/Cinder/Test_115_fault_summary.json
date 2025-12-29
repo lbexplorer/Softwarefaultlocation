@@ -1,0 +1,122 @@
+{
+  "_id": "fault_Cinder_Test_115",
+  "case_id": "Cinder_Test_115",
+  "subsystem": "Cinder",
+  "test_case": "Test_115",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 43,
+  "fault_types_count": 5,
+  "fault_details": {
+    "resource_error": {
+      "count": 1,
+      "modules": {
+        "cinder.api.openstack.wsgi": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Exception handling resource: 'NoneType' object has no attribute '__getitem__'",
+          "timestamp": "2018-09-29T00:46:43.794000",
+          "log_line": 199
+        }
+      ],
+      "time_distribution": []
+    },
+    "connection_error": {
+      "count": 9,
+      "modules": {
+        "cinder.api.middleware.fault": 1,
+        "cinder.volume.manager": 1,
+        "oslo_messaging.rpc.server": 1,
+        "nova.volume.cinder": 2,
+        "nova.compute.manager": 4
+      },
+      "sample_messages": [
+        {
+          "message": "Caught error: <class 'oslo_messaging.rpc.client.RemoteError'> Remote error: VolumeBackendAPIException Bad or unexpected response from the storage volume backend API: Terminate volume connection failed: 'NoneType' object has no attribute 'volume_attachment'",
+          "timestamp": "2018-09-29T00:46:44.019000",
+          "log_line": 303
+        },
+        {
+          "message": "Terminate volume connection failed: 'NoneType' object has no attribute 'volume_attachment': AttributeError: 'NoneType' object has no attribute 'volume_attachment'",
+          "timestamp": "2018-09-29T00:46:44.004000",
+          "log_line": 760
+        },
+        {
+          "message": "Exception during message handling: VolumeBackendAPIException: Bad or unexpected response from the storage volume backend API: Terminate volume connection failed: 'NoneType' object has no attribute 'volume_attachment'",
+          "timestamp": "2018-09-29T00:46:44.006000",
+          "log_line": 768
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 5,
+      "modules": {
+        "oslo_messaging.rpc.server": 2,
+        "nova.compute.manager": 3
+      },
+      "sample_messages": [
+        {
+          "message": "Exception during message handling: TypeError: 'NoneType' object has no attribute '__getitem__'",
+          "timestamp": "2018-09-29T00:46:43.740000",
+          "log_line": 742
+        },
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-09-29T00:46:44.091000",
+          "log_line": 10505
+        },
+        {
+          "message": "_reraise(exception.InvalidInput(reason=err_msg))",
+          "timestamp": "2018-09-29T00:46:44.091000",
+          "log_line": 10513
+        }
+      ],
+      "time_distribution": []
+    },
+    "validation_error": {
+      "count": 2,
+      "modules": {
+        "nova.compute.manager": 2
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: ea94ced3-98a9-42c6-b12e-60998cba78ba] Failed to attach b2a230cf-4b9e-46a6-8376-2e0865c2da8b at /dev/vdb: InvalidInput: Invalid input received: The server could not comply with the request since it is either malformed or otherwise incorrect. (HTTP 400) (Request-ID: req-0585ae06-d2f7-46bb-94ed-db72c0606994)",
+          "timestamp": "2018-09-29T00:46:44.091000",
+          "log_line": 10504
+        },
+        {
+          "message": "InvalidInput: Invalid input received: The server could not comply with the request since it is either malformed or otherwise incorrect. (HTTP 400) (Request-ID: req-0585ae06-d2f7-46bb-94ed-db72c0606994)",
+          "timestamp": "2018-09-29T00:46:44.091000",
+          "log_line": 10538
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 26,
+      "modules": {
+        "nova.compute.manager": 26
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 4939, in _attach_volume",
+          "timestamp": "2018-09-29T00:46:44.091000",
+          "log_line": 10506
+        },
+        {
+          "message": "do_driver_attach=True)",
+          "timestamp": "2018-09-29T00:46:44.091000",
+          "log_line": 10507
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/block_device.py\", line 45, in wrapped",
+          "timestamp": "2018-09-29T00:46:44.091000",
+          "log_line": 10508
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:27.866901"
+}

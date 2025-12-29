@@ -1,0 +1,54 @@
+{
+  "_id": "fault_Nova_Test_143",
+  "case_id": "Nova_Test_143",
+  "subsystem": "Nova",
+  "test_case": "Test_143",
+  "primary_fault_type": "other_error",
+  "total_fault_entries": 3,
+  "fault_types_count": 3,
+  "fault_details": {
+    "other_error": {
+      "count": 1,
+      "modules": {
+        "oslo.service.loopingcall": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Fixed interval looping call 'nova.virt.libvirt.driver._wait_for_reboot' failed: InstanceNotFound: Impossibile trovare l'istanza d78c2881-b86a-4261-9074-ce2ab5f6d5a2.",
+          "timestamp": "2018-06-30T03:23:16.796000",
+          "log_line": 10214
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 1,
+      "modules": {
+        "nova.compute.manager": 1
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: d78c2881-b86a-4261-9074-ce2ab5f6d5a2] Cannot reboot instance: Impossibile trovare l'istanza d78c2881-b86a-4261-9074-ce2ab5f6d5a2.: InstanceNotFound: Impossibile trovare l'istanza d78c2881-b86a-4261-9074-ce2ab5f6d5a2.",
+          "timestamp": "2018-06-30T03:23:16.805000",
+          "log_line": 10229
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 1,
+      "modules": {
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Exception during message handling: InstanceNotFound: Impossibile trovare l'istanza d78c2881-b86a-4261-9074-ce2ab5f6d5a2.",
+          "timestamp": "2018-06-30T03:23:17.658000",
+          "log_line": 10234
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:37.622933"
+}

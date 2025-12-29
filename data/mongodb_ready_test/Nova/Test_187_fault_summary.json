@@ -1,0 +1,36 @@
+{
+  "_id": "fault_Nova_Test_187",
+  "case_id": "Nova_Test_187",
+  "subsystem": "Nova",
+  "test_case": "Test_187",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 7,
+  "fault_types_count": 1,
+  "fault_details": {
+    "code_exception": {
+      "count": 7,
+      "modules": {
+        "nova.api.openstack.extensions": 7
+      },
+      "sample_messages": [
+        {
+          "message": "Unexpected exception in API method: AttributeError: 'NoneType' object has no attribute 'filter_by'",
+          "timestamp": "2018-06-27T06:24:44.330000",
+          "log_line": 4604
+        },
+        {
+          "message": "Unexpected exception in API method: AttributeError: 'NoneType' object has no attribute 'filter_by'",
+          "timestamp": "2018-06-27T06:24:54.915000",
+          "log_line": 4660
+        },
+        {
+          "message": "Unexpected exception in API method: AttributeError: 'NoneType' object has no attribute 'filter_by'",
+          "timestamp": "2018-06-27T06:25:06.832000",
+          "log_line": 4716
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:44.910601"
+}

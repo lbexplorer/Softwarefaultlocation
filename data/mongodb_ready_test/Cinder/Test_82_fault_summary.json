@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Cinder_Test_82",
+  "case_id": "Cinder_Test_82",
+  "subsystem": "Cinder",
+  "test_case": "Test_82",
+  "primary_fault_type": "resource_error",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "resource_error": {
+      "count": 1,
+      "modules": {
+        "cinder.api.openstack.wsgi": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Exception handling resource: 'NoneType' object has no attribute '__getitem__': TypeError: 'NoneType' object has no attribute '__getitem__'",
+          "timestamp": "2018-09-28T21:59:40.343000",
+          "log_line": 176
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:45.573300"
+}

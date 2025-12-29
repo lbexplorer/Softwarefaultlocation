@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Nova_Test_70",
+  "case_id": "Nova_Test_70",
+  "subsystem": "Nova",
+  "test_case": "Test_70",
+  "primary_fault_type": "other_error",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "other_error": {
+      "count": 1,
+      "modules": {
+        "nova.conductor.manager": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Failed to schedule instances: AttributeError: 'NoneType' object has no attribute '_enginefacade_context'",
+          "timestamp": "2018-06-26T07:23:06.690000",
+          "log_line": 5149
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:47:04.594315"
+}

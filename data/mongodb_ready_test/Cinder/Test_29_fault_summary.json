@@ -1,0 +1,51 @@
+{
+  "_id": "fault_Cinder_Test_29",
+  "case_id": "Cinder_Test_29",
+  "subsystem": "Cinder",
+  "test_case": "Test_29",
+  "primary_fault_type": "other_error",
+  "total_fault_entries": 4,
+  "fault_types_count": 2,
+  "fault_details": {
+    "other_error": {
+      "count": 3,
+      "modules": {
+        "cinder.volume.api": 1,
+        "cinder.volume.flows.manager.create_volume": 2
+      },
+      "sample_messages": [
+        {
+          "message": "Volume status must be available to reserve, but the status is error.",
+          "timestamp": "2018-09-28T17:39:44.515000",
+          "log_line": 207
+        },
+        {
+          "message": "Failed to copy image a40bc28f-dec1-4d1a-a370-4221697e4215 to volume: dc6faff6-5345-4432-a136-cb2f1c630855: TypeError: copy_image_to_volume() takes exactly 5 arguments (4 given)",
+          "timestamp": "2018-09-28T17:38:10.200000",
+          "log_line": 433
+        },
+        {
+          "message": "Volume dc6faff6-5345-4432-a136-cb2f1c630855: create failed",
+          "timestamp": "2018-09-28T17:38:10.321000",
+          "log_line": 469
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 1,
+      "modules": {
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Exception during message handling: ImageCopyFailure: Failed to copy image to volume: copy_image_to_volume() takes exactly 5 arguments (4 given)",
+          "timestamp": "2018-09-28T17:38:10.370000",
+          "log_line": 474
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:33.910165"
+}

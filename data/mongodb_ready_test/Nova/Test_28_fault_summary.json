@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Nova_Test_28",
+  "case_id": "Nova_Test_28",
+  "subsystem": "Nova",
+  "test_case": "Test_28",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "code_exception": {
+      "count": 1,
+      "modules": {
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Exception during message handling: TypeError: get_by_instance_uuid() takes exactly 3 arguments (2 given)",
+          "timestamp": "2018-06-28T02:09:09.374000",
+          "log_line": 5177
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:55.411844"
+}

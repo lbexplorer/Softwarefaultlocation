@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Nova_Test_46",
+  "case_id": "Nova_Test_46",
+  "subsystem": "Nova",
+  "test_case": "Test_46",
+  "primary_fault_type": "other_error",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "other_error": {
+      "count": 1,
+      "modules": {
+        "nova.api.openstack": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Caught error: 'instances': KeyError: 'instances'",
+          "timestamp": "2018-06-28T21:39:09.540000",
+          "log_line": 2952
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:59.520208"
+}

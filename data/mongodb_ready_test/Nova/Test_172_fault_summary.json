@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Nova_Test_172",
+  "case_id": "Nova_Test_172",
+  "subsystem": "Nova",
+  "test_case": "Test_172",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "code_exception": {
+      "count": 1,
+      "modules": {
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Exception during message handling: ValueError: Field `ec2_ids' cannot be None",
+          "timestamp": "2018-06-27T03:49:06.397000",
+          "log_line": 5273
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:42.642421"
+}

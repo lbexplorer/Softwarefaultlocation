@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Cinder_Test_102",
+  "case_id": "Cinder_Test_102",
+  "subsystem": "Cinder",
+  "test_case": "Test_102",
+  "primary_fault_type": "resource_error",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "resource_error": {
+      "count": 1,
+      "modules": {
+        "cinder.api.openstack.wsgi": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Exception handling resource: cache_db_volumes() takes exactly 2 arguments (1 given): TypeError: cache_db_volumes() takes exactly 2 arguments (1 given)",
+          "timestamp": "2018-09-28T19:34:21.178000",
+          "log_line": 260
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:24.843974"
+}

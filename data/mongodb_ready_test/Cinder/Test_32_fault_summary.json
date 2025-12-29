@@ -1,0 +1,62 @@
+{
+  "_id": "fault_Cinder_Test_32",
+  "case_id": "Cinder_Test_32",
+  "subsystem": "Cinder",
+  "test_case": "Test_32",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 34,
+  "fault_types_count": 2,
+  "fault_details": {
+    "code_exception": {
+      "count": 7,
+      "modules": {
+        "cinder.api.middleware.fault": 1,
+        "oslo_messaging.rpc.server": 2,
+        "nova.compute.manager": 4
+      },
+      "sample_messages": [
+        {
+          "message": "Caught error: <type 'exceptions.Exception'>",
+          "timestamp": "2018-09-29T09:17:23.461000",
+          "log_line": 206
+        },
+        {
+          "message": "Exception during message handling: Exception",
+          "timestamp": "2018-09-29T09:17:23.440000",
+          "log_line": 744
+        },
+        {
+          "message": "[instance: f9986175-34f6-4c0d-8362-c161044e1f64] Failed to attach a634e4dd-edbf-46c5-a0bc-9dd8982b02f2 at /dev/vdb: ClientException: The server has either erred or is incapable of performing the requested operation. (HTTP 500) (Request-ID: req-af367523-d0a9-4077-bb0d-559b2f57134e)",
+          "timestamp": "2018-09-29T09:17:31.145000",
+          "log_line": 9829
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 27,
+      "modules": {
+        "nova.compute.manager": 27
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 4939, in _attach_volume",
+          "timestamp": "2018-09-29T09:17:31.145000",
+          "log_line": 9831
+        },
+        {
+          "message": "do_driver_attach=True)",
+          "timestamp": "2018-09-29T09:17:31.145000",
+          "log_line": 9832
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/block_device.py\", line 45, in wrapped",
+          "timestamp": "2018-09-29T09:17:31.145000",
+          "log_line": 9833
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:34.816923"
+}

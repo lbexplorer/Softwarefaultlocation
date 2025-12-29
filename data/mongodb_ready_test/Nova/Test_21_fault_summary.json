@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Nova_Test_21",
+  "case_id": "Nova_Test_21",
+  "subsystem": "Nova",
+  "test_case": "Test_21",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "code_exception": {
+      "count": 1,
+      "modules": {
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Exception during message handling: AttributeError: 'unicode' object has no attribute 'is_admin'",
+          "timestamp": "2018-06-27T21:22:40.766000",
+          "log_line": 5100
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:49.418693"
+}

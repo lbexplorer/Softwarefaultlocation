@@ -1,0 +1,105 @@
+{
+  "_id": "fault_Cinder_Test_75",
+  "case_id": "Cinder_Test_75",
+  "subsystem": "Cinder",
+  "test_case": "Test_75",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 23,
+  "fault_types_count": 4,
+  "fault_details": {
+    "other_error": {
+      "count": 2,
+      "modules": {
+        "cinder.volume.api": 1,
+        "cinder.scheduler.flows.create_volume": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Volume status must be available to reserve, but the status is error.",
+          "timestamp": "2018-09-29T21:16:15.764000",
+          "log_line": 207
+        },
+        {
+          "message": "Failed to run task cinder.scheduler.flows.create_volume.ScheduleCreateVolumeTask;volume:create: No valid backend was found. Exceeded max scheduling attempts 3 for volume None: NoValidBackend: No valid backend was found. Exceeded max scheduling attempts 3 for volume None",
+          "timestamp": "2018-09-29T21:14:50.378000",
+          "log_line": 286
+        }
+      ],
+      "time_distribution": []
+    },
+    "configuration_error": {
+      "count": 3,
+      "modules": {
+        "cinder.scheduler.filter_scheduler": 3
+      },
+      "sample_messages": [
+        {
+          "message": "Error scheduling None from last vol-service: localhost.localdomain@lvm#lvm : [u'Traceback (most recent call last):\\n', u'  File \"/usr/lib/python2.7/site-packages/taskflow/engines/action_engine/executor.py\", line 53, in _execute_task\\n    result = task.execute(**arguments)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 1006, in execute\\n    **volume_spec)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 953, in _create_from_image\\n    image_service)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 854, in _create_from_image_cache_or_download\\n    image_service\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 685, in _create_from_image_download\\n    model_update = self.driver.create_volume(volume) or {}\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/drivers/lvm.py\", line 304, in create_volume\\n    self._create_volume(volume[\\'name\\'], self._sizestr(volume[\\'size\\']), self.configuration.lvm_type, mirror_count)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/drivers/lvm.py\", line 213, in _create_volume\\n    vg_ref.create_volume(pycc_corrupt(name), size, lvm_type, mirror_count)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/brick/local_dev/lvm.py\", line 566, in create_volume\\n    run_as_root=True)\\n', u'  File \"/usr/lib/python2.7/site-packages/os_brick/executor.py\", line 52, in _execute\\n    result = self.__execute(*args, **kwargs)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/utils.py\", line 123, in execute\\n    return processutils.execute(*cmd, **kwargs)\\n', u'  File \"/usr/lib/python2.7/site-packages/oslo_concurrency/processutils.py\", line 419, in execute\\n    cmd=sanitized_cmd)\\n', u'ProcessExecutionError: Unexpected error while running command.\\nCommand: sudo cinder-rootwrap /etc/cinder/rootwrap.conf env LC_ALL=C lvcreate -T -V 1g -n None cinder-volumes2/cinder-volumes2-pool\\nExit code: 5\\nStdout: u\\'\\'\\nStderr: u\\'File descriptor 20 (/dev/urandom) leaked on lvcreate invocation. Parent PID 21947: /usr/bin/python2\\\\n  Logical Volume \"None\" already exists in volume group \"cinder-volumes2\"\\\\n\\'\\n']",
+          "timestamp": "2018-09-29T21:14:40.012000",
+          "log_line": 245
+        },
+        {
+          "message": "Error scheduling None from last vol-service: localhost.localdomain@lvm#lvm : [u'Traceback (most recent call last):\\n', u'  File \"/usr/lib/python2.7/site-packages/taskflow/engines/action_engine/executor.py\", line 53, in _execute_task\\n    result = task.execute(**arguments)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 1006, in execute\\n    **volume_spec)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 953, in _create_from_image\\n    image_service)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 854, in _create_from_image_cache_or_download\\n    image_service\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 685, in _create_from_image_download\\n    model_update = self.driver.create_volume(volume) or {}\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/drivers/lvm.py\", line 304, in create_volume\\n    self._create_volume(volume[\\'name\\'], self._sizestr(volume[\\'size\\']), self.configuration.lvm_type, mirror_count)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/drivers/lvm.py\", line 213, in _create_volume\\n    vg_ref.create_volume(pycc_corrupt(name), size, lvm_type, mirror_count)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/brick/local_dev/lvm.py\", line 566, in create_volume\\n    run_as_root=True)\\n', u'  File \"/usr/lib/python2.7/site-packages/os_brick/executor.py\", line 52, in _execute\\n    result = self.__execute(*args, **kwargs)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/utils.py\", line 123, in execute\\n    return processutils.execute(*cmd, **kwargs)\\n', u'  File \"/usr/lib/python2.7/site-packages/oslo_concurrency/processutils.py\", line 419, in execute\\n    cmd=sanitized_cmd)\\n', u'ProcessExecutionError: Unexpected error while running command.\\nCommand: sudo cinder-rootwrap /etc/cinder/rootwrap.conf env LC_ALL=C lvcreate -T -V 1g -n None cinder-volumes2/cinder-volumes2-pool\\nExit code: 5\\nStdout: u\\'\\'\\nStderr: u\\'File descriptor 20 (/dev/urandom) leaked on lvcreate invocation. Parent PID 21981: /usr/bin/python2\\\\n  Logical Volume \"None\" already exists in volume group \"cinder-volumes2\"\\\\n\\'\\n']",
+          "timestamp": "2018-09-29T21:14:45.475000",
+          "log_line": 264
+        },
+        {
+          "message": "Error scheduling None from last vol-service: localhost.localdomain@lvm#lvm : [u'Traceback (most recent call last):\\n', u'  File \"/usr/lib/python2.7/site-packages/taskflow/engines/action_engine/executor.py\", line 53, in _execute_task\\n    result = task.execute(**arguments)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 1006, in execute\\n    **volume_spec)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 953, in _create_from_image\\n    image_service)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 854, in _create_from_image_cache_or_download\\n    image_service\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 685, in _create_from_image_download\\n    model_update = self.driver.create_volume(volume) or {}\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/drivers/lvm.py\", line 304, in create_volume\\n    self._create_volume(volume[\\'name\\'], self._sizestr(volume[\\'size\\']), self.configuration.lvm_type, mirror_count)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/drivers/lvm.py\", line 213, in _create_volume\\n    vg_ref.create_volume(pycc_corrupt(name), size, lvm_type, mirror_count)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/brick/local_dev/lvm.py\", line 566, in create_volume\\n    run_as_root=True)\\n', u'  File \"/usr/lib/python2.7/site-packages/os_brick/executor.py\", line 52, in _execute\\n    result = self.__execute(*args, **kwargs)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/utils.py\", line 123, in execute\\n    return processutils.execute(*cmd, **kwargs)\\n', u'  File \"/usr/lib/python2.7/site-packages/oslo_concurrency/processutils.py\", line 419, in execute\\n    cmd=sanitized_cmd)\\n', u'ProcessExecutionError: Unexpected error while running command.\\nCommand: sudo cinder-rootwrap /etc/cinder/rootwrap.conf env LC_ALL=C lvcreate -T -V 1g -n None cinder-volumes2/cinder-volumes2-pool\\nExit code: 5\\nStdout: u\\'\\'\\nStderr: u\\'File descriptor 20 (/dev/urandom) leaked on lvcreate invocation. Parent PID 22029: /usr/bin/python2\\\\n  Logical Volume \"None\" already exists in volume group \"cinder-volumes2\"\\\\n\\'\\n']",
+          "timestamp": "2018-09-29T21:14:50.342000",
+          "log_line": 283
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 15,
+      "modules": {
+        "cinder.brick.local_dev.lvm": 12,
+        "oslo_messaging.rpc.server": 3
+      },
+      "sample_messages": [
+        {
+          "message": "Error creating Volume: ProcessExecutionError: Unexpected error while running command.",
+          "timestamp": "2018-09-29T21:14:38.758000",
+          "log_line": 470
+        },
+        {
+          "message": "Cmd     :sudo cinder-rootwrap /etc/cinder/rootwrap.conf env LC_ALL=C lvcreate -T -V 1g -n None cinder-volumes2/cinder-volumes2-pool: ProcessExecutionError: Unexpected error while running command.",
+          "timestamp": "2018-09-29T21:14:38.761000",
+          "log_line": 490
+        },
+        {
+          "message": "StdOut  :: ProcessExecutionError: Unexpected error while running command.",
+          "timestamp": "2018-09-29T21:14:38.762000",
+          "log_line": 495
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 3,
+      "modules": {
+        "cinder.brick.local_dev.lvm": 3
+      },
+      "sample_messages": [
+        {
+          "message": "StdErr  :File descriptor 20 (/dev/urandom) leaked on lvcreate invocation. Parent PID 21947: /usr/bin/python2",
+          "timestamp": "2018-09-29T21:14:38.764000",
+          "log_line": 500
+        },
+        {
+          "message": "StdErr  :File descriptor 20 (/dev/urandom) leaked on lvcreate invocation. Parent PID 21981: /usr/bin/python2",
+          "timestamp": "2018-09-29T21:14:44.284000",
+          "log_line": 781
+        },
+        {
+          "message": "StdErr  :File descriptor 20 (/dev/urandom) leaked on lvcreate invocation. Parent PID 22029: /usr/bin/python2",
+          "timestamp": "2018-09-29T21:14:49.138000",
+          "log_line": 1061
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:44.022270"
+}

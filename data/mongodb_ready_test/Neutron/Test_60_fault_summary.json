@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Neutron_Test_60",
+  "case_id": "Neutron_Test_60",
+  "subsystem": "Neutron",
+  "test_case": "Test_60",
+  "primary_fault_type": "service_error",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "service_error": {
+      "count": 1,
+      "modules": {
+        "neutron.pecan_wsgi.hooks.translation": 1
+      },
+      "sample_messages": [
+        {
+          "message": "GET failed.: UnicodeDecodeError: 'utf8' codec can't decode byte 0xf5 in position 4: invalid start byte",
+          "timestamp": "2018-09-17T05:28:00.184000",
+          "log_line": 1082
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:08:23.283756"
+}

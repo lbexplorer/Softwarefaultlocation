@@ -1,0 +1,46 @@
+{
+  "_id": "Cinder_Test_57",
+  "subsystem": "Cinder",
+  "test_case": "Test_57",
+  "log_file": "round_1.combined.formatted.log",
+  "log_file_path": "d:\\Python\\Softwarefaultlocation\\dataProcess\\data\\formatted_test\\fault\\Cinder\\Test_57\\round_1.combined.formatted.log",
+  "total_logs": 10650,
+  "error_logs": 38,
+  "primary_fault_type": "unknown_error",
+  "fault_type_distribution": {
+    "resource_error": 1,
+    "code_exception": 5,
+    "validation_error": 2,
+    "unknown_error": 30
+  },
+  "log_level_distribution": {
+    "DEBUG": 9251,
+    "WARNING": 121,
+    "INFO": 1240,
+    "ERROR": 38
+  },
+  "top_error_modules": [
+    {
+      "module": "nova.compute.manager",
+      "error_count": 35
+    },
+    {
+      "module": "oslo_messaging.rpc.server",
+      "error_count": 2
+    },
+    {
+      "module": "cinder.api.openstack.wsgi",
+      "error_count": 1
+    }
+  ],
+  "time_range": {
+    "start_time": "2018-09-29T08:52:42.830000",
+    "end_time": "2018-09-29T09:02:54.880000"
+  },
+  "processed_time": "2025-12-26T17:07:39.793776",
+  "metadata": {
+    "source": "OpenStack Log",
+    "format_version": "1.0",
+    "processing_script": "process_logs_for_mongodb.py"
+  }
+}

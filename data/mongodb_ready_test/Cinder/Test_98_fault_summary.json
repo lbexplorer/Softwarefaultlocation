@@ -1,0 +1,36 @@
+{
+  "_id": "fault_Cinder_Test_98",
+  "case_id": "Cinder_Test_98",
+  "subsystem": "Cinder",
+  "test_case": "Test_98",
+  "primary_fault_type": "resource_error",
+  "total_fault_entries": 6,
+  "fault_types_count": 1,
+  "fault_details": {
+    "resource_error": {
+      "count": 6,
+      "modules": {
+        "cinder.api.openstack.wsgi": 6
+      },
+      "sample_messages": [
+        {
+          "message": "Exception handling resource: check_volume_filters() takes at least 2 arguments (1 given): TypeError: check_volume_filters() takes at least 2 arguments (1 given)",
+          "timestamp": "2018-09-28T16:28:23.260000",
+          "log_line": 132
+        },
+        {
+          "message": "Exception handling resource: check_volume_filters() takes at least 2 arguments (1 given): TypeError: check_volume_filters() takes at least 2 arguments (1 given)",
+          "timestamp": "2018-09-28T16:28:33.185000",
+          "log_line": 150
+        },
+        {
+          "message": "Exception handling resource: check_volume_filters() takes at least 2 arguments (1 given): TypeError: check_volume_filters() takes at least 2 arguments (1 given)",
+          "timestamp": "2018-09-28T16:28:47.952000",
+          "log_line": 168
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:48.859929"
+}

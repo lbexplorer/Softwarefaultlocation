@@ -1,0 +1,62 @@
+{
+  "_id": "fault_Cinder_Test_122",
+  "case_id": "Cinder_Test_122",
+  "subsystem": "Cinder",
+  "test_case": "Test_122",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 33,
+  "fault_types_count": 2,
+  "fault_details": {
+    "code_exception": {
+      "count": 6,
+      "modules": {
+        "cinder.api.middleware.fault": 1,
+        "nova.compute.manager": 4,
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Caught error: <type 'exceptions.KeyError'> 'readonly': KeyError: 'readonly'",
+          "timestamp": "2018-09-29T10:23:09.010000",
+          "log_line": 213
+        },
+        {
+          "message": "[instance: ca80f9ae-cd9a-457c-a6ac-739a3583e2f1] Failed to attach f706f90e-6054-4a0d-9f47-2788d1db6582 at /dev/vdb: ClientException: The server has either erred or is incapable of performing the requested operation. (HTTP 500) (Request-ID: req-ef8ecd86-703f-4aff-9737-3a36b9780136)",
+          "timestamp": "2018-09-29T10:23:15.829000",
+          "log_line": 10780
+        },
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-09-29T10:23:15.829000",
+          "log_line": 10781
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 27,
+      "modules": {
+        "nova.compute.manager": 27
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 4939, in _attach_volume",
+          "timestamp": "2018-09-29T10:23:15.829000",
+          "log_line": 10782
+        },
+        {
+          "message": "do_driver_attach=True)",
+          "timestamp": "2018-09-29T10:23:15.829000",
+          "log_line": 10783
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/block_device.py\", line 45, in wrapped",
+          "timestamp": "2018-09-29T10:23:15.829000",
+          "log_line": 10784
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:29.645562"
+}

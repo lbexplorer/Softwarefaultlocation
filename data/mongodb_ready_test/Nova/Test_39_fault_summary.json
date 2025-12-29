@@ -1,0 +1,73 @@
+{
+  "_id": "fault_Nova_Test_39",
+  "case_id": "Nova_Test_39",
+  "subsystem": "Nova",
+  "test_case": "Test_39",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 5,
+  "fault_types_count": 4,
+  "fault_details": {
+    "code_exception": {
+      "count": 2,
+      "modules": {
+        "nova.compute.manager": 2
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: ba5caf26-aa09-490e-9548-ec11df6e5e99] Unexpected build failure, not rescheduling build.: TypeError: _build_and_run_instance() takes exactly 12 arguments (11 given)",
+          "timestamp": "2018-06-28T22:05:30.969000",
+          "log_line": 4984
+        },
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-06-28T22:05:30.969000",
+          "log_line": 4985
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 1,
+      "modules": {
+        "nova.compute.manager": 1
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 1109, in _do_build_and_run_instance",
+          "timestamp": "2018-06-28T22:05:30.969000",
+          "log_line": 4986
+        }
+      ],
+      "time_distribution": []
+    },
+    "connection_error": {
+      "count": 1,
+      "modules": {
+        "nova.compute.manager": 1
+      },
+      "sample_messages": [
+        {
+          "message": "self._build_and_run_instance(instance, image, decoded_files, admin_password, requested_networks, security_groups, block_device_mapping, node, limits, filter_properties)",
+          "timestamp": "2018-06-28T22:05:30.969000",
+          "log_line": 4987
+        }
+      ],
+      "time_distribution": []
+    },
+    "other_error": {
+      "count": 1,
+      "modules": {
+        "nova.compute.manager": 1
+      },
+      "sample_messages": [
+        {
+          "message": "TypeError: _build_and_run_instance() takes exactly 12 arguments (11 given)",
+          "timestamp": "2018-06-28T22:05:30.969000",
+          "log_line": 4988
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:57.924489"
+}

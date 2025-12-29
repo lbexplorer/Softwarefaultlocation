@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Nova_Test_108",
+  "case_id": "Nova_Test_108",
+  "subsystem": "Nova",
+  "test_case": "Test_108",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "code_exception": {
+      "count": 1,
+      "modules": {
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Exception during message handling: AttributeError: 'NoneType' object has no attribute 'is_admin'",
+          "timestamp": "2018-06-27T10:24:14.237000",
+          "log_line": 5016
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:31.303482"
+}

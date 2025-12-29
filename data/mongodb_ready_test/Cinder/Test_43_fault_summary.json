@@ -1,0 +1,57 @@
+{
+  "_id": "fault_Cinder_Test_43",
+  "case_id": "Cinder_Test_43",
+  "subsystem": "Cinder",
+  "test_case": "Test_43",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 8,
+  "fault_types_count": 2,
+  "fault_details": {
+    "other_error": {
+      "count": 2,
+      "modules": {
+        "cinder.volume.api": 1,
+        "cinder.scheduler.flows.create_volume": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Volume status must be available to reserve, but the status is error.",
+          "timestamp": "2018-09-28T20:01:04.551000",
+          "log_line": 211
+        },
+        {
+          "message": "Failed to run task cinder.scheduler.flows.create_volume.ScheduleCreateVolumeTask;volume:create: No valid backend was found. Exceeded max scheduling attempts 3 for volume None: NoValidBackend: No valid backend was found. Exceeded max scheduling attempts 3 for volume None",
+          "timestamp": "2018-09-28T19:59:44.747000",
+          "log_line": 292
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 6,
+      "modules": {
+        "cinder.scheduler.filter_scheduler": 3,
+        "oslo_messaging.rpc.server": 3
+      },
+      "sample_messages": [
+        {
+          "message": "Error scheduling None from last vol-service: localhost.localdomain@lvm#lvm : [u'Traceback (most recent call last):\\n', u'  File \"/usr/lib/python2.7/site-packages/taskflow/engines/action_engine/executor.py\", line 53, in _execute_task\\n    result = task.execute(**arguments)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 526, in execute\\n    model_update = self._create_from_image(context, volume, **volume_spec)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 493, in _create_from_image\\n    self._handle_bootable_volume_glance_meta(context, volume, image_id=image_id, image_meta=image_meta)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 247, in _handle_bootable_volume_glance_meta\\n    raise Exception\\n', u'Exception\\n']",
+          "timestamp": "2018-09-28T19:59:17.866000",
+          "log_line": 251
+        },
+        {
+          "message": "Error scheduling None from last vol-service: localhost.localdomain@lvm#lvm : [u'Traceback (most recent call last):\\n', u'  File \"/usr/lib/python2.7/site-packages/taskflow/engines/action_engine/executor.py\", line 53, in _execute_task\\n    result = task.execute(**arguments)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 526, in execute\\n    model_update = self._create_from_image(context, volume, **volume_spec)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 493, in _create_from_image\\n    self._handle_bootable_volume_glance_meta(context, volume, image_id=image_id, image_meta=image_meta)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 247, in _handle_bootable_volume_glance_meta\\n    raise Exception\\n', u'Exception\\n']",
+          "timestamp": "2018-09-28T19:59:30.821000",
+          "log_line": 270
+        },
+        {
+          "message": "Error scheduling None from last vol-service: localhost.localdomain@lvm#lvm : [u'Traceback (most recent call last):\\n', u'  File \"/usr/lib/python2.7/site-packages/taskflow/engines/action_engine/executor.py\", line 53, in _execute_task\\n    result = task.execute(**arguments)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 526, in execute\\n    model_update = self._create_from_image(context, volume, **volume_spec)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 493, in _create_from_image\\n    self._handle_bootable_volume_glance_meta(context, volume, image_id=image_id, image_meta=image_meta)\\n', u'  File \"/usr/lib/python2.7/site-packages/cinder/volume/flows/manager/create_volume.py\", line 247, in _handle_bootable_volume_glance_meta\\n    raise Exception\\n', u'Exception\\n']",
+          "timestamp": "2018-09-28T19:59:44.663000",
+          "log_line": 289
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:37.197978"
+}

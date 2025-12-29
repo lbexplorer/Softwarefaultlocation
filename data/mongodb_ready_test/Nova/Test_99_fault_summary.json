@@ -1,0 +1,74 @@
+{
+  "_id": "fault_Nova_Test_99",
+  "case_id": "Nova_Test_99",
+  "subsystem": "Nova",
+  "test_case": "Test_99",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 9,
+  "fault_types_count": 3,
+  "fault_details": {
+    "code_exception": {
+      "count": 4,
+      "modules": {
+        "nova.compute.manager": 4
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: 32c67ac0-dddd-40cb-952f-202abcb051e3] Unexpected build failure, not rescheduling build.: Exception",
+          "timestamp": "2018-06-30T01:41:20.231000",
+          "log_line": 4906
+        },
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-06-30T01:41:20.231000",
+          "log_line": 4907
+        },
+        {
+          "message": "raise Exception",
+          "timestamp": "2018-06-30T01:41:20.231000",
+          "log_line": 4913
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 4,
+      "modules": {
+        "nova.compute.manager": 4
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 1111, in _do_build_and_run_instance",
+          "timestamp": "2018-06-30T01:41:20.231000",
+          "log_line": 4908
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 1172, in _build_and_run_instance",
+          "timestamp": "2018-06-30T01:41:20.231000",
+          "log_line": 4910
+        },
+        {
+          "message": "self._notify_about_instance_usage(context, instance, 'create.start', extra_usage_info={'image_name': image_name})",
+          "timestamp": "2018-06-30T01:41:20.231000",
+          "log_line": 4911
+        }
+      ],
+      "time_distribution": []
+    },
+    "connection_error": {
+      "count": 1,
+      "modules": {
+        "nova.compute.manager": 1
+      },
+      "sample_messages": [
+        {
+          "message": "self._build_and_run_instance(context, instance, image, decoded_files, admin_password, requested_networks, security_groups, block_device_mapping, node, limits, filter_properties)",
+          "timestamp": "2018-06-30T01:41:20.231000",
+          "log_line": 4909
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:47:09.668577"
+}

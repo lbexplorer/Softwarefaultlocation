@@ -1,0 +1,40 @@
+{
+  "_id": "fault_Nova_Test_130",
+  "case_id": "Nova_Test_130",
+  "subsystem": "Nova",
+  "test_case": "Test_130",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 2,
+  "fault_types_count": 2,
+  "fault_details": {
+    "unknown_error": {
+      "count": 1,
+      "modules": {
+        "nova.compute.manager": 1
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: 96ef4a5a-4d67-4ba5-984a-e040847a6a93] Cannot reboot instance: 'NoneType' object has no attribute 'cache'",
+          "timestamp": "2018-06-30T06:24:58.147000",
+          "log_line": 10677
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 1,
+      "modules": {
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Exception during message handling: AttributeError: 'NoneType' object has no attribute 'cache'",
+          "timestamp": "2018-06-30T06:24:59.855000",
+          "log_line": 10682
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:34.836689"
+}

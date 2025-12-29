@@ -1,0 +1,88 @@
+{
+  "_id": "fault_Nova_Test_195",
+  "case_id": "Nova_Test_195",
+  "subsystem": "Nova",
+  "test_case": "Test_195",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 21,
+  "fault_types_count": 4,
+  "fault_details": {
+    "code_exception": {
+      "count": 2,
+      "modules": {
+        "nova.compute.manager": 2
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: 04d3eb91-f4dd-4d71-8eed-d72556b20c5b] Unexpected build failure, not rescheduling build.: AttributeError: 'NoneType' object has no attribute 'to_dict'",
+          "timestamp": "2018-06-27T22:36:14.563000",
+          "log_line": 4955
+        },
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-06-27T22:36:14.563000",
+          "log_line": 4956
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 16,
+      "modules": {
+        "nova.compute.manager": 16
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 1176, in _do_build_and_run_instance",
+          "timestamp": "2018-06-27T22:36:14.563000",
+          "log_line": 4957
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 1239, in _build_and_run_instance",
+          "timestamp": "2018-06-27T22:36:14.563000",
+          "log_line": 4959
+        },
+        {
+          "message": "self._notify_about_instance_usage(context, instance, 'create.start', extra_usage_info={'image_name': image_name})",
+          "timestamp": "2018-06-27T22:36:14.563000",
+          "log_line": 4960
+        }
+      ],
+      "time_distribution": []
+    },
+    "connection_error": {
+      "count": 2,
+      "modules": {
+        "nova.compute.manager": 2
+      },
+      "sample_messages": [
+        {
+          "message": "self._build_and_run_instance(pycc_corrupt(context), instance, image, decoded_files, admin_password, requested_networks, security_groups, block_device_mapping, node, limits, filter_properties)",
+          "timestamp": "2018-06-27T22:36:14.563000",
+          "log_line": 4958
+        },
+        {
+          "message": "compute_utils.notify_about_instance_usage(self.notifier, context, instance, event_suffix, network_info=network_info, system_metadata=system_metadata, extra_usage_info=extra_usage_info, fault=fault)",
+          "timestamp": "2018-06-27T22:36:14.563000",
+          "log_line": 4962
+        }
+      ],
+      "time_distribution": []
+    },
+    "other_error": {
+      "count": 1,
+      "modules": {
+        "nova.compute.manager": 1
+      },
+      "sample_messages": [
+        {
+          "message": "AttributeError: 'NoneType' object has no attribute 'to_dict'",
+          "timestamp": "2018-06-27T22:36:14.563000",
+          "log_line": 4975
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:46.324602"
+}

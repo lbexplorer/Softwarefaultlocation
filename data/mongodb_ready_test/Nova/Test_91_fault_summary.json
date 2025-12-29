@@ -1,0 +1,123 @@
+{
+  "_id": "fault_Nova_Test_91",
+  "case_id": "Nova_Test_91",
+  "subsystem": "Nova",
+  "test_case": "Test_91",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 33,
+  "fault_types_count": 5,
+  "fault_details": {
+    "connection_error": {
+      "count": 5,
+      "modules": {
+        "root": 1,
+        "nova.compute.manager": 4
+      },
+      "sample_messages": [
+        {
+          "message": "Original exception being dropped: ['Traceback (most recent call last):\\n', '  File \"/usr/lib/python2.7/site-packages/nova/virt/libvirt/driver.py\", line 3065, in _create_domain_and_network\\n    guest = self._create_domain(xml, pause=pause, power_on=power_on, post_xml_callback=post_xml_callback)\\n', '  File \"/usr/lib/python2.7/site-packages/nova/virt/libvirt/driver.py\", line 3015, in _create_domain\\n    guest = libvirt_guest.Guest.create(xml, self._host)\\n', '  File \"/usr/lib/python2.7/site-packages/nova/virt/libvirt/guest.py\", line 129, in create\\n    encodeutils.safe_decode(xml))\\n', '  File \"/usr/lib/python2.7/site-packages/oslo_utils/excutils.py\", line 220, in __exit__\\n    self.force_reraise()\\n', '  File \"/usr/lib/python2.7/site-packages/oslo_utils/excutils.py\", line 196, in force_reraise\\n    six.reraise(self.type_, self.value, self.tb)\\n', '  File \"/usr/lib/python2.7/site-packages/nova/virt/libvirt/guest.py\", line 125, in create\\n    guest = host.write_instance_config(xml)\\n', '  File \"/usr/lib/python2.7/site-packages/nova/virt/libvirt/host.py\", line 836, in write_instance_config\\n    domain = self.get_connection().defineXML(xml)\\n', '  File \"/usr/lib/python2.7/site-packages/eventlet/tpool.py\", line 186, in doit\\n    result = proxy_call(self._autowrap, f, *args, **kwargs)\\n', '  File \"/usr/lib/python2.7/site-packages/eventlet/tpool.py\", line 144, in proxy_call\\n    rv = execute(f, *args, **kwargs)\\n', '  File \"/usr/lib/python2.7/site-packages/eventlet/tpool.py\", line 125, in execute\\n    six.reraise(c, e, tb)\\n', '  File \"/usr/lib/python2.7/site-packages/eventlet/tpool.py\", line 83, in tworker\\n    rv = meth(*args, **kwargs)\\n', '  File \"/usr/lib64/python2.7/site-packages/libvirt.py\", line 3676, in defineXML\\n    if ret is None:raise libvirtError(\\'virDomainDefineXML() failed\\', conn=self)\\n', \"libvirtError: operazione fallita: esiste gi\\xc3\\xa0 un dominio 'instance-00000004' con uuid 92388629-e842-462e-bddc-7e50e9923976\\n\"]: Exception",
+          "timestamp": "2018-06-30T02:02:50.821000",
+          "log_line": 5575
+        },
+        {
+          "message": "self._create_domain_and_network(context, xml, instance, network_info, block_device_info=block_device_info, post_xml_callback=gen_confdrive, destroy_disks_on_failure=True)",
+          "timestamp": "2018-06-30T02:02:50.829000",
+          "log_line": 5583
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/libvirt/driver.py\", line 3078, in _create_domain_and_network",
+          "timestamp": "2018-06-30T02:02:50.829000",
+          "log_line": 5584
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 9,
+      "modules": {
+        "nova.compute.manager": 9
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: 39a10337-b547-4a12-88b8-73e39139d7ac] Instance failed to spawn: Exception",
+          "timestamp": "2018-06-30T02:02:50.829000",
+          "log_line": 5576
+        },
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-06-30T02:02:50.829000",
+          "log_line": 5577
+        },
+        {
+          "message": "raise Exception",
+          "timestamp": "2018-06-30T02:02:50.829000",
+          "log_line": 5589
+        }
+      ],
+      "time_distribution": []
+    },
+    "resource_error": {
+      "count": 3,
+      "modules": {
+        "nova.compute.manager": 3
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 2200, in _build_resources",
+          "timestamp": "2018-06-30T02:02:50.829000",
+          "log_line": 5578
+        },
+        {
+          "message": "yield resources",
+          "timestamp": "2018-06-30T02:02:50.829000",
+          "log_line": 5579
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 2227, in _build_resources",
+          "timestamp": "2018-06-30T02:02:53.224000",
+          "log_line": 5636
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 15,
+      "modules": {
+        "nova.compute.manager": 15
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 2015, in _build_and_run_instance",
+          "timestamp": "2018-06-30T02:02:50.829000",
+          "log_line": 5580
+        },
+        {
+          "message": "block_device_info=block_device_info)",
+          "timestamp": "2018-06-30T02:02:50.829000",
+          "log_line": 5581
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/libvirt/driver.py\", line 1596, in spawn",
+          "timestamp": "2018-06-30T02:02:50.829000",
+          "log_line": 5582
+        }
+      ],
+      "time_distribution": []
+    },
+    "service_error": {
+      "count": 1,
+      "modules": {
+        "nova.compute.manager": 1
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/libvirt/driver.py\", line 3039, in _cleanup_failed_start",
+          "timestamp": "2018-06-30T02:02:50.829000",
+          "log_line": 5586
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:47:08.582668"
+}

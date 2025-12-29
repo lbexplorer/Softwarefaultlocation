@@ -1,0 +1,138 @@
+{
+  "_id": "fault_Neutron_Test_68",
+  "case_id": "Neutron_Test_68",
+  "subsystem": "Neutron",
+  "test_case": "Test_68",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 26,
+  "fault_types_count": 6,
+  "fault_details": {
+    "other_error": {
+      "count": 4,
+      "modules": {
+        "neutron_lib.callbacks.manager": 4
+      },
+      "sample_messages": [
+        {
+          "message": "Error during notification for neutron.api.rpc.agentnotifiers.dhcp_rpc_agent_api.DhcpAgentNotifyAPI._native_event_send_dhcp_notification-3440588 subnet, after_create: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-09-12T23:48:34.747000",
+          "log_line": 4124
+        },
+        {
+          "message": "Error during notification for neutron.api.rpc.agentnotifiers.dhcp_rpc_agent_api.DhcpAgentNotifyAPI._native_event_send_dhcp_notification-3440588 port, after_create: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-09-12T23:49:22.456000",
+          "log_line": 4216
+        },
+        {
+          "message": "Error during notification for neutron.api.rpc.agentnotifiers.dhcp_rpc_agent_api.DhcpAgentNotifyAPI._after_router_interface_created-3440607 router_interface, after_create: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-09-12T23:49:24.064000",
+          "log_line": 4296
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 13,
+      "modules": {
+        "neutron_lib.callbacks.manager": 4,
+        "nova.compute.manager": 9
+      },
+      "sample_messages": [
+        {
+          "message": "for agent in hostable_agents])",
+          "timestamp": "2018-09-12T23:48:34.747000",
+          "log_line": 4145
+        },
+        {
+          "message": "for agent in hostable_agents])",
+          "timestamp": "2018-09-12T23:49:22.456000",
+          "log_line": 4237
+        },
+        {
+          "message": "for agent in hostable_agents])",
+          "timestamp": "2018-09-12T23:49:24.064000",
+          "log_line": 4315
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 4,
+      "modules": {
+        "nova.compute.manager": 3,
+        "nova.scheduler.utils": 1
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: b3b54195-8d73-4e14-a182-fec9cf149910] Instance failed to spawn: NovaException: Unsupported VIF type unbound convert '_nova_to_osvif_vif_unbound'",
+          "timestamp": "2018-09-12T23:50:18.635000",
+          "log_line": 5376
+        },
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-09-12T23:50:18.635000",
+          "log_line": 5377
+        },
+        {
+          "message": "NovaException: Unsupported VIF type unbound convert '_nova_to_osvif_vif_unbound'",
+          "timestamp": "2018-09-12T23:50:18.635000",
+          "log_line": 5392
+        }
+      ],
+      "time_distribution": []
+    },
+    "resource_error": {
+      "count": 2,
+      "modules": {
+        "nova.compute.manager": 2
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 2200, in _build_resources",
+          "timestamp": "2018-09-12T23:50:18.635000",
+          "log_line": 5378
+        },
+        {
+          "message": "yield resources",
+          "timestamp": "2018-09-12T23:50:18.635000",
+          "log_line": 5379
+        }
+      ],
+      "time_distribution": []
+    },
+    "configuration_error": {
+      "count": 2,
+      "modules": {
+        "nova.compute.manager": 2
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/libvirt/driver.py\", line 5035, in _get_guest_config",
+          "timestamp": "2018-09-12T23:50:18.635000",
+          "log_line": 5386
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/libvirt/vif.py\", line 554, in get_config",
+          "timestamp": "2018-09-12T23:50:18.635000",
+          "log_line": 5388
+        }
+      ],
+      "time_distribution": []
+    },
+    "connection_error": {
+      "count": 1,
+      "modules": {
+        "nova.compute.manager": 1
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/network/os_vif_util.py\", line 486, in nova_to_osvif_vif",
+          "timestamp": "2018-09-12T23:50:18.635000",
+          "log_line": 5390
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:08:24.250627"
+}

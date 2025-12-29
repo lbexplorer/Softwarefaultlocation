@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Neutron_Test_26",
+  "case_id": "Neutron_Test_26",
+  "subsystem": "Neutron",
+  "test_case": "Test_26",
+  "primary_fault_type": "connection_error",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "connection_error": {
+      "count": 1,
+      "modules": {
+        "neutron.pecan_wsgi.hooks.translation": 1
+      },
+      "sample_messages": [
+        {
+          "message": "DELETE failed.: CallbackFailure: Callback neutron.services.segments.db._delete_segments_for_network--9223363287365849016 failed with \"Callback neutron.plugins.ml2.plugin.Ml2Plugin._handle_segment_change-1368440 failed with \"\"\"",
+          "timestamp": "2018-09-13T16:16:31.172000",
+          "log_line": 7998
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:08:17.142843"
+}

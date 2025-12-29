@@ -1,0 +1,32 @@
+{
+  "_id": "fault_Nova_Test_114",
+  "case_id": "Nova_Test_114",
+  "subsystem": "Nova",
+  "test_case": "Test_114",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 2,
+  "fault_types_count": 1,
+  "fault_details": {
+    "code_exception": {
+      "count": 2,
+      "modules": {
+        "nova.compute.manager": 1,
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: d72831be-d139-4ee8-b3af-08db8a5332a9] Cannot reboot instance: Unexpected error while running command.",
+          "timestamp": "2018-06-30T14:46:42.555000",
+          "log_line": 10648
+        },
+        {
+          "message": "Exception during message handling: ProcessExecutionError: Unexpected error while running command.",
+          "timestamp": "2018-06-30T14:46:43.733000",
+          "log_line": 10661
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:32.249139"
+}

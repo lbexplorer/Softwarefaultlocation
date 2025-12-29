@@ -1,0 +1,94 @@
+{
+  "_id": "fault_Cinder_Test_89",
+  "case_id": "Cinder_Test_89",
+  "subsystem": "Cinder",
+  "test_case": "Test_89",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 39,
+  "fault_types_count": 4,
+  "fault_details": {
+    "resource_error": {
+      "count": 1,
+      "modules": {
+        "cinder.api.openstack.wsgi": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Exception handling resource: notify_about_volume_usage() takes at least 3 arguments (4 given)",
+          "timestamp": "2018-09-29T13:30:30.829000",
+          "log_line": 215
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 6,
+      "modules": {
+        "oslo_messaging.rpc.server": 3,
+        "nova.compute.manager": 3
+      },
+      "sample_messages": [
+        {
+          "message": "Exception during message handling: TypeError: notify_about_volume_usage() takes at least 3 arguments (4 given)",
+          "timestamp": "2018-09-29T13:30:30.802000",
+          "log_line": 702
+        },
+        {
+          "message": "Exception during message handling: TypeError: notify_about_volume_usage() takes at least 3 arguments (4 given)",
+          "timestamp": "2018-09-29T13:33:27.066000",
+          "log_line": 771
+        },
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-09-29T13:30:35.787000",
+          "log_line": 9715
+        }
+      ],
+      "time_distribution": []
+    },
+    "validation_error": {
+      "count": 2,
+      "modules": {
+        "nova.compute.manager": 2
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: f34e98eb-b8d1-4e71-8a9c-dc67fe3849a3] Failed to attach 499b7827-d9d6-40a7-bb94-324761a823a3 at /dev/vdb: InvalidInput: Invalid input received: The server could not comply with the request since it is either malformed or otherwise incorrect. (HTTP 400) (Request-ID: req-15615d92-f7ee-44dc-ab5d-53f399605336)",
+          "timestamp": "2018-09-29T13:30:35.787000",
+          "log_line": 9714
+        },
+        {
+          "message": "InvalidInput: Invalid input received: The server could not comply with the request since it is either malformed or otherwise incorrect. (HTTP 400) (Request-ID: req-15615d92-f7ee-44dc-ab5d-53f399605336)",
+          "timestamp": "2018-09-29T13:30:35.787000",
+          "log_line": 9748
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 30,
+      "modules": {
+        "nova.compute.manager": 30
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 4939, in _attach_volume",
+          "timestamp": "2018-09-29T13:30:35.787000",
+          "log_line": 9716
+        },
+        {
+          "message": "do_driver_attach=True)",
+          "timestamp": "2018-09-29T13:30:35.787000",
+          "log_line": 9717
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/block_device.py\", line 45, in wrapped",
+          "timestamp": "2018-09-29T13:30:35.787000",
+          "log_line": 9718
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:46.982861"
+}

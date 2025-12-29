@@ -1,0 +1,135 @@
+{
+  "_id": "fault_Nova_Test_63",
+  "case_id": "Nova_Test_63",
+  "subsystem": "Nova",
+  "test_case": "Test_63",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 80,
+  "fault_types_count": 5,
+  "fault_details": {
+    "code_exception": {
+      "count": 17,
+      "modules": {
+        "nova.api.openstack.extensions": 9,
+        "nova.compute.manager": 7,
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Unexpected exception in API method: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-06-28T17:49:59.761000",
+          "log_line": 3785
+        },
+        {
+          "message": "Unexpected exception in API method: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-06-28T17:50:09.811000",
+          "log_line": 3823
+        },
+        {
+          "message": "Unexpected exception in API method: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-06-28T17:50:17.463000",
+          "log_line": 3852
+        }
+      ],
+      "time_distribution": []
+    },
+    "connection_error": {
+      "count": 18,
+      "modules": {
+        "nova.compute.manager": 17,
+        "root": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Instance failed network setup after 1 attempt(s): TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-06-28T17:49:57.889000",
+          "log_line": 4299
+        },
+        {
+          "message": "'admin_pass=<SANITIZED>)') % (self.network_info, self.files)",
+          "timestamp": "2018-06-28T17:49:57.924000",
+          "log_line": 4324
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/network/model.py\", line 569, in __repr__",
+          "timestamp": "2018-06-28T17:49:57.924000",
+          "log_line": 4325
+        }
+      ],
+      "time_distribution": []
+    },
+    "other_error": {
+      "count": 3,
+      "modules": {
+        "nova.compute.manager": 3
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: 071f01a3-1f27-4a26-aaec-b12423ffa7aa] Instance failed to spawn: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-06-28T17:49:57.924000",
+          "log_line": 4309
+        },
+        {
+          "message": "TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-06-28T17:49:57.924000",
+          "log_line": 4347
+        },
+        {
+          "message": "TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-06-28T17:49:59.129000",
+          "log_line": 4429
+        }
+      ],
+      "time_distribution": []
+    },
+    "resource_error": {
+      "count": 3,
+      "modules": {
+        "nova.compute.manager": 3
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 2200, in _build_resources",
+          "timestamp": "2018-06-28T17:49:57.924000",
+          "log_line": 4311
+        },
+        {
+          "message": "yield resources",
+          "timestamp": "2018-06-28T17:49:57.924000",
+          "log_line": 4312
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 2227, in _build_resources",
+          "timestamp": "2018-06-28T17:49:59.003000",
+          "log_line": 4412
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 39,
+      "modules": {
+        "nova.compute.manager": 39
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 2015, in _build_and_run_instance",
+          "timestamp": "2018-06-28T17:49:57.924000",
+          "log_line": 4313
+        },
+        {
+          "message": "block_device_info=block_device_info)",
+          "timestamp": "2018-06-28T17:49:57.924000",
+          "log_line": 4314
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/libvirt/driver.py\", line 2891, in spawn",
+          "timestamp": "2018-06-28T17:49:57.924000",
+          "log_line": 4315
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:47:03.356505"
+}

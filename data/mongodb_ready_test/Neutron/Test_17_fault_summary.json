@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Neutron_Test_17",
+  "case_id": "Neutron_Test_17",
+  "subsystem": "Neutron",
+  "test_case": "Test_17",
+  "primary_fault_type": "other_error",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "other_error": {
+      "count": 1,
+      "modules": {
+        "neutron.pecan_wsgi.hooks.translation": 1
+      },
+      "sample_messages": [
+        {
+          "message": "GET failed.: UnicodeDecodeError: 'utf8' codec can't decode byte 0xe5 in position 1: invalid continuation byte",
+          "timestamp": "2018-09-14T00:21:34.480000",
+          "log_line": 1067
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:08:16.254402"
+}

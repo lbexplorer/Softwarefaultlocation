@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Neutron_Test_121",
+  "case_id": "Neutron_Test_121",
+  "subsystem": "Neutron",
+  "test_case": "Test_121",
+  "primary_fault_type": "connection_error",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "connection_error": {
+      "count": 1,
+      "modules": {
+        "neutron.pecan_wsgi.hooks.translation": 1
+      },
+      "sample_messages": [
+        {
+          "message": "POST failed.: TypeError: _process_network_port_security_create() takes exactly 4 arguments (3 given)",
+          "timestamp": "2018-09-14T08:26:46.738000",
+          "log_line": 1132
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:08:14.777267"
+}

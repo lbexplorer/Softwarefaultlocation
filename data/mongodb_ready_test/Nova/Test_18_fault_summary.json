@@ -1,0 +1,36 @@
+{
+  "_id": "fault_Nova_Test_18",
+  "case_id": "Nova_Test_18",
+  "subsystem": "Nova",
+  "test_case": "Test_18",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 10,
+  "fault_types_count": 1,
+  "fault_details": {
+    "code_exception": {
+      "count": 10,
+      "modules": {
+        "nova.api.openstack.extensions": 10
+      },
+      "sample_messages": [
+        {
+          "message": "Unexpected exception in API method: TypeError: cache_db_instances() takes exactly 2 arguments (1 given)",
+          "timestamp": "2018-06-27T23:26:20.726000",
+          "log_line": 4140
+        },
+        {
+          "message": "Unexpected exception in API method: TypeError: cache_db_instances() takes exactly 2 arguments (1 given)",
+          "timestamp": "2018-06-27T23:26:23.416000",
+          "log_line": 4167
+        },
+        {
+          "message": "Unexpected exception in API method: TypeError: cache_db_instances() takes exactly 2 arguments (1 given)",
+          "timestamp": "2018-06-27T23:26:29.871000",
+          "log_line": 4209
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:43.626499"
+}

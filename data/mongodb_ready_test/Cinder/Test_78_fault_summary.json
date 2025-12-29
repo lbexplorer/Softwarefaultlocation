@@ -1,0 +1,51 @@
+{
+  "_id": "fault_Cinder_Test_78",
+  "case_id": "Cinder_Test_78",
+  "subsystem": "Cinder",
+  "test_case": "Test_78",
+  "primary_fault_type": "other_error",
+  "total_fault_entries": 4,
+  "fault_types_count": 2,
+  "fault_details": {
+    "other_error": {
+      "count": 3,
+      "modules": {
+        "cinder.volume.api": 1,
+        "cinder.volume.flows.manager.create_volume": 2
+      },
+      "sample_messages": [
+        {
+          "message": "Volume status must be available to reserve, but the status is error.",
+          "timestamp": "2018-09-28T18:31:53.098000",
+          "log_line": 203
+        },
+        {
+          "message": "Failed to copy image 1c82b2e1-7f4c-497b-9403-91242e01275b to volume: f5ffdbb5-0999-409f-b172-c8ad7f9303ed: AttributeError: 'NoneType' object has no attribute 'auth_token'",
+          "timestamp": "2018-09-28T18:30:13.942000",
+          "log_line": 430
+        },
+        {
+          "message": "Volume f5ffdbb5-0999-409f-b172-c8ad7f9303ed: create failed",
+          "timestamp": "2018-09-28T18:30:14.079000",
+          "log_line": 484
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 1,
+      "modules": {
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Exception during message handling: ImageCopyFailure: Failed to copy image to volume: 'NoneType' object has no attribute 'auth_token'",
+          "timestamp": "2018-09-28T18:30:14.115000",
+          "log_line": 489
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:44.581530"
+}

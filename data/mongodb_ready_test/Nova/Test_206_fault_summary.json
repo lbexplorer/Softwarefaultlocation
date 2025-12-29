@@ -1,0 +1,77 @@
+{
+  "_id": "fault_Nova_Test_206",
+  "case_id": "Nova_Test_206",
+  "subsystem": "Nova",
+  "test_case": "Test_206",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 21,
+  "fault_types_count": 3,
+  "fault_details": {
+    "code_exception": {
+      "count": 9,
+      "modules": {
+        "nova.virt.block_device": 4,
+        "nova.compute.manager": 4,
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: da5b05ae-64c7-4bec-b0ec-6d094e21a58c] Driver failed to attach volume 5bdd9651-49cf-414e-aad5-f260baebf9b8 at /dev/vdb: Exception",
+          "timestamp": "2018-07-02T20:31:16.284000",
+          "log_line": 9887
+        },
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-07-02T20:31:16.284000",
+          "log_line": 9888
+        },
+        {
+          "message": "raise Exception",
+          "timestamp": "2018-07-02T20:31:16.284000",
+          "log_line": 9890
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 11,
+      "modules": {
+        "nova.virt.block_device": 1,
+        "nova.compute.manager": 10
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/block_device.py\", line 231, in attach",
+          "timestamp": "2018-07-02T20:31:16.284000",
+          "log_line": 9889
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 4939, in _attach_volume",
+          "timestamp": "2018-07-02T20:31:21.049000",
+          "log_line": 9901
+        },
+        {
+          "message": "do_driver_attach=True)",
+          "timestamp": "2018-07-02T20:31:21.049000",
+          "log_line": 9902
+        }
+      ],
+      "time_distribution": []
+    },
+    "connection_error": {
+      "count": 1,
+      "modules": {
+        "nova.compute.manager": 1
+      },
+      "sample_messages": [
+        {
+          "message": "volume_api.terminate_connection(context, volume_id, connector)",
+          "timestamp": "2018-07-02T20:31:21.049000",
+          "log_line": 9906
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:48.568869"
+}

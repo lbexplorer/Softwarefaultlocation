@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Cinder_Test_60",
+  "case_id": "Cinder_Test_60",
+  "subsystem": "Cinder",
+  "test_case": "Test_60",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "unknown_error": {
+      "count": 1,
+      "modules": {
+        "cinder.volume.api": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Volume status must be available to reserve, but the status is creating.",
+          "timestamp": "2018-09-28T16:35:32.010000",
+          "log_line": 207
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:40.793782"
+}

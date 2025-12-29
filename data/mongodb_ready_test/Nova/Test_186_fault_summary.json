@@ -1,0 +1,50 @@
+{
+  "_id": "fault_Nova_Test_186",
+  "case_id": "Nova_Test_186",
+  "subsystem": "Nova",
+  "test_case": "Test_186",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 8,
+  "fault_types_count": 2,
+  "fault_details": {
+    "code_exception": {
+      "count": 7,
+      "modules": {
+        "nova.api.openstack.extensions": 7
+      },
+      "sample_messages": [
+        {
+          "message": "Unexpected exception in API method: TypeError: 'NoneType' object has no attribute '__getitem__'",
+          "timestamp": "2018-06-27T05:05:16.048000",
+          "log_line": 4542
+        },
+        {
+          "message": "Unexpected exception in API method: TypeError: 'NoneType' object has no attribute '__getitem__'",
+          "timestamp": "2018-06-27T05:05:25.487000",
+          "log_line": 4586
+        },
+        {
+          "message": "Unexpected exception in API method: TypeError: 'NoneType' object has no attribute '__getitem__'",
+          "timestamp": "2018-06-27T05:05:39.867000",
+          "log_line": 4635
+        }
+      ],
+      "time_distribution": []
+    },
+    "resource_error": {
+      "count": 1,
+      "modules": {
+        "nova.compute.manager": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Error updating resources for node localhost.localdomain.: TypeError: 'NoneType' object has no attribute '__getitem__'",
+          "timestamp": "2018-06-27T05:05:11.426000",
+          "log_line": 5082
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:44.763332"
+}

@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Nova_Test_157",
+  "case_id": "Nova_Test_157",
+  "subsystem": "Nova",
+  "test_case": "Test_157",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "code_exception": {
+      "count": 1,
+      "modules": {
+        "nova.api.openstack.extensions": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Unexpected exception in API method: ObjectActionError: Azione dell'oggetto obj_load_attr non riuscita perch\\xe9: attribute task_state not lazy-loadable",
+          "timestamp": "2018-06-26T10:27:37.827000",
+          "log_line": 2976
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:40.031566"
+}

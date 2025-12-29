@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Neutron_Test_3",
+  "case_id": "Neutron_Test_3",
+  "subsystem": "Neutron",
+  "test_case": "Test_3",
+  "primary_fault_type": "connection_error",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "connection_error": {
+      "count": 1,
+      "modules": {
+        "neutron.pecan_wsgi.hooks.translation": 1
+      },
+      "sample_messages": [
+        {
+          "message": "POST failed.: TypeError: _validate_network_subnetpools() takes exactly 4 arguments (3 given)",
+          "timestamp": "2018-09-13T19:15:45.261000",
+          "log_line": 1334
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:08:17.373414"
+}

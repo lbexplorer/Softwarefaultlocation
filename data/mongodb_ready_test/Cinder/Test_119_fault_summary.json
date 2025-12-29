@@ -1,0 +1,94 @@
+{
+  "_id": "fault_Cinder_Test_119",
+  "case_id": "Cinder_Test_119",
+  "subsystem": "Cinder",
+  "test_case": "Test_119",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 38,
+  "fault_types_count": 4,
+  "fault_details": {
+    "resource_error": {
+      "count": 1,
+      "modules": {
+        "cinder.api.openstack.wsgi": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Exception handling resource: 'NoneType' object is not iterable",
+          "timestamp": "2018-09-29T06:18:11.058000",
+          "log_line": 211
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 5,
+      "modules": {
+        "oslo_messaging.rpc.server": 2,
+        "nova.compute.manager": 3
+      },
+      "sample_messages": [
+        {
+          "message": "Exception during message handling: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-09-29T06:18:11.042000",
+          "log_line": 731
+        },
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-09-29T06:18:17.411000",
+          "log_line": 10428
+        },
+        {
+          "message": "_reraise(exception.InvalidInput(reason=err_msg))",
+          "timestamp": "2018-09-29T06:18:17.411000",
+          "log_line": 10442
+        }
+      ],
+      "time_distribution": []
+    },
+    "validation_error": {
+      "count": 2,
+      "modules": {
+        "nova.compute.manager": 2
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: 0d8a0fae-cbcc-4b11-adbc-03686168a377] Failed to attach f2a289f2-714f-4d75-8bc6-059d5c801822 at /dev/vdb: InvalidInput: Invalid input received: The server could not comply with the request since it is either malformed or otherwise incorrect. (HTTP 400) (Request-ID: req-63975307-ffdd-42dc-9310-2e3e7ed8a60b)",
+          "timestamp": "2018-09-29T06:18:17.411000",
+          "log_line": 10427
+        },
+        {
+          "message": "InvalidInput: Invalid input received: The server could not comply with the request since it is either malformed or otherwise incorrect. (HTTP 400) (Request-ID: req-63975307-ffdd-42dc-9310-2e3e7ed8a60b)",
+          "timestamp": "2018-09-29T06:18:17.411000",
+          "log_line": 10461
+        }
+      ],
+      "time_distribution": []
+    },
+    "unknown_error": {
+      "count": 30,
+      "modules": {
+        "nova.compute.manager": 30
+      },
+      "sample_messages": [
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/compute/manager.py\", line 4939, in _attach_volume",
+          "timestamp": "2018-09-29T06:18:17.411000",
+          "log_line": 10429
+        },
+        {
+          "message": "do_driver_attach=True)",
+          "timestamp": "2018-09-29T06:18:17.411000",
+          "log_line": 10430
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/block_device.py\", line 45, in wrapped",
+          "timestamp": "2018-09-29T06:18:17.411000",
+          "log_line": 10431
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:28.855860"
+}

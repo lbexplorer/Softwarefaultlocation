@@ -1,0 +1,53 @@
+{
+  "_id": "Neutron_Test_76",
+  "subsystem": "Neutron",
+  "test_case": "Test_76",
+  "log_file": "round_1.combined.formatted.log",
+  "log_file_path": "d:\\Python\\Softwarefaultlocation\\dataProcess\\data\\formatted_test\\fault\\Neutron\\Test_76\\round_1.combined.formatted.log",
+  "total_logs": 5833,
+  "error_logs": 42,
+  "primary_fault_type": "unknown_error",
+  "fault_type_distribution": {
+    "other_error": 6,
+    "service_error": 1,
+    "code_exception": 2,
+    "resource_error": 2,
+    "unknown_error": 26,
+    "connection_error": 3,
+    "configuration_error": 2
+  },
+  "log_level_distribution": {
+    "DEBUG": 5119,
+    "WARNING": 67,
+    "INFO": 605,
+    "ERROR": 42
+  },
+  "top_error_modules": [
+    {
+      "module": "nova.compute.manager",
+      "error_count": 39
+    },
+    {
+      "module": "nova.virt.libvirt.guest",
+      "error_count": 1
+    },
+    {
+      "module": "nova.virt.libvirt.driver",
+      "error_count": 1
+    },
+    {
+      "module": "nova.scheduler.utils",
+      "error_count": 1
+    }
+  ],
+  "time_range": {
+    "start_time": "2018-09-13T22:32:48.511000",
+    "end_time": "2018-09-13T22:38:52.445000"
+  },
+  "processed_time": "2025-12-26T17:08:25.487766",
+  "metadata": {
+    "source": "OpenStack Log",
+    "format_version": "1.0",
+    "processing_script": "process_logs_for_mongodb.py"
+  }
+}

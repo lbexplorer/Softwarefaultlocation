@@ -1,0 +1,60 @@
+{
+  "_id": "fault_Nova_Test_229",
+  "case_id": "Nova_Test_229",
+  "subsystem": "Nova",
+  "test_case": "Test_229",
+  "primary_fault_type": "other_error",
+  "total_fault_entries": 4,
+  "fault_types_count": 3,
+  "fault_details": {
+    "other_error": {
+      "count": 2,
+      "modules": {
+        "nova.virt.libvirt.guest": 1,
+        "nova.compute.manager": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Error launching a defined domain with XML: <domain type='qemu'>",
+          "timestamp": "2018-06-26T07:36:26.613000",
+          "log_line": 10176
+        },
+        {
+          "message": "[instance: 2644a2ac-149c-402b-ac17-cc47388c6b2f] Cannot reboot instance: Cannot access storage file '/dev/sdd': File o directory non esistente: libvirtError: Cannot access storage file '/dev/sdd': File o directory non esistente",
+          "timestamp": "2018-06-26T07:36:26.823000",
+          "log_line": 10332
+        }
+      ],
+      "time_distribution": []
+    },
+    "service_error": {
+      "count": 1,
+      "modules": {
+        "nova.virt.libvirt.driver": 1
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: 2644a2ac-149c-402b-ac17-cc47388c6b2f] Failed to start libvirt guest: libvirtError: Cannot access storage file '/dev/sdd': File o directory non esistente",
+          "timestamp": "2018-06-26T07:36:26.615000",
+          "log_line": 10286
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 1,
+      "modules": {
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Exception during message handling: libvirtError: Cannot access storage file '/dev/sdd': File o directory non esistente",
+          "timestamp": "2018-06-26T07:36:27.956000",
+          "log_line": 10339
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:53.975743"
+}

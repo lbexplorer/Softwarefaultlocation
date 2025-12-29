@@ -1,0 +1,32 @@
+{
+  "_id": "fault_Nova_Test_10",
+  "case_id": "Nova_Test_10",
+  "subsystem": "Nova",
+  "test_case": "Test_10",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 2,
+  "fault_types_count": 1,
+  "fault_details": {
+    "code_exception": {
+      "count": 2,
+      "modules": {
+        "nova.api.openstack.extensions": 1,
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Unexpected exception in API method: AttributeError: 'NoneType' object has no attribute 'device_name'",
+          "timestamp": "2018-06-28T05:26:06.806000",
+          "log_line": 5810
+        },
+        {
+          "message": "Exception during message handling: AttributeError: 'NoneType' object has no attribute 'no_device'",
+          "timestamp": "2018-06-28T05:26:06.910000",
+          "log_line": 6279
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:29.636773"
+}

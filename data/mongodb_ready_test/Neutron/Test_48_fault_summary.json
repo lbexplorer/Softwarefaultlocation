@@ -1,0 +1,40 @@
+{
+  "_id": "fault_Neutron_Test_48",
+  "case_id": "Neutron_Test_48",
+  "subsystem": "Neutron",
+  "test_case": "Test_48",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 2,
+  "fault_types_count": 2,
+  "fault_details": {
+    "code_exception": {
+      "count": 1,
+      "modules": {
+        "neutron_lib.callbacks.manager": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Error during notification for neutron.api.rpc.agentnotifiers.dhcp_rpc_agent_api.DhcpAgentNotifyAPI._native_event_send_dhcp_notification-663215 subnet, after_create: Exception",
+          "timestamp": "2018-09-13T18:02:00.818000",
+          "log_line": 1427
+        }
+      ],
+      "time_distribution": []
+    },
+    "resource_error": {
+      "count": 1,
+      "modules": {
+        "neutron.api.v2.resource": 1
+      },
+      "sample_messages": [
+        {
+          "message": "add_router_interface failed: No details.: Exception",
+          "timestamp": "2018-09-13T18:02:35.103000",
+          "log_line": 1553
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:08:20.771922"
+}

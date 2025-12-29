@@ -1,0 +1,52 @@
+{
+  "_id": "fault_Cinder_Test_91",
+  "case_id": "Cinder_Test_91",
+  "subsystem": "Cinder",
+  "test_case": "Test_91",
+  "primary_fault_type": "other_error",
+  "total_fault_entries": 4,
+  "fault_types_count": 2,
+  "fault_details": {
+    "other_error": {
+      "count": 2,
+      "modules": {
+        "cinder.volume.api": 1,
+        "cinder.volume.flows.manager.create_volume": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Volume status must be available to reserve, but the status is error.",
+          "timestamp": "2018-09-28T20:10:42.404000",
+          "log_line": 215
+        },
+        {
+          "message": "Volume 3f574dfd-7f86-4cb4-95e9-e57d1e818413: create failed",
+          "timestamp": "2018-09-28T20:09:09.662000",
+          "log_line": 484
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 2,
+      "modules": {
+        "cinder.volume.flows.manager.create_volume": 1,
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Failed to copy image 6886903c-4eba-437f-8b96-28ae488f387f to volume: 3f574dfd-7f86-4cb4-95e9-e57d1e818413: ProcessExecutionError: Unexpected error while running command.",
+          "timestamp": "2018-09-28T20:09:09.508000",
+          "log_line": 425
+        },
+        {
+          "message": "Exception during message handling: ImageCopyFailure: Failed to copy image to volume: qemu-img: Could not open '/var/lib/cinder/conversion/tmpJnXDsLlocalhost.localdomain@lvm': Image is not in qcow2 format",
+          "timestamp": "2018-09-28T20:09:09.721000",
+          "log_line": 489
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:07:47.630420"
+}

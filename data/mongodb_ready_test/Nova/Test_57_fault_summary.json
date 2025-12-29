@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Nova_Test_57",
+  "case_id": "Nova_Test_57",
+  "subsystem": "Nova",
+  "test_case": "Test_57",
+  "primary_fault_type": "resource_error",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "resource_error": {
+      "count": 1,
+      "modules": {
+        "nova.api.openstack.wsgi": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Exception handling resource: 'NoneType' object is not iterable: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-07-03T17:13:27.801000",
+          "log_line": 2929
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:47:01.997171"
+}

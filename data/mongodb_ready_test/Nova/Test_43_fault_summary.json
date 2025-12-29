@@ -1,0 +1,109 @@
+{
+  "_id": "fault_Nova_Test_43",
+  "case_id": "Nova_Test_43",
+  "subsystem": "Nova",
+  "test_case": "Test_43",
+  "primary_fault_type": "unknown_error",
+  "total_fault_entries": 31,
+  "fault_types_count": 4,
+  "fault_details": {
+    "unknown_error": {
+      "count": 22,
+      "modules": {
+        "ovsdbapp.backend.ovs_idl.vlog": 2,
+        "nova.virt.block_device": 5,
+        "nova.compute.manager": 15
+      },
+      "sample_messages": [
+        {
+          "message": "tcp:127.0.0.1:6640: no response to inactivity probe after 5 seconds, disconnecting",
+          "timestamp": "2018-06-27T02:04:02.225000",
+          "log_line": 4088
+        },
+        {
+          "message": "tcp:127.0.0.1:6640: no response to inactivity probe after 5.02 seconds, disconnecting",
+          "timestamp": "2018-06-27T02:04:00.639000",
+          "log_line": 4514
+        },
+        {
+          "message": "File \"/usr/lib/python2.7/site-packages/nova/virt/block_device.py\", line 393, in attach",
+          "timestamp": "2018-06-27T02:00:49.064000",
+          "log_line": 10151
+        }
+      ],
+      "time_distribution": []
+    },
+    "other_error": {
+      "count": 4,
+      "modules": {
+        "nova.virt.block_device": 2,
+        "nova.compute.manager": 2
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: 7e8de6fd-ec51-42fc-b2e3-6ac37c6111ba] Driver failed to attach volume bfd72828-ea61-474f-beca-ff7f4846a968 at /dev/vdb: TypeError: connect_volume() takes exactly 4 arguments (3 given)",
+          "timestamp": "2018-06-27T02:00:49.064000",
+          "log_line": 10149
+        },
+        {
+          "message": "TypeError: connect_volume() takes exactly 4 arguments (3 given)",
+          "timestamp": "2018-06-27T02:00:49.064000",
+          "log_line": 10157
+        },
+        {
+          "message": "[instance: 7e8de6fd-ec51-42fc-b2e3-6ac37c6111ba] Failed to attach bfd72828-ea61-474f-beca-ff7f4846a968 at /dev/vdb: TypeError: connect_volume() takes exactly 4 arguments (3 given)",
+          "timestamp": "2018-06-27T02:00:53.553000",
+          "log_line": 10165
+        }
+      ],
+      "time_distribution": []
+    },
+    "code_exception": {
+      "count": 3,
+      "modules": {
+        "nova.virt.block_device": 1,
+        "nova.compute.manager": 1,
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-06-27T02:00:49.064000",
+          "log_line": 10150
+        },
+        {
+          "message": "Traceback (most recent call last):",
+          "timestamp": "2018-06-27T02:00:53.553000",
+          "log_line": 10166
+        },
+        {
+          "message": "Exception during message handling: TypeError: connect_volume() takes exactly 4 arguments (3 given)",
+          "timestamp": "2018-06-27T02:00:53.900000",
+          "log_line": 10193
+        }
+      ],
+      "time_distribution": []
+    },
+    "connection_error": {
+      "count": 2,
+      "modules": {
+        "nova.virt.block_device": 1,
+        "nova.compute.manager": 1
+      },
+      "sample_messages": [
+        {
+          "message": "self._connect_volume(connection_info, disk_info, instance)",
+          "timestamp": "2018-06-27T02:00:49.064000",
+          "log_line": 10154
+        },
+        {
+          "message": "self._connect_volume(connection_info, disk_info, instance)",
+          "timestamp": "2018-06-27T02:00:53.553000",
+          "log_line": 10180
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:59.015131"
+}

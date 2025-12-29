@@ -1,0 +1,11 @@
+{
+  "_id": "fault_Cinder_Test_1",
+  "case_id": "Cinder_Test_1",
+  "subsystem": "Cinder",
+  "test_case": "Test_1",
+  "primary_fault_type": "no_error",
+  "total_fault_entries": 0,
+  "fault_types_count": 0,
+  "fault_details": {},
+  "processed_time": "2025-12-26T17:07:24.029829"
+}

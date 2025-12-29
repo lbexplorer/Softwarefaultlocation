@@ -1,0 +1,50 @@
+{
+  "_id": "Neutron_Test_37",
+  "subsystem": "Neutron",
+  "test_case": "Test_37",
+  "log_file": "round_1.combined.formatted.log",
+  "log_file_path": "d:\\Python\\Softwarefaultlocation\\dataProcess\\data\\formatted_test\\fault\\Neutron\\Test_37\\round_1.combined.formatted.log",
+  "total_logs": 23523,
+  "error_logs": 6,
+  "primary_fault_type": "connection_error",
+  "fault_type_distribution": {
+    "connection_error": 2,
+    "service_error": 2,
+    "code_exception": 2
+  },
+  "log_level_distribution": {
+    "DEBUG": 21770,
+    "WARNING": 329,
+    "INFO": 1417,
+    "ERROR": 6,
+    "CRITICAL": 1
+  },
+  "top_error_modules": [
+    {
+      "module": "neutron.agent.dhcp.agent",
+      "error_count": 2
+    },
+    {
+      "module": "oslo_messaging.rpc.server",
+      "error_count": 2
+    },
+    {
+      "module": "keystonemiddleware.auth_token",
+      "error_count": 1
+    },
+    {
+      "module": "nova.api.metadata.handler",
+      "error_count": 1
+    }
+  ],
+  "time_range": {
+    "start_time": "2018-09-13T03:44:03.188000",
+    "end_time": "2018-09-13T04:02:30.255000"
+  },
+  "processed_time": "2025-12-26T17:08:18.647136",
+  "metadata": {
+    "source": "OpenStack Log",
+    "format_version": "1.0",
+    "processing_script": "process_logs_for_mongodb.py"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Nova_Test_25",
+  "case_id": "Nova_Test_25",
+  "subsystem": "Nova",
+  "test_case": "Test_25",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "code_exception": {
+      "count": 1,
+      "modules": {
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Exception during message handling: TypeError: build_and_run_instance() takes at least 7 arguments (13 given)",
+          "timestamp": "2018-06-28T00:58:57.371000",
+          "log_line": 5134
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:55.015250"
+}

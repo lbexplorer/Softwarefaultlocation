@@ -1,0 +1,36 @@
+{
+  "_id": "fault_Nova_Test_166",
+  "case_id": "Nova_Test_166",
+  "subsystem": "Nova",
+  "test_case": "Test_166",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 3,
+  "fault_types_count": 1,
+  "fault_details": {
+    "code_exception": {
+      "count": 3,
+      "modules": {
+        "nova.api.openstack.extensions": 3
+      },
+      "sample_messages": [
+        {
+          "message": "Unexpected exception in API method: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-06-27T06:55:53.398000",
+          "log_line": 4285
+        },
+        {
+          "message": "Unexpected exception in API method: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-06-27T06:56:23.181000",
+          "log_line": 4321
+        },
+        {
+          "message": "Unexpected exception in API method: TypeError: 'NoneType' object is not iterable",
+          "timestamp": "2018-06-27T06:59:40.549000",
+          "log_line": 4589
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:41.938719"
+}

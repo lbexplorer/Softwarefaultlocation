@@ -1,0 +1,26 @@
+{
+  "_id": "fault_Nova_Test_149",
+  "case_id": "Nova_Test_149",
+  "subsystem": "Nova",
+  "test_case": "Test_149",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 1,
+  "fault_types_count": 1,
+  "fault_details": {
+    "code_exception": {
+      "count": 1,
+      "modules": {
+        "nova.api.openstack.extensions": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Unexpected exception in API method: TypeError: _populate_instance_names() takes exactly 3 arguments (2 given)",
+          "timestamp": "2018-06-26T07:51:09.491000",
+          "log_line": 2773
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:38.405430"
+}

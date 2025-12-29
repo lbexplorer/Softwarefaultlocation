@@ -1,0 +1,32 @@
+{
+  "_id": "fault_Neutron_Test_109",
+  "case_id": "Neutron_Test_109",
+  "subsystem": "Neutron",
+  "test_case": "Test_109",
+  "primary_fault_type": "connection_error",
+  "total_fault_entries": 2,
+  "fault_types_count": 1,
+  "fault_details": {
+    "connection_error": {
+      "count": 2,
+      "modules": {
+        "neutron_lib.callbacks.manager": 1,
+        "neutron.api.v2.resource": 1
+      },
+      "sample_messages": [
+        {
+          "message": "Error during notification for neutron.api.rpc.agentnotifiers.dhcp_rpc_agent_api.DhcpAgentNotifyAPI._native_event_send_dhcp_notification--9223372036853305209 subnet, after_create: TypeError: extend_network_dict_provider() takes exactly 3 arguments (2 given)",
+          "timestamp": "2018-09-14T00:23:59.124000",
+          "log_line": 1609
+        },
+        {
+          "message": "add_router_interface failed: No details.: TypeError: extend_network_dict_provider() takes exactly 3 arguments (2 given)",
+          "timestamp": "2018-09-14T00:24:44.138000",
+          "log_line": 1739
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T17:08:12.689402"
+}

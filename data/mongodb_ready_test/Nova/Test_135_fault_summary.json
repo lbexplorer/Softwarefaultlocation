@@ -1,0 +1,32 @@
+{
+  "_id": "fault_Nova_Test_135",
+  "case_id": "Nova_Test_135",
+  "subsystem": "Nova",
+  "test_case": "Test_135",
+  "primary_fault_type": "code_exception",
+  "total_fault_entries": 2,
+  "fault_types_count": 1,
+  "fault_details": {
+    "code_exception": {
+      "count": 2,
+      "modules": {
+        "nova.compute.manager": 1,
+        "oslo_messaging.rpc.server": 1
+      },
+      "sample_messages": [
+        {
+          "message": "[instance: f6eb3472-627d-40d2-810f-1307a929e9cb] Cannot reboot instance: : Exception",
+          "timestamp": "2018-06-30T07:33:20.189000",
+          "log_line": 10028
+        },
+        {
+          "message": "Exception during message handling: Exception",
+          "timestamp": "2018-06-30T07:33:21.073000",
+          "log_line": 10033
+        }
+      ],
+      "time_distribution": []
+    }
+  },
+  "processed_time": "2025-12-26T16:46:35.710165"
+}
